@@ -96,11 +96,9 @@ https://badge.dimensions.ai/
 
 <link rel="stylesheet" href="styles.css">
 <meta property="og:title" content="Sample Platforms – Prof.&nbsp;Ibrahim Niankara">
-<meta property="og:description" content="Prof.&nbsp;Ibrahim Niankara — Professor of Applied Economics and Digital Innovation, Al Ain University. Founder of BRASS Digital Lab.">
 <meta property="og:image" content="https://brassbe1982.github.io/files/profile/Ibrahim-niankara-Profile-Image.jpg">
 <meta property="og:site_name" content="Prof.&nbsp;Ibrahim Niankara">
 <meta name="twitter:title" content="Sample Platforms – Prof.&nbsp;Ibrahim Niankara">
-<meta name="twitter:description" content="Prof.&nbsp;Ibrahim Niankara — Professor of Applied Economics and Digital Innovation, Al Ain University. Founder of BRASS Digital Lab.">
 <meta name="twitter:image" content="https://brassbe1982.github.io/files/profile/Ibrahim-niankara-Profile-Image.jpg">
 <meta name="twitter:card" content="summary_large_image">
 </head>
@@ -234,27 +232,12 @@ https://badge.dimensions.ai/
     </nav>
 </header>
 <!-- content -->
-<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" class="toc-active">
-    <h2 id="toc-title">On this page</h2>
-   
-  <ul>
-  <li><a href="#teaching" id="toc-teaching" class="nav-link active" data-scroll-target="#teaching">Teaching</a></li>
-  <li><a href="#research" id="toc-research" class="nav-link" data-scroll-target="#research">Research</a></li>
-  <li><a href="#community-engagement" id="toc-community-engagement" class="nav-link" data-scroll-target="#community-engagement">Community Engagement</a></li>
-  <li><a href="#commercialization" id="toc-commercialization" class="nav-link" data-scroll-target="#commercialization">Commercialization</a>
-  <ul class="collapse">
-  <li><a href="#edu-regtech-platform" id="toc-edu-regtech-platform" class="nav-link" data-scroll-target="#edu-regtech-platform">Edu-RegTech Platform</a></li>
-  <li><a href="#edu-suptech-platform" id="toc-edu-suptech-platform" class="nav-link" data-scroll-target="#edu-suptech-platform">Edu-SupTech Platform</a></li>
-  </ul></li>
-  </ul>
-</nav>
-    </div>
+    
 <!-- main -->
-<main class="content" id="quarto-document-content">
+<main class="content column-page" id="quarto-document-content">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
@@ -263,7 +246,7 @@ https://badge.dimensions.ai/
 
 
 
-<div class="quarto-title-meta">
+<div class="quarto-title-meta column-page">
 
     
   
@@ -275,52 +258,552 @@ https://badge.dimensions.ai/
 </header>
 
 
-<p>This page showcases sample platforms deployed for teaching, research, community engagement, and commercialization.</p>
-<section id="teaching" class="level2">
-<h2 class="anchored" data-anchor-id="teaching">Teaching</h2>
-<p>Platform developed for teaching the undergraduate course <em>Statistics for Business Decision Making</em>.</p>
-<div class="container">
-<iframe class="responsive-iframe" src="https://brassbe1982-statisticsforbusiness.share.connect.posit.cloud/" title="Statistics for Business Decision Making teaching platform" loading="lazy">
-</iframe>
-</div>
-</section>
-<section id="research" class="level2">
-<h2 class="anchored" data-anchor-id="research">Research</h2>
-<p>Platform developed for research and teaching the DBA course <em>Advanced Economics of Strategy</em>.</p>
-<div class="container">
-<iframe class="responsive-iframe" src="https://brassbe1982-econstrategydba.share.connect.posit.cloud/" title="Advanced Economics of Strategy DBA research platform" loading="lazy">
-</iframe>
-</div>
-</section>
-<section id="community-engagement" class="level2">
-<h2 class="anchored" data-anchor-id="community-engagement">Community Engagement</h2>
-<p>Platform developed for the UAE Comprehensive Economic Partnership Agreement (CEPA) analysis.</p>
-<div class="container">
-<iframe class="responsive-iframe" src="https://brassbe1982-cepauae.share.connect.posit.cloud/" title="UAE CEPA analysis community engagement platform" loading="lazy">
-</iframe>
-</div>
-</section>
-<section id="commercialization" class="level2">
-<h2 class="anchored" data-anchor-id="commercialization">Commercialization</h2>
-<section id="edu-regtech-platform" class="level3">
-<h3 class="anchored" data-anchor-id="edu-regtech-platform">Edu-RegTech Platform</h3>
-<p>Platform developed for Outcome-based Framework Evaluation in the UAE higher education sector.</p>
-<div class="container">
-<iframe class="responsive-iframe" src="https://brassbe1982.shinyapps.io/BRASS-DIGITAL-LAB-AUD-OBF-VERS9/" title="Edu-RegTech Outcome-based Framework Evaluation platform" loading="lazy">
-</iframe>
-</div>
-</section>
-<section id="edu-suptech-platform" class="level3">
-<h3 class="anchored" data-anchor-id="edu-suptech-platform">Edu-SupTech Platform</h3>
-<p>Platform developed for Outcome-based Framework Evaluation in the UAE higher education sector.</p>
-<div class="container">
-<iframe class="responsive-iframe" src="https://brassbe1982.shinyapps.io/BRASS-DIGITAL-LAB-MoHESR-CAA-OBF-V01/" title="Edu-SupTech Outcome-based Framework Evaluation platform" loading="lazy">
-</iframe>
+<style>
+/* ═══════════════════════════════════════════════════════════════════════════
+   Sample Platforms Page — Prof. Ibrahim Niankara
+   Visual language: shared with BRASS DIGITAL LAB OBF Portfolio
+   ═══════════════════════════════════════════════════════════════════════════ */
+
+/* ── page shell ─────────────────────────────────────────────────────────── */
+body { background: #f0f4f9; font-family: "Inter", "Segoe UI", sans-serif; }
+
+/* ── category colour tokens ─────────────────────────────────────────────── */
+:root {
+  --c-teach:   #6c3483;   /* teaching    — amethyst  */
+  --c-teach-l: #f5eef8;
+  --c-teach-b: #d7bde2;
+
+  --c-res:     #1a5276;   /* research    — navy      */
+  --c-res-l:   #eaf1fb;
+  --c-res-b:   #aed6f1;
+
+  --c-eng:     #1e7e46;   /* engagement  — forest    */
+  --c-eng-l:   #eafaf1;
+  --c-eng-b:   #a9dfbf;
+
+  --c-com:     #b9411c;   /* commercialisation — rust */
+  --c-com-l:   #fdf2ed;
+  --c-com-b:   #f0b27a;
+
+  --c-primary: #1a5276;
+  --c-link:    #2e86c1;
+}
+
+/* ── hero ───────────────────────────────────────────────────────────────── */
+.sp-hero {
+  background: linear-gradient(135deg, #0d2b52 0%, #1a5276 55%, #2e86c1 100%);
+  color: #fff;
+  padding: 52px 40px 44px;
+  text-align: center;
+  border-radius: 0 0 18px 18px;
+  margin-bottom: 44px;
+}
+.sp-hero .sp-logo-tag {
+  font-size: 0.75rem; font-weight: 700; letter-spacing: 2.5px;
+  text-transform: uppercase; color: #7ec8e3; margin-bottom: 10px;
+}
+.sp-hero h1 {
+  font-size: clamp(1.6rem, 3.2vw, 2.4rem);
+  font-weight: 800; margin: 0 0 10px; line-height: 1.25;
+}
+.sp-hero .sp-hero-sub {
+  font-size: 1rem; color: #cde5f5; max-width: 740px;
+  margin: 0 auto 28px; line-height: 1.6;
+}
+.sp-pills {
+  display: flex; justify-content: center; gap: 10px; flex-wrap: wrap;
+}
+.sp-pill {
+  padding: 7px 18px; border-radius: 30px; font-size: 0.8rem;
+  font-weight: 700; letter-spacing: 0.4px; border: 2px solid rgba(255,255,255,0.3);
+  color: #fff;
+}
+.sp-pill-teach { background: rgba(108,52,131,0.55); }
+.sp-pill-res   { background: rgba(26,82,118,0.55);  }
+.sp-pill-eng   { background: rgba(30,126,70,0.55);  }
+.sp-pill-com   { background: rgba(185,65,28,0.55);  }
+
+/* ── page wrapper ───────────────────────────────────────────────────────── */
+.sp-wrap { max-width: 1140px; margin: 0 auto; padding: 0 24px 60px; }
+
+/* ── section heading ────────────────────────────────────────────────────── */
+.sp-section-heading {
+  display: flex; align-items: center; gap: 12px;
+  font-size: 1.1rem; font-weight: 800;
+  border-left: 5px solid var(--accent);
+  padding: 4px 0 4px 14px;
+  margin: 40px 0 18px;
+  color: var(--accent);
+}
+.sp-section-heading .sp-section-count {
+  background: var(--accent); color: #fff;
+  font-size: 0.72rem; font-weight: 700;
+  padding: 2px 9px; border-radius: 20px; letter-spacing: 0.5px;
+}
+.sp-section-sub {
+  font-size: 0.87rem; color: #5d6d7e; margin: -10px 0 20px;
+  padding-left: 19px; border-left: 5px solid transparent;
+  line-height: 1.55;
+}
+
+/* ── platform card (collapsible details) ────────────────────────────────── */
+.sp-details {
+  background: #fff;
+  border-radius: 12px;
+  border: 1.5px solid var(--accent-b);
+  margin-bottom: 12px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+  overflow: hidden;
+  transition: box-shadow 0.2s, border-color 0.2s;
+}
+.sp-details[open] {
+  border-color: var(--accent);
+  box-shadow: 0 6px 28px rgba(0,0,0,0.12);
+}
+
+/* ── summary bar ────────────────────────────────────────────────────────── */
+.sp-summary {
+  display: flex; justify-content: space-between; align-items: center;
+  gap: 14px; padding: 16px 22px; cursor: pointer;
+  list-style: none; user-select: none;
+  background: #fff; transition: background 0.15s;
+}
+.sp-summary::-webkit-details-marker { display: none; }
+.sp-summary:hover { background: var(--accent-l); }
+.sp-details[open] > .sp-summary {
+  background: var(--accent-l);
+  border-bottom: 1.5px solid var(--accent-b);
+}
+.sp-summary-left { display: flex; align-items: center; gap: 14px; min-width: 0; }
+.sp-icon-wrap {
+  width: 42px; height: 42px; border-radius: 10px;
+  background: var(--accent); display: flex; align-items: center;
+  justify-content: center; font-size: 1.2rem; flex-shrink: 0;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+.sp-summary-text { min-width: 0; }
+.sp-kicker-sm {
+  font-size: 0.68rem; font-weight: 700; letter-spacing: 1.3px;
+  text-transform: uppercase; color: var(--accent); display: block;
+}
+.sp-platform-name {
+  display: block; font-size: 1rem; font-weight: 700;
+  color: #0d2b52;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+  max-width: 680px;
+}
+.sp-platform-meta { display: block; margin-top: 3px; }
+.sp-summary-right {
+  display: flex; align-items: center; gap: 10px; flex-shrink: 0;
+}
+.sp-chevron {
+  font-size: 1rem; color: var(--accent);
+  transition: transform 0.22s; display: inline-block;
+}
+.sp-details[open] .sp-chevron { transform: rotate(180deg); }
+
+/* ── card body ──────────────────────────────────────────────────────────── */
+.sp-body { padding: 0; }
+.sp-desc {
+  font-size: 0.88rem; color: #2c3e50; line-height: 1.68;
+  padding: 18px 26px 14px; margin: 0;
+  border-bottom: 1px solid var(--accent-l);
+}
+.sp-desc em { color: var(--accent); font-style: italic; }
+.sp-toolbar-inner {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 10px 22px; background: var(--accent-l);
+  border-bottom: 1px solid var(--accent-b);
+  flex-wrap: wrap; gap: 8px;
+}
+.sp-toolbar-title {
+  font-size: 0.82rem; font-weight: 600; color: var(--accent);
+}
+
+/* ── badges ─────────────────────────────────────────────────────────────── */
+.sp-badge {
+  display: inline-block; font-size: 0.7rem; font-weight: 700;
+  padding: 2px 9px; border-radius: 20px; margin-right: 4px; margin-top: 2px;
+  vertical-align: middle;
+}
+.sp-badge-cat   { background: var(--accent); color: #fff; }
+.sp-badge-stack { background: #f4f6f7; color: #5d6d7e; }
+.sp-badge-live  { background: #1e8449; color: #fff; }
+
+/* ── open button ────────────────────────────────────────────────────────── */
+.sp-open-btn {
+  display: inline-flex; align-items: center; gap: 5px;
+  background: var(--accent); color: #fff;
+  font-size: 0.8rem; font-weight: 700;
+  padding: 8px 16px; border-radius: 8px;
+  text-decoration: none; white-space: nowrap;
+  transition: opacity 0.18s, transform 0.12s;
+  flex-shrink: 0;
+}
+.sp-open-btn:hover { opacity: 0.88; transform: translateY(-1px); color: #fff; }
+
+/* ── iframe ─────────────────────────────────────────────────────────────── */
+.sp-embed-wrap { width: 100%; background: #f0f4f9; }
+.sp-frame {
+  display: block; width: 100%; border: none;
+  height: 780px; background: #f8fbff;
+}
+
+/* ── noscript ───────────────────────────────────────────────────────────── */
+.sp-noscript {
+  padding: 40px; text-align: center;
+  font-size: 0.88rem; color: #5d6d7e;
+}
+
+/* ── Commercialization sub-label ────────────────────────────────────────── */
+.sp-sub-label {
+  font-size: 0.8rem; font-weight: 700; letter-spacing: 1px;
+  text-transform: uppercase; color: var(--accent);
+  border-left: 3px solid var(--accent);
+  padding-left: 10px; margin: 24px 0 10px;
+  display: block;
+}
+
+/* ── responsive ─────────────────────────────────────────────────────────── */
+@media (max-width: 768px) {
+  .sp-hero { padding: 36px 20px 30px; }
+  .sp-summary { padding: 12px 14px; }
+  .sp-platform-name { max-width: 200px; }
+  .sp-frame { height: 600px; }
+  .sp-desc { padding: 14px 16px 12px; }
+  .sp-pills { gap: 7px; }
+}
+</style>
+<!-- ════════════════════════════════════════════════════════
+     HERO
+════════════════════════════════════════════════════════ -->
+<div class="sp-hero">
+  <p class="sp-logo-tag">Prof. Ibrahim Niankara &nbsp;·&nbsp; Platform Portfolio</p>
+  <h1>Sample Deployed Platforms</h1>
+  <p class="sp-hero-sub">
+    A curated showcase of live interactive platforms spanning
+    <strong>teaching</strong>, <strong>research</strong>,
+    <strong>community engagement</strong>, and <strong>commercialisation</strong> —
+    each built in R Shiny and deployed on Posit Cloud or shinyapps.io.
+    Click any card to expand and launch the embedded platform, or open it directly in a new tab.
+  </p>
+  <div class="sp-pills">
+    <span class="sp-pill sp-pill-teach">🎓 Teaching</span>
+    <span class="sp-pill sp-pill-res">🔬 Research</span>
+    <span class="sp-pill sp-pill-eng">🌍 Community Engagement</span>
+    <span class="sp-pill sp-pill-com">🚀 Commercialisation</span>
+  </div>
 </div>
 
+<div class="sp-wrap">
+<!-- ════════════════════════════════════════════════════════
+     SECTION 1 — TEACHING
+════════════════════════════════════════════════════════ -->
+<h2 class="sp-section-heading anchored" style="--accent:var(--c-teach);">
+  🎓 Teaching
+  <span class="sp-section-count" style="background:var(--c-teach);">1 Platform</span>
+</h2>
+<p class="sp-section-sub">
+  Interactive learning platform developed to support undergraduate instruction,
+  bridging statistical theory with real-world business decision-making through
+  hands-on data exploration and visualisation.
+</p>
 
-</section>
-</section>
+<details class="sp-details" id="teach-01" style="--accent:var(--c-teach); --accent-l:var(--c-teach-l); --accent-b:var(--c-teach-b);">
+  <summary class="sp-summary">
+    <div class="sp-summary-left">
+      <div class="sp-icon-wrap">📊</div>
+      <div class="sp-summary-text">
+        <span class="sp-kicker-sm">Teaching Platform &nbsp;·&nbsp; Undergraduate</span>
+        <strong class="sp-platform-name">Statistics for Business Decision Making</strong>
+        <span class="sp-platform-meta">
+          <span class="sp-badge sp-badge-cat">Teaching</span>
+          <span class="sp-badge sp-badge-stack">R Shiny &nbsp;·&nbsp; Posit Cloud</span>
+          <span class="sp-badge sp-badge-live">● Live</span>
+        </span>
+      </div>
+    </div>
+    <div class="sp-summary-right">
+      <a class="sp-open-btn" href="https://brassbe1982-statisticsforbusiness.share.connect.posit.cloud/" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">↗ Open</a>
+      <span class="sp-chevron" aria-hidden="true">▾</span>
+    </div>
+  </summary>
+  <div class="sp-body">
+    <p class="sp-desc">
+      An interactive teaching platform developed for the undergraduate course
+      <em>Statistics for Business Decision Making</em>. The platform covers
+      descriptive statistics, probability distributions, hypothesis testing,
+      regression analysis, and data visualisation — all applied to authentic
+      business datasets. Students explore concepts dynamically, running analyses
+      in-browser without any local software installation.
+    </p>
+    <div class="sp-toolbar-inner">
+      <span class="sp-toolbar-title">🖥 Statistics for Business Decision Making — Teaching Platform</span>
+      <a class="sp-open-btn" href="https://brassbe1982-statisticsforbusiness.share.connect.posit.cloud/" target="_blank" rel="noopener noreferrer">↗ Open in New Tab</a>
+    </div>
+    <div class="sp-embed-wrap">
+      <iframe class="sp-frame" data-src="https://brassbe1982-statisticsforbusiness.share.connect.posit.cloud/" src="" title="Statistics for Business Decision Making — Teaching Platform" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="fullscreen; clipboard-read; clipboard-write" sandbox="allow-scripts allow-same-origin allow-forms allow-downloads allow-popups allow-modals allow-top-navigation-by-user-activation">
+      </iframe>
+      <noscript>
+        <div class="sp-noscript">
+          JavaScript is required to load the embedded platform.
+          <a href="https://brassbe1982-statisticsforbusiness.share.connect.posit.cloud/" target="_blank" rel="noopener noreferrer">Open directly</a>.
+        </div>
+      </noscript>
+    </div>
+  </div>
+</details>
+<!-- ════════════════════════════════════════════════════════
+     SECTION 2 — RESEARCH
+════════════════════════════════════════════════════════ -->
+<h2 class="sp-section-heading anchored" style="--accent:var(--c-res);">
+  🔬 Research
+  <span class="sp-section-count" style="background:var(--c-res);">1 Platform</span>
+</h2>
+<p class="sp-section-sub">
+  Research-grade analytical platform supporting doctoral-level inquiry into
+  competitive strategy, industrial organisation, and the economics of firm behaviour —
+  combining advanced econometric modelling with interactive data exploration.
+</p>
+
+<details class="sp-details" id="res-01" style="--accent:var(--c-res); --accent-l:var(--c-res-l); --accent-b:var(--c-res-b);">
+  <summary class="sp-summary">
+    <div class="sp-summary-left">
+      <div class="sp-icon-wrap">🔬</div>
+      <div class="sp-summary-text">
+        <span class="sp-kicker-sm">Research Platform &nbsp;·&nbsp; DBA / Doctoral</span>
+        <strong class="sp-platform-name">Advanced Economics of Strategy</strong>
+        <span class="sp-platform-meta">
+          <span class="sp-badge sp-badge-cat">Research</span>
+          <span class="sp-badge sp-badge-stack">R Shiny &nbsp;·&nbsp; Posit Cloud</span>
+          <span class="sp-badge sp-badge-live">● Live</span>
+        </span>
+      </div>
+    </div>
+    <div class="sp-summary-right">
+      <a class="sp-open-btn" href="https://brassbe1982-econstrategydba.share.connect.posit.cloud/" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">↗ Open</a>
+      <span class="sp-chevron" aria-hidden="true">▾</span>
+    </div>
+  </summary>
+  <div class="sp-body">
+    <p class="sp-desc">
+      A research and teaching platform developed for the DBA course
+      <em>Advanced Economics of Strategy</em>. It supports doctoral candidates in
+      applying game theory, industrial organisation, and strategic management
+      frameworks to real competitive markets. The platform provides interactive
+      simulations, econometric tools, and curated datasets drawn from peer-reviewed
+      research, enabling rigorous empirical strategy analysis at the doctoral level.
+    </p>
+    <div class="sp-toolbar-inner">
+      <span class="sp-toolbar-title">🖥 Advanced Economics of Strategy — Research Platform</span>
+      <a class="sp-open-btn" href="https://brassbe1982-econstrategydba.share.connect.posit.cloud/" target="_blank" rel="noopener noreferrer">↗ Open in New Tab</a>
+    </div>
+    <div class="sp-embed-wrap">
+      <iframe class="sp-frame" data-src="https://brassbe1982-econstrategydba.share.connect.posit.cloud/" src="" title="Advanced Economics of Strategy — DBA Research Platform" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="fullscreen; clipboard-read; clipboard-write" sandbox="allow-scripts allow-same-origin allow-forms allow-downloads allow-popups allow-modals allow-top-navigation-by-user-activation">
+      </iframe>
+      <noscript>
+        <div class="sp-noscript">
+          JavaScript is required to load the embedded platform.
+          <a href="https://brassbe1982-econstrategydba.share.connect.posit.cloud/" target="_blank" rel="noopener noreferrer">Open directly</a>.
+        </div>
+      </noscript>
+    </div>
+  </div>
+</details>
+<!-- ════════════════════════════════════════════════════════
+     SECTION 3 — COMMUNITY ENGAGEMENT
+════════════════════════════════════════════════════════ -->
+<h2 class="sp-section-heading anchored" style="--accent:var(--c-eng);">
+  🌍 Community Engagement
+  <span class="sp-section-count" style="background:var(--c-eng);">1 Platform</span>
+</h2>
+<p class="sp-section-sub">
+  Public-facing analytical platform translating complex trade policy data into
+  accessible, interactive insights for policymakers, businesses, researchers,
+  and the wider UAE community.
+</p>
+
+<details class="sp-details" id="eng-01" style="--accent:var(--c-eng); --accent-l:var(--c-eng-l); --accent-b:var(--c-eng-b);">
+  <summary class="sp-summary">
+    <div class="sp-summary-left">
+      <div class="sp-icon-wrap">🌍</div>
+      <div class="sp-summary-text">
+        <span class="sp-kicker-sm">Community Engagement &nbsp;·&nbsp; Trade Policy Analysis</span>
+        <strong class="sp-platform-name">UAE CEPA Analysis Platform</strong>
+        <span class="sp-platform-meta">
+          <span class="sp-badge sp-badge-cat">Community Engagement</span>
+          <span class="sp-badge sp-badge-stack">R Shiny &nbsp;·&nbsp; Posit Cloud</span>
+          <span class="sp-badge sp-badge-live">● Live</span>
+        </span>
+      </div>
+    </div>
+    <div class="sp-summary-right">
+      <a class="sp-open-btn" href="https://brassbe1982-cepauae.share.connect.posit.cloud/" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">↗ Open</a>
+      <span class="sp-chevron" aria-hidden="true">▾</span>
+    </div>
+  </summary>
+  <div class="sp-body">
+    <p class="sp-desc">
+      An interactive analytics platform developed for the UAE
+      <em>Comprehensive Economic Partnership Agreement (CEPA)</em> analysis.
+      The platform enables stakeholders — including government agencies, businesses,
+      researchers, and the public — to explore trade flows, tariff schedules, and
+      economic impact projections arising from the UAE's rapidly expanding network
+      of bilateral CEPA agreements. It translates complex trade policy data into
+      clear, actionable intelligence through dynamic charts, maps, and comparative tools.
+    </p>
+    <div class="sp-toolbar-inner">
+      <span class="sp-toolbar-title">🖥 UAE CEPA Analysis — Community Engagement Platform</span>
+      <a class="sp-open-btn" href="https://brassbe1982-cepauae.share.connect.posit.cloud/" target="_blank" rel="noopener noreferrer">↗ Open in New Tab</a>
+    </div>
+    <div class="sp-embed-wrap">
+      <iframe class="sp-frame" data-src="https://brassbe1982-cepauae.share.connect.posit.cloud/" src="" title="UAE CEPA Analysis — Community Engagement Platform" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="fullscreen; clipboard-read; clipboard-write" sandbox="allow-scripts allow-same-origin allow-forms allow-downloads allow-popups allow-modals allow-top-navigation-by-user-activation">
+      </iframe>
+      <noscript>
+        <div class="sp-noscript">
+          JavaScript is required to load the embedded platform.
+          <a href="https://brassbe1982-cepauae.share.connect.posit.cloud/" target="_blank" rel="noopener noreferrer">Open directly</a>.
+        </div>
+      </noscript>
+    </div>
+  </div>
+</details>
+<!-- ════════════════════════════════════════════════════════
+     SECTION 4 — COMMERCIALISATION
+════════════════════════════════════════════════════════ -->
+<h2 class="sp-section-heading anchored" style="--accent:var(--c-com);">
+  🚀 Commercialisation
+  <span class="sp-section-count" style="background:var(--c-com);">2 Platforms</span>
+</h2>
+<p class="sp-section-sub">
+  Production-grade commercial platforms built for the UAE higher education sector —
+  deployed as part of BRASS DIGITAL LAB's Iteration-0: one institutional
+  Edu-RegTech platform and the overarching Edu-SupTech supervision portal,
+  both powered by the MoHESR OBEF v11 outcome-based evaluation framework.
+</p>
+
+<!-- Sub-label: Edu-RegTech -->
+<span class="sp-sub-label" style="--accent:var(--c-com);">Edu-RegTech Platform</span>
+
+<details class="sp-details" id="com-01" style="--accent:var(--c-com); --accent-l:var(--c-com-l); --accent-b:var(--c-com-b);">
+  <summary class="sp-summary">
+    <div class="sp-summary-left">
+      <div class="sp-icon-wrap">🎓</div>
+      <div class="sp-summary-text">
+        <span class="sp-kicker-sm">Edu-RegTech &nbsp;·&nbsp; Outcome-Based Evaluation · American University in Dubai</span>
+        <strong class="sp-platform-name">AUD OBF Platform — Edu-RegTech</strong>
+        <span class="sp-platform-meta">
+          <span class="sp-badge sp-badge-cat">Commercialisation</span>
+          <span class="sp-badge sp-badge-stack">R Shiny &nbsp;·&nbsp; shinyapps.io</span>
+          <span class="sp-badge" style="background:#b9411c; color:#fff;">Edu-RegTech</span>
+          <span class="sp-badge sp-badge-live">● Live</span>
+        </span>
+      </div>
+    </div>
+    <div class="sp-summary-right">
+      <a class="sp-open-btn" href="https://brassbe1982.shinyapps.io/BRASS-DIGITAL-LAB-AUD-OBF-VERS9/" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">↗ Open</a>
+      <span class="sp-chevron" aria-hidden="true">▾</span>
+    </div>
+  </summary>
+  <div class="sp-body">
+    <p class="sp-desc">
+      A commercial <em>Edu-RegTech</em> platform developed for the
+      <em>American University in Dubai (AUD)</em> as part of BRASS DIGITAL LAB's
+      Iteration-0 — a full-sector deployment covering all 76 UAE-accredited
+      Higher Education Institutions. Built on the
+      <strong>MoHESR Outcome-Based Evaluation Framework (OBEF v11)</strong>,
+      the platform enables AUD to track, report, and benchmark its performance
+      across 6 pillars and 24 KPIs — covering employment outcomes, learning outcomes,
+      industry collaboration, research, reputation, and community engagement —
+      in compliance with CAA accreditation requirements.
+    </p>
+    <div class="sp-toolbar-inner">
+      <span class="sp-toolbar-title">🖥 AUD Edu-RegTech Platform — OBF v9 (OBEF v11)</span>
+      <a class="sp-open-btn" href="https://brassbe1982.shinyapps.io/BRASS-DIGITAL-LAB-AUD-OBF-VERS9/" target="_blank" rel="noopener noreferrer">↗ Open in New Tab</a>
+    </div>
+    <div class="sp-embed-wrap">
+      <iframe class="sp-frame" data-src="https://brassbe1982.shinyapps.io/BRASS-DIGITAL-LAB-AUD-OBF-VERS9/" src="" title="AUD Edu-RegTech — Outcome-Based Framework Evaluation Platform" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="fullscreen; clipboard-read; clipboard-write" sandbox="allow-scripts allow-same-origin allow-forms allow-downloads allow-popups allow-modals allow-top-navigation-by-user-activation">
+      </iframe>
+      <noscript>
+        <div class="sp-noscript">
+          JavaScript is required to load the embedded platform.
+          <a href="https://brassbe1982.shinyapps.io/BRASS-DIGITAL-LAB-AUD-OBF-VERS9/" target="_blank" rel="noopener noreferrer">Open directly</a>.
+        </div>
+      </noscript>
+    </div>
+  </div>
+</details>
+
+<!-- Sub-label: Edu-SupTech -->
+<span class="sp-sub-label" style="--accent:var(--c-com);">Edu-SupTech Platform</span>
+
+<details class="sp-details" id="com-02" style="--accent:var(--c-com); --accent-l:var(--c-com-l); --accent-b:var(--c-com-b);">
+  <summary class="sp-summary">
+    <div class="sp-summary-left">
+      <div class="sp-icon-wrap">🏛</div>
+      <div class="sp-summary-text">
+        <span class="sp-kicker-sm">Edu-SupTech &nbsp;·&nbsp; MoHESR &amp; CAA UAE · Sector-Wide Supervision</span>
+        <strong class="sp-platform-name">MoHESR–CAA Edu-SupTech Platform</strong>
+        <span class="sp-platform-meta">
+          <span class="sp-badge sp-badge-cat">Commercialisation</span>
+          <span class="sp-badge sp-badge-stack">R Shiny &nbsp;·&nbsp; shinyapps.io</span>
+          <span class="sp-badge" style="background:#1a5276; color:#fff;">Edu-SupTech</span>
+          <span class="sp-badge sp-badge-live">● Live</span>
+        </span>
+      </div>
+    </div>
+    <div class="sp-summary-right">
+      <a class="sp-open-btn" href="https://brassbe1982.shinyapps.io/BRASS-DIGITAL-LAB-MoHESR-CAA-OBF-V01/" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">↗ Open</a>
+      <span class="sp-chevron" aria-hidden="true">▾</span>
+    </div>
+  </summary>
+  <div class="sp-body">
+    <p class="sp-desc">
+      A commercial <em>Edu-SupTech</em> platform developed for the
+      <em>Ministry of Higher Education &amp; Scientific Research (MoHESR)</em> and
+      the <em>Commission for Academic Accreditation (CAA)</em> — the UAE's central
+      higher education regulatory body. This platform aggregates OBEF v11 performance
+      data from all 76 accredited HEIs, enabling real-time sector-wide supervision,
+      risk monitoring, review cycle management, stipulation compliance tracking,
+      and executive-level decision support — replacing fragmented manual reporting
+      with a unified, live digital governance infrastructure.
+    </p>
+    <div class="sp-toolbar-inner">
+      <span class="sp-toolbar-title">🖥 MoHESR–CAA Edu-SupTech Platform — OBF v1 (OBEF v11)</span>
+      <a class="sp-open-btn" href="https://brassbe1982.shinyapps.io/BRASS-DIGITAL-LAB-MoHESR-CAA-OBF-V01/" target="_blank" rel="noopener noreferrer">↗ Open in New Tab</a>
+    </div>
+    <div class="sp-embed-wrap">
+      <iframe class="sp-frame" data-src="https://brassbe1982.shinyapps.io/BRASS-DIGITAL-LAB-MoHESR-CAA-OBF-V01/" src="" title="MoHESR–CAA Edu-SupTech — Outcome-Based Framework Evaluation Platform" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="fullscreen; clipboard-read; clipboard-write" sandbox="allow-scripts allow-same-origin allow-forms allow-downloads allow-popups allow-modals allow-top-navigation-by-user-activation">
+      </iframe>
+      <noscript>
+        <div class="sp-noscript">
+          JavaScript is required to load the embedded platform.
+          <a href="https://brassbe1982.shinyapps.io/BRASS-DIGITAL-LAB-MoHESR-CAA-OBF-V01/" target="_blank" rel="noopener noreferrer">Open directly</a>.
+        </div>
+      </noscript>
+    </div>
+  </div>
+</details>
+
+</div><!-- end sp-wrap -->
+<script>
+// ── Lazy-load iframes: inject src only when <details> is opened ──────────────
+document.querySelectorAll('.sp-details').forEach(function(det) {
+  det.addEventListener('toggle', function () {
+    if (!this.open) return;
+    var iframe = this.querySelector('iframe[data-src]');
+    if (iframe && !iframe.getAttribute('src')) {
+      iframe.setAttribute('src', iframe.getAttribute('data-src'));
+    }
+    // Smooth scroll so the opened card comes into view
+    setTimeout(function () {
+      det.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }, 80);
+  });
+});
+</script>
+
+
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
