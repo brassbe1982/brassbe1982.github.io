@@ -35,7 +35,16 @@ website:
       - text: Publications
         href: publications.qmd
       - text: Teaching
-        href: teaching.qmd
+        menu:
+          - text: Courses Taught
+            href: teaching.qmd
+          - text: "---"
+          - text: "Course website: Economics of AI Inference with R"
+            href: https://brassbe1982.github.io/ai-inference-course/
+            target: _blank
+          - text: "Course website: Generalized Panel Econometrics with R"
+            href: https://brassbe1982.github.io/panelai-course/
+            target: _blank
       - text: Posts
         href: posts.qmd
       - text: BRASS Digital Lab

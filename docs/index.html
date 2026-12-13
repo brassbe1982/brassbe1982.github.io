@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.36">
+<meta name="generator" content="quarto-1.10.19">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -14,10 +14,13 @@
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
-code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -41,10 +44,10 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-845c23b38eaddc0f92fda52bfe77a8c8.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-48117107ac9881455f3a48fcf54c1d3b.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-a805a1c2ec70c0593fd7e5e4720ed335.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <link href="site_libs/quarto-contrib/academicons-1.9.4/all.css" rel="stylesheet">
 <link href="site_libs/quarto-contrib/academicons-1.9.4/size.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
@@ -186,8 +189,58 @@ https://badge.dimensions.ai/
 
 <script type="text/javascript" src="//cdn.plu.mx/widget-popup.js"></script>
 
+<!-- Structured data: identifies the site owner for search engines -->
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Person",
+ "name": "Ibrahim Niankara",
+ "givenName": "Ibrahim",
+ "familyName": "Niankara",
+ "honorificPrefix": "Prof.",
+ "url": "https://brassbe1982.github.io/",
+ "image": "https://brassbe1982.github.io/files/profile/Ibrahim-niankara-Profile-Image.jpg",
+ "email": "mailto:Ibrahim.niankara@aau.ac.ae",
+ "jobTitle": "Professor of Applied Economics and Digital Innovation",
+ "worksFor": {
+  "@type": "CollegeOrUniversity",
+  "name": "Al Ain University",
+  "department": "College of Business",
+  "url": "https://aau.ac.ae/"
+ },
+ "alumniOf": {
+  "@type": "CollegeOrUniversity",
+  "name": "Oklahoma State University"
+ },
+ "founder": {
+  "@type": "Organization",
+  "name": "BRASS Digital Lab",
+  "url": "https://brassbe1982-bdlweb.share.connect.posit.cloud/"
+ },
+ "knowsAbout": [
+  "Applied Econometrics",
+  "Panel Data Econometrics",
+  "Copula Models",
+  "Inference Economics",
+  "Agentic Innovation Economics",
+  "Digital Finance",
+  "Financial Inclusion"
+ ],
+ "sameAs": [
+  "https://orcid.org/0000-0001-7049-0859",
+  "https://www.scopus.com/authid/detail.uri?authorId=57200579496",
+  "https://www.linkedin.com/in/ibrahim-niankara-299a3762/",
+  "https://www.researchgate.net/profile/Ibrahim-Niankara-3",
+  "https://github.com/brassbe1982",
+  "https://business.aau.ac.ae/en/business/academic-staff/staff/ibrahim-niankara",
+  "https://brassbe1982.github.io/ai-inference-course/",
+  "https://brassbe1982.github.io/panelai-course/"
+ ]
+}
+</script>
+
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
-  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
 
 <script type="text/javascript">
 const typesetMath = (el) => {
@@ -274,10 +327,26 @@ Email: Ibrahim.niankara@aau.ac.ae">
     <a class="nav-link" href="./publications.html"> 
 <span class="menu-text">Publications</span></a>
   </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./teaching.html"> 
-<span class="menu-text">Teaching</span></a>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-teaching" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Teaching</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-teaching">    
+        <li>
+    <a class="dropdown-item" href="./teaching.html">
+ <span class="dropdown-text">Courses Taught</span></a>
   </li>  
+        <li><hr class="dropdown-divider"></li>
+        <li>
+    <a class="dropdown-item" href="https://brassbe1982.github.io/ai-inference-course/" target="_blank">
+ <span class="dropdown-text">Course website: Economics of AI Inference with R</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="https://brassbe1982.github.io/panelai-course/" target="_blank">
+ <span class="dropdown-text">Course website: Generalized Panel Econometrics with R</span></a>
+  </li>  
+    </ul>
+  </li>
   <li class="nav-item">
     <a class="nav-link" href="./posts.html"> 
 <span class="menu-text">Posts</span></a>
@@ -398,6 +467,12 @@ Email: Ibrahim.niankara@aau.ac.ae</p>
   <a href="https://brassbe1982-bdlweb.share.connect.posit.cloud/research/index.html" class="about-link" rel="" target="_blank">
      <span class="about-link-text">Lab Research</span>
   </a>
+  <a href="https://brassbe1982.github.io/ai-inference-course/" class="about-link" rel="" target="_blank">
+     <span class="about-link-text">Course: AI Inference</span>
+  </a>
+  <a href="https://brassbe1982.github.io/panelai-course/" class="about-link" rel="" target="_blank">
+     <span class="about-link-text">Course: Panel Econometrics</span>
+  </a>
   <a href="https://business.aau.ac.ae/en/business/academic-staff/staff/ibrahim-niankara" class="about-link" rel="" target="_blank">
      <span class="about-link-text">AAU Profile</span>
   </a>
@@ -420,6 +495,7 @@ Email: Ibrahim.niankara@aau.ac.ae</p>
 <p>Ibrahim Niankara is a Professor of Applied Economics and Digital Innovation at the <a href="https://business.aau.ac.ae/" class="external" target="_blank">College of Business</a>, <a href="https://aau.ac.ae/" class="external" target="_blank">Al Ain University</a> (Abu Dhabi Campus), UAE. He is the founder and director of the <a href="https://brassbe1982-bdlweb.share.connect.posit.cloud/" class="external" target="_blank"><strong>BRASS Digital Lab</strong></a> — a pioneering Regulatory Technology (RegTech) and Supervisory Technology (SupTech) firm with platform coverage of all 76+ UAE accredited higher education institutions, serving both the institutions that must comply (Edu-RegTech) and the government bodies that supervise them (Edu-SupTech).</p>
 <p>His academic research is organized around two pioneering theoretical frameworks. <strong>Inference Economics</strong> treats the AI inference token — the atomic commodity that gives access to machine cognition — as a formal economic good with supply, demand, price, welfare implications, and distributional consequences. Its core constructs (the Token Production Function, the Token Kuznets Curve, and the Jevons Paradox of AI Tokens) are developed in a <a href="https://brassbe1982-bdlweb.share.connect.posit.cloud/research/#category=Inference%20Economics" class="external" target="_blank">series of working papers</a> at BRASS Digital Lab. <strong>Agentic Innovation Economics</strong> extends classical endogenous growth theory to accommodate autonomous AI agents as independent innovators — studied through <a href="https://brassbe1982-bdlweb.share.connect.posit.cloud/research/#category=Agentic%20Innovation%20Economics" class="external" target="_blank">formal theoretical models and Monte Carlo simulations</a>.</p>
 <p>Complementing this frontier agenda, his broader empirical program spans <strong>Applied Econometrics</strong>, <strong>Digital Finance and Financial Inclusion</strong>, <strong>Open Innovation</strong>, <strong>Strategic Orientation Economics</strong>, and <strong>Development Economics</strong> — with a geographic focus on Sub-Saharan Africa (Burkina Faso, WAEMU), the Gulf Cooperation Council, Europe and Central Asia, the Philippines, and the United States. His methods draw on Random Utility Theory, Bayesian approaches, spatial copula regression, Data Envelopment Analysis, Statistical Process Control, and machine-learning prescriptive analytics.</p>
+<p>He teaches across doctoral, graduate and undergraduate levels, and leads two new graduate courses built on his own R packages, each with a public course website: <a href="https://brassbe1982.github.io/ai-inference-course/" class="external" target="_blank"><strong>Economics of AI Inference with R</strong></a> (AInferEcon) and <a href="https://brassbe1982.github.io/panelai-course/" class="external" target="_blank"><strong>Generalized Panel Econometrics with R</strong></a> (PanelAI). See <a href="./teaching.html">Teaching</a>.</p>
 <p>He has published in internationally recognized peer-reviewed journals including the <em>Journal of Open Innovation: Technology, Market, and Complexity</em>; the <em>Global Business and Economics Review</em>; <em>Human Behavior and Emerging Technologies</em>; the <em>International Journal of Finance &amp; Economics</em>; the <em>African Journal of Science, Technology, Innovation and Development</em>; <em>Scientific African</em>; and <em>Global Ecology and Conservation</em>.</p>
 <p>Prof.&nbsp;Niankara received his <strong>Ph.D.&nbsp;in Economics</strong> from <a href="https://business.okstate.edu/departments_programs/economics" class="external" target="_blank">Oklahoma State University</a> (2011), where he also earned an M.S. in Economics with a Graduate Minor in Statistics (2009) and a B.S. in Economics — Quantitative Studies option, <em>Magna Cum Laude</em> (2007). He previously held positions at the University of Illinois College of Medicine at Peoria, the University of Houston Downtown, and Université Aube Nouvelle (Burkina Faso).</p>
 </div></div>
@@ -449,7 +525,7 @@ Email: Ibrahim.niankara@aau.ac.ae</p>
 <p></p>
 <div id="listing-latest-papers" style="flex: 1;" class="quarto-listing quarto-listing-container-grid">
 <div class="list grid quarto-listing-cols-1">
-<div class="g-col-1" data-index="0" data-categories="cGFwZXIlMkNncmVlbi1pbm5vdmF0aW9uJTJDZmlybS1lZmZpY2llbmN5JTJDREVB" data-listing-date-sort="1738353600000" data-listing-file-modified-sort="1778394205929" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="187">
+<div class="g-col-1" data-index="0" data-categories="cGFwZXIlMkNncmVlbi1pbm5vdmF0aW9uJTJDZmlybS1lZmZpY2llbmN5JTJDREVB" data-listing-date-sort="1738353600000" data-listing-file-modified-sort="1797196975685" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="187">
 <a href="./posts/2025-green-tech-philippines/index.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
@@ -467,7 +543,7 @@ Feb 1, 2025
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="1" data-categories="cGFwZXIlMkNmaW5hbmNpYWwtaW5jbHVzaW9uJTJDYWZyaWNhJTJDZmludGVjaA==" data-listing-date-sort="1735675200000" data-listing-file-modified-sort="1778394169190" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="189">
+<div class="g-col-1" data-index="1" data-categories="cGFwZXIlMkNmaW5hbmNpYWwtaW5jbHVzaW9uJTJDYWZyaWNhJTJDZmludGVjaA==" data-listing-date-sort="1735675200000" data-listing-file-modified-sort="1797196975685" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="189">
 <a href="./posts/2025-fintech-burkina-faso/index.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
@@ -485,7 +561,7 @@ Jan 1, 2025
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="2" data-categories="cGFwZXIlMkNtYWNoaW5lLWxlYXJuaW5nJTJDZGlnaXRhbC1zdHJhdGVneSUyQ29wZW4taW5ub3ZhdGlvbiUyQ2ZlYXR1cmVk" data-listing-date-sort="1719777600000" data-listing-file-modified-sort="1778394132137" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="154">
+<div class="g-col-1" data-index="2" data-categories="cGFwZXIlMkNtYWNoaW5lLWxlYXJuaW5nJTJDZGlnaXRhbC1zdHJhdGVneSUyQ29wZW4taW5ub3ZhdGlvbiUyQ2ZlYXR1cmVk" data-listing-date-sort="1719777600000" data-listing-file-modified-sort="1797196975684" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="154">
 <a href="./posts/2024-digital-strategy-ml/index.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
@@ -518,7 +594,7 @@ Jul 1, 2024
 <p></p>
 <div id="listing-featured-posts" style="flex: 1;" class="quarto-listing quarto-listing-container-grid">
 <div class="list grid quarto-listing-cols-1">
-<div class="g-col-1" data-index="0" data-categories="cGFwZXIlMkNtYWNoaW5lLWxlYXJuaW5nJTJDZGlnaXRhbC1zdHJhdGVneSUyQ29wZW4taW5ub3ZhdGlvbiUyQ2ZlYXR1cmVk" data-listing-date-sort="1719777600000" data-listing-file-modified-sort="1778394132137" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="154">
+<div class="g-col-1" data-index="0" data-categories="cGFwZXIlMkNtYWNoaW5lLWxlYXJuaW5nJTJDZGlnaXRhbC1zdHJhdGVneSUyQ29wZW4taW5ub3ZhdGlvbiUyQ2ZlYXR1cmVk" data-listing-date-sort="1719777600000" data-listing-file-modified-sort="1797196975684" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="154">
 <a href="./posts/2024-digital-strategy-ml/index.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
@@ -536,7 +612,7 @@ Jul 1, 2024
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="1" data-categories="cGFwZXIlMkNkaWdpdGFsLWZpbmFuY2UlMkNmaW5hbmNpYWwtaW5jbHVzaW9uJTJDb3Blbi1pbm5vdmF0aW9uJTJDZmVhdHVyZWQ=" data-listing-date-sort="1701374400000" data-listing-file-modified-sort="1778394090601" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="169">
+<div class="g-col-1" data-index="1" data-categories="cGFwZXIlMkNkaWdpdGFsLWZpbmFuY2UlMkNmaW5hbmNpYWwtaW5jbHVzaW9uJTJDb3Blbi1pbm5vdmF0aW9uJTJDZmVhdHVyZWQ=" data-listing-date-sort="1701374400000" data-listing-file-modified-sort="1797196975683" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="169">
 <a href="./posts/2023-digital-payment-inclusion/index.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">

@@ -1,11 +1,94 @@
 ---
 title: "Teaching"
 subtitle: "Applied Economics | Econometrics | Business Mathematics & Statistics | Research Methods"
-description-meta: "Courses taught by Prof. Ibrahim Niankara at Al Ain University, College of Business — Academic Year 2025–2026"
+description-meta: "Courses taught by Prof. Ibrahim Niankara at Al Ain University, College of Business, and the websites of his graduate courses Economics of AI Inference with R and Generalized Panel Econometrics with R."
 title-block-banner: false
 ---
 
 Prof. Niankara teaches doctoral, graduate, and undergraduate courses at the College of Business, Al Ain University (Abu Dhabi Campus). His teaching philosophy integrates rigorous theoretical foundations with applied computational methods, drawing on real-world data from the UAE, the GCC, Sub-Saharan Africa, and the global economy. Active learning — case-based analysis, research paper critique, team assignments, and problem-based instruction — is central to every course he offers.
+
+---
+
+## Course Websites · New Graduate Courses
+
+Two new graduate courses, each built on an R package and a monograph by Prof. Niankara, have their own public course websites, in English and French, with the full schedule, slides, labs, assessments and readings. Both carry 3 credit hours and are proposed as electives in the MSc Business Data Analytics at Al Ain University (subject to approval), with a professional certificate track.
+
+::: {.grid}
+::: {.g-col-12 .g-col-md-6}
+::: {.course-card style="border: 1px solid #d5dee5; border-left: 5px solid #1A3A5C; border-radius: .6rem; padding: 1rem 1.2rem; height: 100%;"}
+### [Economics of AI Inference with R](https://brassbe1982.github.io/ai-inference-course/){target="_blank"}
+*Tokens, markets and growth* · built on the **AInferEcon** R package
+
+How AI inference is priced, measured, bought and competed for: token tariffs, quality-adjusted price indices, agent task economics, token demand and rebound, oligopoly with an open-weight fringe, compute capacity, general equilibrium and token-augmented growth. 14 weeks, 12 Quarto labs.
+
+[Visit the course website »](https://brassbe1982.github.io/ai-inference-course/){.btn .btn-primary target="_blank"} [Version française](https://brassbe1982.github.io/ai-inference-course/fr/){.btn .btn-outline-primary target="_blank"}
+:::
+:::
+::: {.g-col-12 .g-col-md-6}
+::: {.course-card style="border: 1px solid #d5dee5; border-left: 5px solid #1A3A5C; border-radius: .6rem; padding: 1rem 1.2rem; height: 100%;"}
+### [Generalized Panel Econometrics with R](https://brassbe1982.github.io/panelai-course/){target="_blank"}
+*Heterogeneity, copula dependence, dynamics and endogeneity* · built on the **PanelAI** R package
+
+Panel data beyond fixed effects: correlated random effects, multivariate copula panel regression for outcomes of mixed type, dynamic copula panels that separate state dependence from heterogeneity, and copula control functions for endogenous regressors. 14 weeks, 12 Quarto labs, master's, doctoral and professional tracks.
+
+[Visit the course website »](https://brassbe1982.github.io/panelai-course/){.btn .btn-primary target="_blank"} [Version française](https://brassbe1982.github.io/panelai-course/fr/){.btn .btn-outline-primary target="_blank"}
+:::
+:::
+:::
+
+```{=html}
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Course",
+   "name": "Economics of AI Inference: Tokens, Markets and Growth with R",
+   "url": "https://brassbe1982.github.io/ai-inference-course/",
+   "description": "A master's and professional course on how AI inference is priced, measured, bought and competed for, taught with the AInferEcon R package.",
+   "inLanguage": [
+    "en",
+    "fr"
+   ],
+   "educationalLevel": "Master's (QFEmirates Level 7)",
+   "numberOfCredits": 3,
+   "provider": {
+    "@type": "CollegeOrUniversity",
+    "name": "Al Ain University",
+    "url": "https://aau.ac.ae/"
+   },
+   "instructor": {
+    "@type": "Person",
+    "name": "Ibrahim Niankara",
+    "url": "https://brassbe1982.github.io/"
+   }
+  },
+  {
+   "@type": "Course",
+   "name": "Generalized Panel Econometrics with R: Heterogeneity, Copula Dependence, Dynamics and Endogeneity",
+   "url": "https://brassbe1982.github.io/panelai-course/",
+   "description": "A master's, doctoral and professional course on panel data with heterogeneity, copula dependence, dynamics and endogeneity, taught with the PanelAI R package.",
+   "inLanguage": [
+    "en",
+    "fr"
+   ],
+   "educationalLevel": "Master's (QFEmirates Level 7) with a doctoral track",
+   "numberOfCredits": 3,
+   "provider": {
+    "@type": "CollegeOrUniversity",
+    "name": "Al Ain University",
+    "url": "https://aau.ac.ae/"
+   },
+   "instructor": {
+    "@type": "Person",
+    "name": "Ibrahim Niankara",
+    "url": "https://brassbe1982.github.io/"
+   }
+  }
+ ]
+}
+</script>
+```
 
 ---
 
