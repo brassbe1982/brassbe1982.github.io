@@ -3,6 +3,7 @@ project:
   output-dir: docs
   resources:
     - "files/"
+    - "59539aad9b76e4e4ee8ce95987b5a0c2.txt"
 
 description-meta: "Prof. Ibrahim Niankara is a Professor of Applied Economics and Digital Innovation at the College of Business, Al Ain University. He studies Applied Econometrics, Inference Economics, Agentic Innovation Economics, Digital Finance, Financial Inclusion, and International Economics. Founder of BRASS Digital Lab."
 author-meta: "Ibrahim Niankara"
