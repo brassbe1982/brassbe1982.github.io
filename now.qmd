@@ -6,7 +6,7 @@ title-block-banner: false
 
 ## BRASS Digital Lab
 
-I am the founder and director of the [**BRASS Digital Lab**](https://brassbe1982-bdlweb.share.connect.posit.cloud/){.external target="_blank"} — the first and only Regulatory Technology (RegTech) and Supervisory Technology (SupTech) firm covering all 76+ UAE accredited higher education institutions.
+I am the founder and director of the [**BRASS Digital Lab**](https://brassbe1982-bdlweb.share.connect.posit.cloud/){.external target="_blank"} — a pioneering digital innovation and technology solutions research lab that specializes in the design, development and deployment of intelligent digital systems for public institutions, private enterprises and development organizations.
 
 The Lab currently operates **4 live compliance platforms**, with **20 completed builds** and **52 in active development** — serving universities (Edu-RegTech: institutional compliance management) and government bodies (Edu-SupTech: real-time sector-wide oversight for MoHESR and CAA).
 

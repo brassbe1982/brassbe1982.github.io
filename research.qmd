@@ -5,7 +5,7 @@ description-meta: "Research interests, working papers, and current projects of P
 title-block-banner: false
 ---
 
-Prof. Niankara's research is conducted through the **[BRASS Digital Lab](https://brassbe1982-bdlweb.share.connect.posit.cloud/){.external target="_blank"}** — the UAE's first and only RegTech and SupTech firm covering all 76+ accredited higher education institutions — and the **Finance & Banking Department** at Al Ain University's College of Business. His work spans six interconnected research programmes, organized below.
+Prof. Niankara's research is conducted through the **[BRASS Digital Lab](https://brassbe1982-bdlweb.share.connect.posit.cloud/){.external target="_blank"}** — a pioneering digital innovation and technology solutions research lab that specializes in the design, development and deployment of intelligent digital systems for public institutions, private enterprises and development organizations — and the **Finance & Banking Department** at Al Ain University's College of Business. His work spans six interconnected research programmes, organized below.
 
 [🔬 Browse All 27 Working Papers on the BRASS Digital Lab Research Portal »](https://brassbe1982-bdlweb.share.connect.posit.cloud/research/index.html){.btn .btn-primary .external target="_blank"}
 
