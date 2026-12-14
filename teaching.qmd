@@ -2,6 +2,8 @@
 title: "Teaching"
 subtitle: "Applied Economics | Econometrics | Business Mathematics & Statistics | Research Methods"
 description-meta: "Courses taught by Prof. Ibrahim Niankara at Al Ain University, College of Business, and the websites of his graduate courses Economics of AI Inference with R, Generalized Panel Econometrics with R and Joint Outcomes with Copula Regression in R."
+description: "Teaching of Prof. Ibrahim Niankara (Al Ain University): doctoral, graduate and undergraduate courses, and three graduate course websites in English and French: Economics of AI Inference with R (AInferEcon), Generalized Panel Econometrics with R (PanelAI) and Joint Outcomes with Copula Regression in R (TriCopula)."
+keywords: ["Ibrahim Niankara", "teaching", "Al Ain University", "graduate course", "R", "Quarto", "copula regression", "trivariate copula", "vine copula", "distributional regression", "joint attainment", "sustainability analytics", "panel econometrics", "copula panel", "dynamic panel", "economics of AI inference", "token pricing", "AInferEcon", "PanelAI", "TriCopula", "MSc Business Data Analytics"]
 title-block-banner: false
 ---
 
@@ -56,6 +58,7 @@ Three outcomes, one model: distributional regression margins joined by Gaussian,
    "name": "Economics of AI Inference: Tokens, Markets and Growth with R",
    "url": "https://brassbe1982.github.io/ai-inference-course/",
    "description": "A master's and professional course on how AI inference is priced, measured, bought and competed for, taught with the AInferEcon R package.",
+   "keywords": "economics of AI inference, token pricing, price indices, AI agents, compute capacity, R, AInferEcon",
    "inLanguage": [
     "en",
     "fr"
@@ -78,6 +81,7 @@ Three outcomes, one model: distributional regression margins joined by Gaussian,
    "name": "Generalized Panel Econometrics with R: Heterogeneity, Copula Dependence, Dynamics and Endogeneity",
    "url": "https://brassbe1982.github.io/panelai-course/",
    "description": "A master's, doctoral and professional course on panel data with heterogeneity, copula dependence, dynamics and endogeneity, taught with the PanelAI R package.",
+   "keywords": "panel econometrics, correlated random effects, copula panel regression, dynamic panels, control functions, R, PanelAI",
    "inLanguage": [
     "en",
     "fr"
@@ -100,6 +104,7 @@ Three outcomes, one model: distributional regression margins joined by Gaussian,
    "name": "Joint Outcomes with Copula Regression in R: Trivariate Distributional Models for Cross-sections, Panels and Maps",
    "url": "https://brassbe1982.github.io/tricopula-course/",
    "description": "A master's, doctoral and professional course on modelling three outcomes jointly with distributional regression and copulas, in cross-sections, panels and maps, taught with the TriCopula R package.",
+   "keywords": "copula regression, trivariate copula, vine copula, distributional regression, joint attainment, sustainability, spatial panel, R, TriCopula",
    "inLanguage": [
     "en",
     "fr"
