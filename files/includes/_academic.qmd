@@ -64,7 +64,8 @@ https://badge.dimensions.ai/
   "https://github.com/brassbe1982",
   "https://business.aau.ac.ae/en/business/academic-staff/staff/ibrahim-niankara",
   "https://brassbe1982.github.io/ai-inference-course/",
-  "https://brassbe1982.github.io/panelai-course/"
+  "https://brassbe1982.github.io/panelai-course/",
+  "https://brassbe1982.github.io/tricopula-course/"
  ]
 }
 </script>

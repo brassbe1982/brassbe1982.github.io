@@ -47,6 +47,9 @@ website:
           - text: "Course website: Generalized Panel Econometrics with R"
             href: https://brassbe1982.github.io/panelai-course/
             target: _blank
+          - text: "Course website: Joint Outcomes with Copula Regression in R"
+            href: https://brassbe1982.github.io/tricopula-course/
+            target: _blank
       - text: Posts
         href: posts.qmd
       - text: BRASS Digital Lab
