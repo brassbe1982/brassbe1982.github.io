@@ -51,6 +51,9 @@ website:
           - text: "Course website: Joint Outcomes with Copula Regression in R"
             href: https://brassbe1982.github.io/tricopula-course/
             target: _blank
+          - text: "Course website: Generalized Roy Models of Human-AI Complementarity in R"
+            href: https://brassbe1982.github.io/royai-course/
+            target: _blank
       - text: Posts
         href: posts.qmd
       - text: BRASS Digital Lab

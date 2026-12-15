@@ -36,6 +36,9 @@ about:
     - text: "Course: Copula Regression"
       href: https://brassbe1982.github.io/tricopula-course/
       target: _blank
+    - text: "Course: Roy Models & AI"
+      href: https://brassbe1982.github.io/royai-course/
+      target: _blank
     - text: "AAU Profile"
       href: https://business.aau.ac.ae/en/business/academic-staff/staff/ibrahim-niankara
       target: _blank
@@ -105,7 +108,7 @@ His academic research is organized around two pioneering theoretical frameworks.
 
 Complementing this frontier agenda, his broader empirical program spans **Applied Econometrics**, **Digital Finance and Financial Inclusion**, **Open Innovation**, **Strategic Orientation Economics**, and **Development Economics** — with a geographic focus on Sub-Saharan Africa (Burkina Faso, WAEMU), the Gulf Cooperation Council, Europe and Central Asia, the Philippines, and the United States. His methods draw on Random Utility Theory, Bayesian approaches, spatial copula regression, Data Envelopment Analysis, Statistical Process Control, and machine-learning prescriptive analytics.
 
-He teaches across doctoral, graduate and undergraduate levels, and leads three new graduate courses built on his own R packages, each with a public course website: [**Economics of AI Inference with R**](https://brassbe1982.github.io/ai-inference-course/){.external target="_blank"} (AInferEcon), [**Generalized Panel Econometrics with R**](https://brassbe1982.github.io/panelai-course/){.external target="_blank"} (PanelAI) and [**Joint Outcomes with Copula Regression in R**](https://brassbe1982.github.io/tricopula-course/){.external target="_blank"} (TriCopula). See [Teaching](teaching.qmd).
+He teaches across doctoral, graduate and undergraduate levels, and leads four new graduate courses built on his own R packages, each with a public course website: [**Economics of AI Inference with R**](https://brassbe1982.github.io/ai-inference-course/){.external target="_blank"} (AInferEcon), [**Generalized Panel Econometrics with R**](https://brassbe1982.github.io/panelai-course/){.external target="_blank"} (PanelAI), [**Joint Outcomes with Copula Regression in R**](https://brassbe1982.github.io/tricopula-course/){.external target="_blank"} (TriCopula) and [**Generalized Roy Models of Human-AI Complementarity in R**](https://brassbe1982.github.io/royai-course/){.external target="_blank"} (RoyAI). See [Teaching](teaching.qmd).
 
 He has published in internationally recognized peer-reviewed journals including the *Journal of Open Innovation: Technology, Market, and Complexity*; the *Global Business and Economics Review*; *Human Behavior and Emerging Technologies*; the *International Journal of Finance & Economics*; the *African Journal of Science, Technology, Innovation and Development*; *Scientific African*; and *Global Ecology and Conservation*.
 

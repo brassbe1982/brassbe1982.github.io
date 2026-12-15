@@ -5,3 +5,4 @@ Sitemap: https://brassbe1982.github.io/sitemap.xml
 Sitemap: https://brassbe1982.github.io/ai-inference-course/sitemap.xml
 Sitemap: https://brassbe1982.github.io/panelai-course/sitemap.xml
 Sitemap: https://brassbe1982.github.io/tricopula-course/sitemap.xml
+Sitemap: https://brassbe1982.github.io/royai-course/sitemap.xml

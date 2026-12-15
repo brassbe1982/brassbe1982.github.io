@@ -1,9 +1,9 @@
 ---
 title: "Teaching"
 subtitle: "Applied Economics | Econometrics | Business Mathematics & Statistics | Research Methods"
-description-meta: "Courses taught by Prof. Ibrahim Niankara at Al Ain University, College of Business, and the websites of his graduate courses Economics of AI Inference with R, Generalized Panel Econometrics with R and Joint Outcomes with Copula Regression in R."
-description: "Teaching of Prof. Ibrahim Niankara (Al Ain University): doctoral, graduate and undergraduate courses, and three graduate course websites in English and French: Economics of AI Inference with R (AInferEcon), Generalized Panel Econometrics with R (PanelAI) and Joint Outcomes with Copula Regression in R (TriCopula)."
-keywords: ["Ibrahim Niankara", "teaching", "Al Ain University", "graduate course", "R", "Quarto", "copula regression", "trivariate copula", "vine copula", "distributional regression", "joint attainment", "sustainability analytics", "panel econometrics", "copula panel", "dynamic panel", "economics of AI inference", "token pricing", "AInferEcon", "PanelAI", "TriCopula", "MSc Business Data Analytics"]
+description-meta: "Courses taught by Prof. Ibrahim Niankara at Al Ain University, College of Business, and the websites of his graduate courses Economics of AI Inference with R, Generalized Panel Econometrics with R, Joint Outcomes with Copula Regression in R and Generalized Roy Models of Human-AI Complementarity in R."
+description: "Teaching of Prof. Ibrahim Niankara (Al Ain University): doctoral, graduate and undergraduate courses, and four graduate course websites in English and French: Economics of AI Inference with R (AInferEcon), Generalized Panel Econometrics with R (PanelAI), Joint Outcomes with Copula Regression in R (TriCopula) and Generalized Roy Models of Human-AI Complementarity in R (RoyAI)."
+keywords: ["Ibrahim Niankara", "teaching", "Al Ain University", "graduate course", "R", "Quarto", "copula regression", "trivariate copula", "vine copula", "distributional regression", "joint attainment", "sustainability analytics", "panel econometrics", "copula panel", "dynamic panel", "economics of AI inference", "token pricing", "AInferEcon", "PanelAI", "TriCopula", "generalized Roy model", "self-selection", "marginal treatment effects", "human-AI complementarity", "AI adoption", "RoyAI", "MSc Business Data Analytics"]
 title-block-banner: false
 ---
 
@@ -13,10 +13,10 @@ Prof. Niankara teaches doctoral, graduate, and undergraduate courses at the Coll
 
 ## Course Websites · New Graduate Courses
 
-Three new graduate courses, each built on an R package by Prof. Niankara, have their own public course websites, in English and French, with the full schedule, slides, labs, assessments and readings. All three carry 3 credit hours and are proposed as electives in the MSc Business Data Analytics at Al Ain University (subject to approval), with a professional certificate track.
+Four new graduate courses, each built on an R package by Prof. Niankara, have their own public course websites, in English and French, with the full schedule, slides, labs, assessments and readings. All four carry 3 credit hours and are proposed as electives in the MSc Business Data Analytics at Al Ain University (subject to approval), with a professional certificate track.
 
 ::: {.grid}
-::: {.g-col-12 .g-col-md-6 .g-col-lg-4}
+::: {.g-col-12 .g-col-md-6}
 ::: {.course-card style="border: 1px solid #d5dee5; border-left: 5px solid #1A3A5C; border-radius: .6rem; padding: 1rem 1.2rem; height: 100%;"}
 ### [Economics of AI Inference with R](https://brassbe1982.github.io/ai-inference-course/){target="_blank"}
 *Tokens, markets and growth* · built on the **AInferEcon** R package
@@ -26,7 +26,7 @@ How AI inference is priced, measured, bought and competed for: token tariffs, qu
 [Visit the course website »](https://brassbe1982.github.io/ai-inference-course/){.btn .btn-primary target="_blank"} [Version française](https://brassbe1982.github.io/ai-inference-course/fr/){.btn .btn-outline-primary target="_blank"}
 :::
 :::
-::: {.g-col-12 .g-col-md-6 .g-col-lg-4}
+::: {.g-col-12 .g-col-md-6}
 ::: {.course-card style="border: 1px solid #d5dee5; border-left: 5px solid #1A3A5C; border-radius: .6rem; padding: 1rem 1.2rem; height: 100%;"}
 ### [Generalized Panel Econometrics with R](https://brassbe1982.github.io/panelai-course/){target="_blank"}
 *Heterogeneity, copula dependence, dynamics and endogeneity* · built on the **PanelAI** R package
@@ -36,7 +36,7 @@ Panel data beyond fixed effects: correlated random effects, multivariate copula 
 [Visit the course website »](https://brassbe1982.github.io/panelai-course/){.btn .btn-primary target="_blank"} [Version française](https://brassbe1982.github.io/panelai-course/fr/){.btn .btn-outline-primary target="_blank"}
 :::
 :::
-::: {.g-col-12 .g-col-md-6 .g-col-lg-4}
+::: {.g-col-12 .g-col-md-6}
 ::: {.course-card style="border: 1px solid #d5dee5; border-left: 5px solid #1A3A5C; border-radius: .6rem; padding: 1rem 1.2rem; height: 100%;"}
 ### [Joint Outcomes with Copula Regression in R](https://brassbe1982.github.io/tricopula-course/){target="_blank"}
 *Trivariate distributional models for cross-sections, panels and maps* · built on the **TriCopula** R package
@@ -44,6 +44,16 @@ Panel data beyond fixed effects: correlated random effects, multivariate copula 
 Three outcomes, one model: distributional regression margins joined by Gaussian, Student-t or vine copulas whose dependence varies with covariates; inference after model selection; joint attainment of economic, social and environmental thresholds; dynamic panels with random effects, transitions and resilience; spatial fields and joint risk maps. 14 weeks, 12 Quarto labs, master's, doctoral and professional tracks.
 
 [Visit the course website »](https://brassbe1982.github.io/tricopula-course/){.btn .btn-primary target="_blank"} [Version française](https://brassbe1982.github.io/tricopula-course/fr/){.btn .btn-outline-primary target="_blank"}
+:::
+:::
+::: {.g-col-12 .g-col-md-6}
+::: {.course-card style="border: 1px solid #d5dee5; border-left: 5px solid #1A3A5C; border-radius: .6rem; padding: 1rem 1.2rem; height: 100%;"}
+### [Generalized Roy Models of Human-AI Complementarity in R](https://brassbe1982.github.io/royai-course/){target="_blank"}
+*Selection, treatment effects and copulas* · built on the **RoyAI** R package
+
+Who chooses to work with AI, and what do they gain? Roy (1951) self-selection extended to human-only, AI-augmented and AI-dominant work: Heckman two-step and maximum likelihood, ATE, ATT, ATU, LATE and marginal treatment effects, multinomial selection, copula dependence with a multistart regularity guard, continuous AI-use intensity and dynamic learning of complementarity, applied to PIAAC skills data linked to O\*NET AI exposure. 14 weeks, 12 Quarto labs, master's, doctoral and professional tracks.
+
+[Visit the course website »](https://brassbe1982.github.io/royai-course/){.btn .btn-primary target="_blank"} [Version française](https://brassbe1982.github.io/royai-course/fr/){.btn .btn-outline-primary target="_blank"}
 :::
 :::
 :::
@@ -105,6 +115,29 @@ Three outcomes, one model: distributional regression margins joined by Gaussian,
    "url": "https://brassbe1982.github.io/tricopula-course/",
    "description": "A master's, doctoral and professional course on modelling three outcomes jointly with distributional regression and copulas, in cross-sections, panels and maps, taught with the TriCopula R package.",
    "keywords": "copula regression, trivariate copula, vine copula, distributional regression, joint attainment, sustainability, spatial panel, R, TriCopula",
+   "inLanguage": [
+    "en",
+    "fr"
+   ],
+   "educationalLevel": "Master's (QFEmirates Level 7) with a doctoral track",
+   "numberOfCredits": 3,
+   "provider": {
+    "@type": "CollegeOrUniversity",
+    "name": "Al Ain University",
+    "url": "https://aau.ac.ae/"
+   },
+   "instructor": {
+    "@type": "Person",
+    "name": "Ibrahim Niankara",
+    "url": "https://brassbe1982.github.io/"
+   }
+  },
+  {
+   "@type": "Course",
+   "name": "Generalized Roy Models of Human-AI Complementarity in R: Selection, Treatment Effects and Copulas",
+   "url": "https://brassbe1982.github.io/royai-course/",
+   "description": "A master's, doctoral and professional course on self-selection into human-only, AI-augmented and AI-dominant work with generalized Roy models, treatment effects, marginal treatment effects and copulas, taught with the RoyAI R package.",
+   "keywords": "generalized Roy model, self-selection, Heckman selection, marginal treatment effects, copula, human-AI complementarity, AI adoption, PIAAC, O*NET, R, RoyAI",
    "inLanguage": [
     "en",
     "fr"
