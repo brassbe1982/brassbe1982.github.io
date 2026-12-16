@@ -1,0 +1,19 @@
+---
+title: "Le développement du vaccin contre la COVID-19 dans un système d'innovation à quadruple hélice : le cas des Émirats arabes unis"
+description: "Cet article du Journal of Open Innovation met au jour, par la modélisation des choix discrets, les préférences de la société civile, la quatrième hélice, dans le système d'innovation qui a développé le vaccin contre la COVID-19 aux Émirats."
+date: 2020-10-01
+categories: [article, économie-de-la-santé, Émirats, covid-19, innovation-ouverte]
+image: ../../files/images/vaccine-innovation.svg
+---
+
+## Résumé
+
+Cet article, publié dans le *Journal of Open Innovation: Technology, Market and Complexity*, étudie le **système d'innovation à quadruple hélice** mobilisé pour le développement du vaccin contre la COVID-19 aux Émirats arabes unis, un cadre qui réunit l'université, l'industrie, l'État et la société civile (la « quatrième hélice »).
+
+À partir d'une modélisation des choix discrets sur des données d'enquête primaires, l'étude met au jour les préférences du grand public émirien concernant les voies de développement du vaccin, les délais d'autorisation réglementaire et les stratégies des campagnes de vaccination. L'analyse montre que les préférences de la société civile diffèrent sensiblement du discours officiel, ce qui souligne l'importance d'intégrer les préférences du public dans la préparation aux pandémies et la conception du déploiement des vaccins.
+
+Cet article s'accompagne d'un article de données complémentaire (Muqattash et al., 2020, *Data in Brief*) qui rend publiques l'ensemble des données de l'enquête.
+
+## Référence
+
+Niankara, I., Muqattash, R., Niankara, A., Traoret, R. I. (2020). COVID-19 Vaccine Development in a Quadruple Helix Innovation System: Uncovering the Preferences of the Fourth Helix in the UAE. *Journal of Open Innovation: Technology, Market and Complexity*, 6(4), 132. doi:[10.3390/joitmc6040132](https://doi.org/10.3390/joitmc6040132){.external target="_blank"}

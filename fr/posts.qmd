@@ -1,0 +1,14 @@
+---
+title: "Billets"
+description-meta: "Actualités, articles, événements et nouvelles du professeur Ibrahim Niankara"
+title-block-banner: false
+listing:
+  contents: posts
+  sort: "date desc"
+  type: default
+  categories: true
+  sort-ui: false
+  filter-ui: false
+  fields: [image, date, title, description, categories]
+page-layout: full
+---

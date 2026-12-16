@@ -1,0 +1,19 @@
+---
+title: "Inclusion financière formelle et services financiers mobiles chez les femmes au Burkina Faso"
+description: "Nouvel article dans Human Behavior and Emerging Technologies sur le lien endogène entre l'accès aux télécommunications mobiles et intelligentes et l'usage des services financiers mobiles par les femmes au Burkina Faso après la COVID-19."
+date: 2025-01-01
+categories: [article, inclusion-financière, afrique, fintech]
+image: ../../files/images/fintech-africa.svg
+---
+
+## Résumé
+
+Cet article, publié dans *Human Behavior and Emerging Technologies*, étudie le lien endogène entre l'accès aux services de télécommunication mobiles et intelligents (MSTS) et l'usage des services financiers mobiles (MFS) par les femmes au Burkina Faso après la COVID-19, en mettant l'accent sur le rôle médiateur de l'inclusion financière formelle.
+
+À partir des données de l'EDS 2021 portant sur 17 659 femmes de 15 à 49 ans, nous recourons à une **régression trivariée semi-paramétrique spatiale par copules** pour traiter l'endogénéité. L'originalité de l'étude tient à l'usage pionnier d'une modélisation économétrique avancée pour démêler les liens de causalité entre l'accès aux MSTS, l'inclusion financière formelle et l'usage des MFS par les femmes, dans un pays africain à faible revenu sortant d'une crise, où les écarts entre hommes et femmes dans l'accès au mobile restent marqués.
+
+Les résultats montrent une association positive entre l'accès des femmes aux MSTS et leur usage des MFS, l'inclusion financière formelle constituant un canal de médiation essentiel. Ces résultats ont des implications directes pour les ODD 5 (égalité entre les sexes) et 9.c (accès aux technologies).
+
+## Référence
+
+Niankara, I., Rahrouh, M. N., & Traoret, R. I. (2025). Formal financial inclusion and the nexus between access to mobile and smart telecommunication services and usage of mobile financial services among women in Burkina Faso post-COVID-19 era. *Human Behavior and Emerging Technologies*, 2025(1), 6040068. doi:[10.1155/hbe2/6040068](https://doi.org/10.1155/hbe2/6040068){.external target="_blank"}

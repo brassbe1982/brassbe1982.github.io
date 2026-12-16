@@ -555,15 +555,15 @@ body { background: #f0f4f9; font-family: "Inter", "Segoe UI", sans-serif; }
   <span class="sp-section-count" style="background:var(--c-com);">2 Platforms</span>
 </h2>
 <p class="sp-section-sub">
-  Production-grade commercial platforms built for the UAE higher education sector —
-  deployed as part of BRASS DIGITAL LAB's Iteration-0: one institutional
-  Edu-RegTech platform and the overarching Edu-SupTech supervision portal,
-  both powered by the MoHESR OBEF v11 outcome-based evaluation framework.
+  Production-grade intelligent digital systems built by BRASS DIGITAL LAB for
+  the UAE higher education sector: one institutional performance platform and
+  one sector-wide platform for the higher education authorities, both powered by
+  the MoHESR OBEF v11 outcome-based evaluation framework.
 </p>
 
-<!-- Sub-label: Edu-RegTech -->
+<!-- Sub-label: institutional platform -->
 <span class="sp-sub-label"
-      style="--accent:var(--c-com);">Edu-RegTech Platform</span>
+      style="--accent:var(--c-com);">Institutional Platform</span>
 
 <details class="sp-details" id="com-01"
          style="--accent:var(--c-com); --accent-l:var(--c-com-l); --accent-b:var(--c-com-b);">
@@ -571,12 +571,12 @@ body { background: #f0f4f9; font-family: "Inter", "Segoe UI", sans-serif; }
     <div class="sp-summary-left">
       <div class="sp-icon-wrap">🎓</div>
       <div class="sp-summary-text">
-        <span class="sp-kicker-sm">Edu-RegTech &nbsp;·&nbsp; Outcome-Based Evaluation · American University in Dubai</span>
-        <strong class="sp-platform-name">AUD OBF Platform — Edu-RegTech</strong>
+        <span class="sp-kicker-sm">Institutional Platform &nbsp;·&nbsp; Outcome-Based Evaluation · American University in Dubai</span>
+        <strong class="sp-platform-name">AUD OBF Platform</strong>
         <span class="sp-platform-meta">
           <span class="sp-badge sp-badge-cat">Commercialisation</span>
           <span class="sp-badge sp-badge-stack">R Shiny &nbsp;·&nbsp; shinyapps.io</span>
-          <span class="sp-badge" style="background:#b9411c; color:#fff;">Edu-RegTech</span>
+          <span class="sp-badge" style="background:#b9411c; color:#fff;">Institutional</span>
           <span class="sp-badge sp-badge-live">● Live</span>
         </span>
       </div>
@@ -591,10 +591,8 @@ body { background: #f0f4f9; font-family: "Inter", "Segoe UI", sans-serif; }
   </summary>
   <div class="sp-body">
     <p class="sp-desc">
-      A commercial <em>Edu-RegTech</em> platform developed for the
-      <em>American University in Dubai (AUD)</em> as part of BRASS DIGITAL LAB's
-      Iteration-0 — a full-sector deployment covering all 76 UAE-accredited
-      Higher Education Institutions. Built on the
+      An intelligent digital platform developed by BRASS DIGITAL LAB for the
+      <em>American University in Dubai (AUD)</em>. Built on the
       <strong>MoHESR Outcome-Based Evaluation Framework (OBEF v11)</strong>,
       the platform enables AUD to track, report, and benchmark its performance
       across 6 pillars and 24 KPIs — covering employment outcomes, learning outcomes,
@@ -602,7 +600,7 @@ body { background: #f0f4f9; font-family: "Inter", "Segoe UI", sans-serif; }
       in compliance with CAA accreditation requirements.
     </p>
     <div class="sp-toolbar-inner">
-      <span class="sp-toolbar-title">🖥 AUD Edu-RegTech Platform — OBF v9 (OBEF v11)</span>
+      <span class="sp-toolbar-title">🖥 AUD OBF Platform — OBF v9 (OBEF v11)</span>
       <a class="sp-open-btn"
          href="https://brassbe1982.shinyapps.io/BRASS-DIGITAL-LAB-AUD-OBF-VERS9/"
          target="_blank" rel="noopener noreferrer">↗ Open in New Tab</a>
@@ -612,7 +610,7 @@ body { background: #f0f4f9; font-family: "Inter", "Segoe UI", sans-serif; }
         class="sp-frame"
         data-src="https://brassbe1982.shinyapps.io/BRASS-DIGITAL-LAB-AUD-OBF-VERS9/"
         src=""
-        title="AUD Edu-RegTech — Outcome-Based Framework Evaluation Platform"
+        title="AUD — Outcome-Based Framework Evaluation Platform"
         loading="lazy"
         referrerpolicy="strict-origin-when-cross-origin"
         allow="fullscreen; clipboard-read; clipboard-write"
@@ -629,9 +627,9 @@ body { background: #f0f4f9; font-family: "Inter", "Segoe UI", sans-serif; }
   </div>
 </details>
 
-<!-- Sub-label: Edu-SupTech -->
+<!-- Sub-label: sector-wide platform -->
 <span class="sp-sub-label"
-      style="--accent:var(--c-com);">Edu-SupTech Platform</span>
+      style="--accent:var(--c-com);">Sector-Wide Platform</span>
 
 <details class="sp-details" id="com-02"
          style="--accent:var(--c-com); --accent-l:var(--c-com-l); --accent-b:var(--c-com-b);">
@@ -639,12 +637,12 @@ body { background: #f0f4f9; font-family: "Inter", "Segoe UI", sans-serif; }
     <div class="sp-summary-left">
       <div class="sp-icon-wrap">🏛</div>
       <div class="sp-summary-text">
-        <span class="sp-kicker-sm">Edu-SupTech &nbsp;·&nbsp; MoHESR &amp; CAA UAE · Sector-Wide Supervision</span>
-        <strong class="sp-platform-name">MoHESR–CAA Edu-SupTech Platform</strong>
+        <span class="sp-kicker-sm">Sector-Wide Platform &nbsp;·&nbsp; MoHESR &amp; CAA UAE</span>
+        <strong class="sp-platform-name">MoHESR–CAA OBF Platform</strong>
         <span class="sp-platform-meta">
           <span class="sp-badge sp-badge-cat">Commercialisation</span>
           <span class="sp-badge sp-badge-stack">R Shiny &nbsp;·&nbsp; shinyapps.io</span>
-          <span class="sp-badge" style="background:#1a5276; color:#fff;">Edu-SupTech</span>
+          <span class="sp-badge" style="background:#1a5276; color:#fff;">Sector-wide</span>
           <span class="sp-badge sp-badge-live">● Live</span>
         </span>
       </div>
@@ -659,17 +657,17 @@ body { background: #f0f4f9; font-family: "Inter", "Segoe UI", sans-serif; }
   </summary>
   <div class="sp-body">
     <p class="sp-desc">
-      A commercial <em>Edu-SupTech</em> platform developed for the
+      An intelligent digital platform developed by BRASS DIGITAL LAB for the
       <em>Ministry of Higher Education &amp; Scientific Research (MoHESR)</em> and
       the <em>Commission for Academic Accreditation (CAA)</em> — the UAE's central
-      higher education regulatory body. This platform aggregates OBEF v11 performance
-      data from all 76 accredited HEIs, enabling real-time sector-wide supervision,
+      higher education authority. The platform brings together OBEF v11 performance
+      data from accredited HEIs, enabling real-time sector-wide monitoring,
       risk monitoring, review cycle management, stipulation compliance tracking,
       and executive-level decision support — replacing fragmented manual reporting
       with a unified, live digital governance infrastructure.
     </p>
     <div class="sp-toolbar-inner">
-      <span class="sp-toolbar-title">🖥 MoHESR–CAA Edu-SupTech Platform — OBF v1 (OBEF v11)</span>
+      <span class="sp-toolbar-title">🖥 MoHESR–CAA OBF Platform — OBF v1 (OBEF v11)</span>
       <a class="sp-open-btn"
          href="https://brassbe1982.shinyapps.io/BRASS-DIGITAL-LAB-MoHESR-CAA-OBF-V01/"
          target="_blank" rel="noopener noreferrer">↗ Open in New Tab</a>
@@ -679,7 +677,7 @@ body { background: #f0f4f9; font-family: "Inter", "Segoe UI", sans-serif; }
         class="sp-frame"
         data-src="https://brassbe1982.shinyapps.io/BRASS-DIGITAL-LAB-MoHESR-CAA-OBF-V01/"
         src=""
-        title="MoHESR–CAA Edu-SupTech — Outcome-Based Framework Evaluation Platform"
+        title="MoHESR–CAA — Outcome-Based Framework Evaluation Platform"
         loading="lazy"
         referrerpolicy="strict-origin-when-cross-origin"
         allow="fullscreen; clipboard-read; clipboard-write"

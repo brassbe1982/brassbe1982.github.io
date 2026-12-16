@@ -1,0 +1,240 @@
+---
+title: "Recherche"
+subtitle: "Économétrie appliquée · Économie de l'inférence · Économie de l'innovation agentique · Finance numérique · Économie internationale"
+description-meta: "Thèmes de recherche, documents de travail et projets en cours du professeur Ibrahim Niankara, Université d'Al Ain. Programmes de recherche du BRASS Digital Lab."
+title-block-banner: false
+---
+
+Les recherches du professeur Niankara sont menées au sein du **[BRASS Digital Lab](https://brassbe1982-bdlweb.share.connect.posit.cloud/){.external target="_blank"}**, un laboratoire de recherche pionnier en innovation numérique et en solutions technologiques, spécialisé dans la conception, le développement et le déploiement de systèmes numériques intelligents pour les institutions publiques, les entreprises privées et les organisations de développement, ainsi qu'au **Département de finance et banque** de la Faculté de gestion de l'Université d'Al Ain. Ses travaux couvrent six programmes de recherche interdépendants, présentés ci-dessous. Les titres des articles sont donnés dans leur langue de rédaction.
+
+[🔬 Parcourir les 27 documents de travail sur le portail de recherche du BRASS Digital Lab »](https://brassbe1982-bdlweb.share.connect.posit.cloud/research/index.html){.btn .btn-primary .external target="_blank"}
+
+---
+
+## ⚡ Économie de l'inférence
+
+[Voir tous les articles d'économie de l'inférence →](https://brassbe1982-bdlweb.share.connect.posit.cloud/research/#category=Inference%20Economics){.external target="_blank"}
+
+Le volet fondateur et pionnier de son programme de recherche. L'*économie de l'inférence* traite le **jeton d'inférence en IA**, la marchandise élémentaire qui donne accès à la cognition des machines, comme un bien économique à part entière, doté d'une offre, d'une demande, d'un prix, d'effets sur le bien-être et de conséquences distributives.
+
+**Concepts théoriques centraux :**
+
+- **Fonction de production de jetons** : formalise la manière dont la capacité d'inférence en IA est produite à partir du calcul, des données et du capital de modèles.
+- **Courbe de Kuznets des jetons** : relation en U inversé entre l'intensité d'usage des jetons d'IA et les inégalités économiques.
+- **Paradoxe de Jevons des jetons d'IA** : les gains d'efficacité de l'inférence peuvent, paradoxalement, accroître la demande agrégée de calcul cognitif.
+
+**Documents de travail :**
+
+::: {.callout-note appearance="minimal"}
+**[The Inference Economy: Token Consumption, Software Productivity, and Jevons Paradox Dynamics in Artificial Intelligence](https://brassbe1982-bdlweb.share.connect.posit.cloud/research/Inference-economy-token-consumption-productivity-and-Jevons-paradox-dynamics-in-ai.html){.external target="_blank"}**
+Propose et valide trois relations économiques nouvelles, la fonction de production de jetons, la courbe de Kuznets des jetons et le paradoxe de Jevons des jetons d'IA, à l'aide d'un cadre de simulation calibré. *34 min de lecture · mai 2026*
+:::
+
+::: {.callout-note appearance="minimal"}
+**[Tokens as Technology: AI Inference, Labor Augmentation, and Long-Run Software Productivity Growth](https://brassbe1982-bdlweb.share.connect.posit.cloud/research/tokens-as-technology.html){.external target="_blank"}**
+Développe une théorie de la croissance macroéconomique dans laquelle les jetons d'inférence en IA entrent dans la fonction de production de logiciels comme une technologie neutre au sens de Harrod, qui augmente le travail. *33 min de lecture · mai 2026*
+:::
+
+::: {.callout-note appearance="minimal"}
+**[Joint Scope–Scale Efficiency in Token Consumption under Parallelised Inference: Theory and Empirical Evidence from Large Language Model Systems](https://brassbe1982-bdlweb.share.connect.posit.cloud/research/qa-proj6-inference-efficiency.html){.external target="_blank"}**
+Introduit un cadre fondé sur la théorie de la production qui démontre que la capacité des modèles et l'étendue des tâches sont complémentaires dans l'efficacité de l'inférence des grands modèles de langage, avec des résultats empiriques tirés d'une plateforme déployée dans 52 établissements. *39 min de lecture · avril 2026*
+:::
+
+::: {.callout-note appearance="minimal"}
+**[The Transformative Role of Model Context Protocol (MCP) in the AI-Driven API Economy](https://brassbe1982-bdlweb.share.connect.posit.cloud/research/qa-proj8-mcp-api-economy.html){.external target="_blank"}**
+Étude quasi expérimentale en doubles différences sur 10 000 entreprises simulées : l'adoption du MCP réduit les coûts d'intégration de 29,77 à 32,38 % et augmente le volume d'appels d'API. *33 min de lecture · avril 2026*
+:::
+
+::: {.callout-note appearance="minimal"}
+**[Inference Economics in the AI Era: Research Programme](https://brassbe1982-bdlweb.share.connect.posit.cloud/research/inference-economics-forthcoming.html){.external target="_blank"}**
+Présentation du programme de recherche à paraître : économie des marchés de l'inférence en IA, tarification du calcul, dynamique de l'inférence à la demande et trajectoires du coût marginal. *Juin 2026*
+:::
+
+---
+
+## 🤖 Économie de l'innovation agentique
+
+[Voir tous les articles d'économie de l'innovation agentique →](https://brassbe1982-bdlweb.share.connect.posit.cloud/research/#category=Agentic%20Innovation%20Economics){.external target="_blank"}
+
+L'*économie de l'innovation agentique* (AIE) étend la théorie classique de la croissance endogène à l'émergence d'**agents d'IA autonomes** qui innovent de manière indépendante aux côtés des chercheurs humains, et étudie leurs effets sur les écosystèmes d'innovation, la dynamique des marchés, les frontières des entreprises et la croissance économique.
+
+**Documents de travail :**
+
+::: {.callout-note appearance="minimal"}
+**[Agentic Innovation Economics: Autonomous AI Agents and the Future of Endogenous Technological Change](https://brassbe1982-bdlweb.share.connect.posit.cloud/research/ai-agents-and-endogenous-technological-change.html){.external target="_blank"}**
+Présente le cadre théorique formel de l'AIE, qui étend la théorie de la croissance endogène aux agents d'IA autonomes. *46 min de lecture · avril 2026*
+:::
+
+::: {.callout-note appearance="minimal"}
+**[A Complete Formal Endogenous Growth Model with Autonomous AI Innovation Agents: Theory, Equilibrium, and Simulation](https://brassbe1982-bdlweb.share.connect.posit.cloud/research/growth-model-with-autonomous-ai-innovation-agents.html){.external target="_blank"}**
+Un modèle formel complet de croissance endogène où des agents d'IA autonomes innovent de manière indépendante aux côtés des chercheurs humains, avec une analyse d'équilibre et des résultats de simulation complets. *47 min de lecture · avril 2026*
+:::
+
+::: {.callout-note appearance="minimal"}
+**[The Impact of Artificial Intelligence on Fresh Graduate Labor Demand: A Theoretical and Empirical Analysis with Industry and Firm Heterogeneity](https://brassbe1982-bdlweb.share.connect.posit.cloud/research/ai-graduate-labor-demand-agentic.html){.external target="_blank"}**
+Communication à une conférence IEEE qui modélise le double rôle de l'IA, substitution et complémentarité, dans la demande de travail des jeunes diplômés, à l'aide d'un cadre de production CES, d'une simulation de Monte-Carlo et d'une analyse des politiques publiques. *34 min de lecture · mars 2026*
+:::
+
+::: {.callout-note appearance="minimal"}
+**[Agentic Innovation Economics: Research Programme](https://brassbe1982-bdlweb.share.connect.posit.cloud/research/agentic-innovation-economics-forthcoming.html){.external target="_blank"}**
+Programme de recherche à paraître sur l'innovation économique fondée sur les agents : comment les agents d'IA autonomes transforment les écosystèmes d'innovation, la dynamique des marchés et les frontières des entreprises. *Juillet 2026*
+:::
+
+---
+
+## 🏛️ Recherches liées à l'OBEF
+
+[Voir tous les articles liés à l'OBEF →](https://brassbe1982-bdlweb.share.connect.posit.cloud/research/#category=OBEF%20related%20Research){.external target="_blank"}
+
+Recherches sur le **cadre d'évaluation fondé sur les résultats des Émirats arabes unis (OBF)**, l'exigence du MoHESR qui a réorienté l'évaluation des performances de l'enseignement supérieur émirien des moyens vers des résultats mesurables. Ce programme fournit les fondements académiques des systèmes numériques intelligents que le BRASS Digital Lab conçoit pour l'assurance qualité de l'enseignement supérieur.
+
+**Documents de travail :**
+
+::: {.callout-note appearance="minimal"}
+**[Digital Fair Trade Platforms for Supervision and Regulatory Compliance in Higher Education: A Cross-Border Development Finance Model](https://brassbe1982-bdlweb.share.connect.posit.cloud/research/obf-digital-fair-trade.html){.external target="_blank"}**
+Un modèle formel d'économie des plateformes pour une plateforme numérique de commerce équitable au service de la régulation de l'enseignement supérieur aux Émirats (DFT-HER), combinant conception de mécanismes et calibrage par Monte-Carlo. *31 min de lecture · avril 2026*
+:::
+
+::: {.callout-note appearance="minimal"}
+**[Regulation-Induced Innovation in Higher Education: The UAE's Edu-RegTech Market under the Outcome-Based Evaluation Framework](https://brassbe1982-bdlweb.share.connect.posit.cloud/research/obf-regulation-innovation.html){.external target="_blank"}**
+Analyse comment l'OBF des Émirats fait naître un nouveau marché de solutions numériques d'assurance qualité. Un modèle économique formel et une simulation de Monte-Carlo portant sur une centaine d'établissements émiriens mettent en évidence une dynamique marquée d'émergence du marché. *23 min de lecture · avril 2026*
+:::
+
+::: {.callout-note appearance="minimal"}
+**[The Digital Imperative in Outcomes-Based Quality Assurance: Causal Evidence and a Proposed Institutional Intelligence Platform for UAE HEIs](https://brassbe1982-bdlweb.share.connect.posit.cloud/research/obf-digital-imperative.html){.external target="_blank"}**
+Recourt à une méthode mixte, une analyse qualitative des politiques et une simulation en doubles différences sur un panel synthétique de 76 établissements émiriens, pour mesurer l'effet causal de l'adoption de plateformes numériques sur la conformité à l'OBF. *23 min de lecture · avril 2026*
+:::
+
+---
+
+## 🌐 Numérisation, inclusion et développement
+
+[Voir tous les articles sur la numérisation, l'inclusion et le développement →](https://brassbe1982-bdlweb.share.connect.posit.cloud/research/#category=Digitalization%20Inclusion%20and%20Development){.external target="_blank"}
+
+Analyses empiriques de la manière dont l'inclusion numérique et financière transforme le bien-être des ménages, la productivité des entreprises, l'accès au crédit et le développement, avec un ancrage géographique au Burkina Faso, dans l'UEMOA, aux Émirats arabes unis et dans l'économie mondiale ouverte.
+
+**Documents de travail :**
+
+::: {.callout-note appearance="minimal"}
+**[Application of Advanced Statistical Process Control Methodologies to Regional Consumption Process Monitoring: Evidence from the WAEMU Bloc](https://brassbe1982-bdlweb.share.connect.posit.cloud/research/paper11-waemu-consumption-process-monitoring.html){.external target="_blank"}**
+Applique pour la première fois la maîtrise statistique des procédés à des phénomènes économiques régionaux, à partir des enquêtes EHCVM auprès des ménages (2018/2019 et 2021/2022) dans les 103 strates de l'UEMOA. *79 min de lecture · avril 2026*
+:::
+
+::: {.callout-note appearance="minimal"}
+**[Financial Inclusion Effects on Firms' Quality Certification and Sales Performance](https://brassbe1982-bdlweb.share.connect.posit.cloud/research/paper12-financial-inclusion-quality-certification-sales.html){.external target="_blank"}**
+Examine comment l'inclusion financière formelle, les stratégies numériques et la certification qualité internationale influencent conjointement les ventes des entreprises, à partir de données sur 96 952 entreprises. *34 min de lecture · avril 2026*
+:::
+
+::: {.callout-note appearance="minimal"}
+**[Formal Financial Inclusion and Firms' Access to Operational Credit Facilities in the Open Banking Era](https://brassbe1982-bdlweb.share.connect.posit.cloud/research/paper13-financial-inclusion-operational-credit-open-banking.html){.external target="_blank"}**
+Étudie l'effet de l'inclusion financière formelle (FFI) sur l'accès des entreprises aux découverts et aux lignes de crédit à l'ère de l'open banking. *29 min de lecture · avril 2026*
+:::
+
+::: {.callout-note appearance="minimal"}
+**[Digital and Financial Inclusion in Burkina Faso: Impacts on Household Welfare and the Mediating Role of the COVID-19 Pandemic](https://brassbe1982-bdlweb.share.connect.posit.cloud/research/paper14-digital-financial-inclusion-burkina-faso-household-welfare.html){.external target="_blank"}**
+Examine comment la possession d'un téléphone mobile, l'accès à Internet et la détention d'un compte bancaire influencent la consommation alimentaire et non alimentaire des ménages au Burkina Faso, à partir des données EHCVM. *38 min de lecture · avril 2026*
+:::
+
+::: {.callout-note appearance="minimal"}
+**[Open Banking Maturity, Financial Inclusion, and Firm Productivity: Global Evidence from Enterprise Surveys](https://brassbe1982-bdlweb.share.connect.posit.cloud/research/paper15-open-banking-maturity-financial-inclusion-firm-productivity.html){.external target="_blank"}**
+Étudie comment la maturité nationale de l'open banking et l'inclusion financière des entreprises influencent conjointement l'accès au crédit et la productivité du travail dans l'économie mondiale. *32 min de lecture · avril 2026*
+:::
+
+::: {.callout-note appearance="minimal"}
+**[Trading in Digital Financial Markets: A Microeconometric Analysis of Retail Investment Demand in the UAE](https://brassbe1982-bdlweb.share.connect.posit.cloud/research/paper17-trading-demand-UAE.html){.external target="_blank"}**
+Construit et estime une fonction de demande de transactions microfondée pour les investisseurs particuliers aux Émirats, à partir d'un échantillon synthétique de 10 000 investisseurs actifs en ligne. *48 min de lecture · avril 2026*
+:::
+
+---
+
+## 📈 Économie de l'orientation stratégique
+
+[Voir tous les articles d'économie de l'orientation stratégique →](https://brassbe1982-bdlweb.share.connect.posit.cloud/research/#category=Strategic%20Orientation%20Economics){.external target="_blank"}
+
+Analyse formelle et empirique de la manière dont les orientations stratégiques des entreprises (stratégie numérique, certification qualité, architecture de gouvernance et stratégies d'épargne) déterminent leurs performances dans des environnements institutionnels hétérogènes.
+
+**Documents de travail :**
+
+::: {.callout-note appearance="minimal"}
+**[Evaluating the Influence of Digital Strategy on the Interplay between Quality Certification and Sales Performance Using Data Science and Machine Learning Algorithms](https://brassbe1982-bdlweb.share.connect.posit.cloud/research/digital-strategy-quality-certification-sales.html){.external target="_blank"}**
+Publié dans le *Journal of Open Innovation* (vol. 10, n° 3, 2024). Régression bivariée par copule de Gumbel sur 121 429 entreprises des enquêtes de la Banque mondiale auprès des entreprises, dans 148 économies. *31 min de lecture*
+:::
+
+::: {.callout-note appearance="minimal"}
+**[Comparative Saving Strategy Effectiveness Analysis in the Global Economy: A Multidimensional Dominance Approach Using the 2025 Global Findex Database](https://brassbe1982-bdlweb.share.connect.posit.cloud/research/paper18-saving-strategy-effectiveness-analysis-wbes.html){.external target="_blank"}**
+Les individus combinent stratégiquement comptes bancaires formels, monnaie mobile et tontines : cet article construit un indice de stratégie d'épargne pour comparer leur dominance en termes de bien-être à l'échelle mondiale. *48 min de lecture · avril 2026*
+:::
+
+::: {.callout-note appearance="minimal"}
+**[Comparative Effectiveness Analysis of Firms' External Validation and Market Signaling Strategies in Europe, Central Asia and MENA Markets](https://brassbe1982-bdlweb.share.connect.posit.cloud/research/firms-external-validation-and-market-signaling-strategies-eca-mena.html){.external target="_blank"}**
+Sur des marchés d'Europe, d'Asie centrale et du Moyen-Orient et Afrique du Nord marqués par l'asymétrie d'information et l'hétérogénéité institutionnelle, les entreprises font des choix stratégiques de validation externe : cet article compare leur efficacité. *50 min de lecture · mai 2026*
+:::
+
+::: {.callout-note appearance="minimal"}
+**[Governance Architecture and Political Embeddedness as Strategic Orientations: Firm-Level Evidence from Europe, Central Asia and MENA Markets](https://brassbe1982-bdlweb.share.connect.posit.cloud/research/governance-architecture-and-political-embeddedness-as-strategic-orientations.html){.external target="_blank"}**
+Les structures de gouvernance formelles et l'ancrage politique sont deux dimensions fondamentales mais distinctes de la stratégie des entreprises sur des marchés institutionnellement complexes. *48 min de lecture · mai 2026*
+:::
+
+---
+
+## 💡 Autres travaux d'économie de l'innovation numérique
+
+[Voir tous les autres articles d'économie de l'innovation numérique →](https://brassbe1982-bdlweb.share.connect.posit.cloud/research/#category=Other%20Digital%20Innovation%20Economics){.external target="_blank"}
+
+Études empiriques de l'innovation technologique verte, de l'investissement en R&D et de l'orientation vers l'innovation dans les pays à revenu élevé et les économies émergentes.
+
+**Documents de travail :**
+
+::: {.callout-note appearance="minimal"}
+**[Green Technology Innovation and Firm-Level Technical Efficiency: A Two-Stage Analysis in the Philippines](https://brassbe1982-bdlweb.share.connect.posit.cloud/research/green-tech-efficiency-philippines.html){.external target="_blank"}**
+Communication à une conférence IEEE. Une analyse en deux étapes DEA-Tobit sur 748 entreprises philippines (module Économie verte des enquêtes de la Banque mondiale de 2024) montre que l'innovation verte améliore l'efficacité technique de 8,7 %. *51 min de lecture · mars 2026*
+:::
+
+::: {.callout-note appearance="minimal"}
+**[Developing the Innovation Orientation Index: Empirical Insights from Firm-Level Data in the ECA and MENA Regions](https://brassbe1982-bdlweb.share.connect.posit.cloud/research/qa-proj9-innovation-orientation-index.html){.external target="_blank"}**
+Présente l'indice d'orientation vers l'innovation (IOI), un indicateur composite qui combine l'innovation par la connaissance ouverte, la R&D ouverte et la R&D fermée. *15 min de lecture · avril 2026*
+:::
+
+::: {.callout-note appearance="minimal"}
+**[Extensive and Intensive R&D Investments and Firm Output and Process Innovations in High-Income Countries: The Role of Financial Access](https://brassbe1982-bdlweb.share.connect.posit.cloud/research/qa-proj10-rd-investment-innovation-hic.html){.external target="_blank"}**
+Modèle probit trivarié fondé sur les copules, appliqué à 8 422 entreprises des États-Unis, du Royaume-Uni, du Canada, de la Chine et de la Corée du Sud (microdonnées WBES 2024). *30 min de lecture · avril 2026*
+:::
+
+::: {.callout-note appearance="minimal"}
+**[Unveiling Innovation Interdependence in Emerging Economies: A Bivariate Copula Analysis of Open and Closed Strategies in ECA and MENA](https://brassbe1982-bdlweb.share.connect.posit.cloud/research/qa-proj16-innovation-interdependence-eca-mena.html){.external target="_blank"}**
+Examine les déterminants conjoints de l'innovation de produit ou de service et de l'innovation de procédé dans 9 710 entreprises privées de 41 économies d'Europe, d'Asie centrale et du Moyen-Orient et Afrique du Nord, à l'aide d'un modèle bivarié par copules. *32 min de lecture · avril 2026*
+:::
+
+::: {.callout-note appearance="minimal"}
+**[Other Digital Innovation Economics: Research Programme](https://brassbe1982-bdlweb.share.connect.posit.cloud/research/digital-innovation-economics-forthcoming.html){.external target="_blank"}**
+Programme de recherche à paraître : économie de la transformation numérique et de l'innovation verte, y compris ses effets sur l'efficacité des entreprises et les dynamiques de marché portées par la durabilité. *Août 2026*
+:::
+
+---
+
+## Indicateurs et profils de recherche
+
+| Plateforme | Lien |
+|---|---|
+| ORCID | [0000-0001-7049-0859](https://orcid.org/0000-0001-7049-0859){.external target="_blank"} |
+| Scopus | [Identifiant auteur 57200579496](https://www.scopus.com/authid/detail.uri?authorId=57200579496){.external target="_blank"} : plus de 40 documents évalués par les pairs |
+| ResearchGate | [Ibrahim-Niankara-3](https://www.researchgate.net/profile/Ibrahim-Niankara-3){.external target="_blank"} |
+| BRASS Digital Lab | [27 documents de travail](https://brassbe1982-bdlweb.share.connect.posit.cloud/research/index.html){.external target="_blank"} répartis dans 6 programmes de recherche |
+
+## Affiliations institutionnelles et distinctions
+
+- **BRASS Digital Lab** : fondateur et directeur, Université d'Al Ain, Faculté de gestion
+- Membre de l'Econometric Society (2024–2027)
+- Membre de Sigma Xi, The Scientific Research Honor Society (2023–2025)
+- Prix du doyen pour la qualité de la recherche, Université d'Al Ain (2023)
+- Phi Beta Delta Scholar (2008) · Golden Key International Scholar (2008)
+- Bourse d'excellence Distinguished Graduate Fellowship de l'Université d'État de l'Oklahoma (2007)
+
+## Collaborations bienvenues
+
+- Économie de l'IA et des jetons d'inférence
+- Systèmes agentiques et croissance endogène
+- Systèmes numériques intelligents pour les institutions publiques, les entreprises et les organisations de développement
+- Finance numérique, open banking et inclusion financière
+- Économétrie spatiale et computationnelle
+- Économie du développement en Afrique de l'Ouest et dans le Golfe

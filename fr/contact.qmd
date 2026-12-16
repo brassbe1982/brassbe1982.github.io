@@ -1,0 +1,51 @@
+---
+title: "Contact"
+description-meta: "Contacter le professeur Ibrahim Niankara, professeur d'économie appliquée, Faculté de gestion, Université d'Al Ain. Fondateur du BRASS Digital Lab."
+title-block-banner: false
+---
+
+<center>
+
+**Pr Ibrahim Niankara, PhD**
+
+Département de finance et banque
+
+Faculté de gestion (College of Business) · Université d'Al Ain, campus d'Abou Dabi
+
+Émirats arabes unis
+
+Mobile : +971 50 164 2477
+
+Courriel : <Ibrahim.niankara@aau.ac.ae>
+
+**ORCID :** [0000-0001-7049-0859](https://orcid.org/0000-0001-7049-0859){.external target="_blank"}
+
+**Identifiant auteur Scopus :** [57200579496](https://www.scopus.com/authid/detail.uri?authorId=57200579496){.external target="_blank"}
+
+**LinkedIn :** [ibrahim-niankara-299a3762](https://www.linkedin.com/in/ibrahim-niankara-299a3762/){.external target="_blank"}
+
+</center>
+
+---
+
+<center>
+
+## BRASS Digital Lab
+
+**Innovation numérique · Solutions technologiques · Systèmes numériques intelligents**
+
+Fondateur et directeur : Ibrahim Niankara, PhD
+
+Site web : [brassbe1982-bdlweb.share.connect.posit.cloud](https://brassbe1982-bdlweb.share.connect.posit.cloud/){.external target="_blank"}
+
+Recherche du laboratoire : [brassbe1982-bdlweb.share.connect.posit.cloud/research](https://brassbe1982-bdlweb.share.connect.posit.cloud/research/index.html){.external target="_blank"}
+
+Courriel : <brassbe1982@gmail.com>
+
+GitHub : [github.com/brassbe1982](https://github.com/brassbe1982){.external target="_blank"}
+
+*Un laboratoire de recherche pionnier en innovation numérique et en solutions technologiques, spécialisé dans la conception,*
+*le développement et le déploiement de systèmes numériques intelligents pour les institutions publiques, les entreprises privées*
+*et les organisations de développement.*
+
+</center>

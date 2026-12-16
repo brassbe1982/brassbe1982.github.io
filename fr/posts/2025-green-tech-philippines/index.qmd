@@ -1,0 +1,24 @@
+---
+title: "Innovation technologique verte et efficacité technique des entreprises aux Philippines"
+description: "À partir de l'analyse par enveloppement des données et de modèles Tobit spatiaux sur 748 entreprises de l'enquête Économie verte 2024 de la Banque mondiale, cet article montre que l'innovation verte améliore l'efficacité technique de 8,7 %, avec des gains plus élevés pour les grandes entreprises et les industriels urbains."
+date: 2025-02-01
+categories: [article, innovation-verte, efficacité-des-entreprises, DEA]
+image: ../../files/images/green-tech.svg
+---
+
+## Résumé
+
+Cette étude examine comment l'**innovation technologique verte (GI)** influence l'efficacité technique des entreprises aux Philippines, en mobilisant la théorie des ressources (RBV) et la théorie institutionnelle. À partir des données de 748 entreprises du module Économie verte de l'enquête 2024 de la Banque mondiale auprès des entreprises, elle procède en deux étapes :
+
+1. l'**analyse par enveloppement des données (DEA)** mesure l'efficacité technique d'entreprises de tailles, de secteurs et de régions différents ;
+2. un **modèle Tobit spatial** évalue l'effet de l'innovation verte (indice GreenInov2), en tenant compte des ressources internes (accès au financement, consommation d'énergie et usage d'Internet, expérience des dirigeants) et des pressions externes (inspections environnementales, stratégies climatiques).
+
+Les résultats montrent que l'innovation verte améliore l'efficacité de **8,7 %**, avec des gains plus élevés pour les grandes entreprises et les industriels urbains, notamment dans la région de Calabarzon. La robustesse est confirmée par des mesures alternatives et des modèles à variables instrumentales. Ces résultats font de l'innovation verte une ressource VRIN au sens de la RBV et soulignent le rôle de la réglementation au sens de la théorie institutionnelle.
+
+## Présenté à
+
+12^e^ Conférence internationale Global Congress on Emerging Technologies (**GCET 2025**), Université Lyon 1, Lyon, France, 2–5 décembre 2025. *Actes, p. 108–116.*
+
+## Référence
+
+Niankara, I. (2025). Green Technology Innovation and Firm-Level Technical Efficiency: A Two-Stage Analysis in the Philippines. *2025 Global Congress on Emerging Technologies (GCET 2025)*, pp. 108–116.

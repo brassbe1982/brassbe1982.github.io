@@ -1,0 +1,15 @@
+# Copies of the English site's shared assets, made by tools/fr_prep.ts at each render
+/html/
+/_extensions/
+/files/
+/styles.css
+/index-grids.css
+/pub-listing.css
+/pub-listing.ejs
+/publications.yml
+/chicago-intext.csl
+/references.bib
+/lang-toggle.html
+/.quarto/
+
+**/*.quarto_ipynb

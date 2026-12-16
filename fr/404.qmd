@@ -1,0 +1,7 @@
+---
+title: "404 : page introuvable"
+page-layout: full
+toc: false
+---
+
+Désolé, la page que vous cherchez n'existe pas. Vous pouvez [revenir à la page d'accueil](index.qmd).

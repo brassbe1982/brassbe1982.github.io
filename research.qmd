@@ -37,7 +37,7 @@ Develops a macroeconomic growth theory in which AI inference tokens enter the so
 
 ::: {.callout-note appearance="minimal"}
 **[Joint Scope–Scale Efficiency in Token Consumption under Parallelised Inference: Theory and Empirical Evidence from Large Language Model Systems](https://brassbe1982-bdlweb.share.connect.posit.cloud/research/qa-proj6-inference-efficiency.html){.external target="_blank"}**
-Introduces a production-theoretic framework proving that model capacity and task scope are complements in LLM inference efficiency, with empirical evidence from a 52-institution SupTech deployment. *39 min read · April 2026*
+Introduces a production-theoretic framework proving that model capacity and task scope are complements in LLM inference efficiency, with empirical evidence from a 52-institution platform deployment. *39 min read · April 2026*
 :::
 
 ::: {.callout-note appearance="minimal"}
@@ -86,7 +86,7 @@ Forthcoming research programme on agent-based economic innovation — how autono
 
 [View all OBEF Related Research papers →](https://brassbe1982-bdlweb.share.connect.posit.cloud/research/#category=OBEF%20related%20Research){.external target="_blank"}
 
-Research on the **UAE Outcome-Based Evaluation Framework (OBF)** — the MoHESR regulatory mandate that reoriented UAE higher education performance evaluation from inputs to measurable outputs. This programme provides the academic foundations for the BRASS Digital Lab RegTech platform business.
+Research on the **UAE Outcome-Based Evaluation Framework (OBF)** — the MoHESR regulatory mandate that reoriented UAE higher education performance evaluation from inputs to measurable outputs. This programme provides the academic foundations for the intelligent digital systems that BRASS Digital Lab designs for higher education quality assurance.
 
 **Working Papers:**
 
@@ -97,7 +97,7 @@ A formal platform-economics model of a Digital Fair Trade Platform for UAE Highe
 
 ::: {.callout-note appearance="minimal"}
 **[Regulation-Induced Innovation in Higher Education: The UAE's Edu-RegTech Market under the Outcome-Based Evaluation Framework](https://brassbe1982-bdlweb.share.connect.posit.cloud/research/obf-regulation-innovation.html){.external target="_blank"}**
-Analyses how the UAE OBF induces a new Edu-RegTech market. A formal economic model and Monte Carlo simulation across ~100 UAE HEIs shows significant market emergence dynamics. *23 min read · April 2026*
+Analyses how the UAE OBF induces a new market for digital quality-assurance solutions. A formal economic model and Monte Carlo simulation across ~100 UAE HEIs shows significant market emergence dynamics. *23 min read · April 2026*
 :::
 
 ::: {.callout-note appearance="minimal"}
@@ -234,7 +234,7 @@ Forthcoming research programme — economics of digital transformation and green
 
 - Economics of AI and inference tokens
 - Agentic systems and endogenous growth
-- UAE/GCC higher education RegTech
+- Intelligent digital systems for public institutions, enterprises and development organizations
 - Digital finance, open banking, and financial inclusion
 - Spatial and computational econometrics
 - West African and Gulf development economics

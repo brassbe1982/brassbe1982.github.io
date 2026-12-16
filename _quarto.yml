@@ -1,6 +1,12 @@
 project:
   type: website
   output-dir: docs
+  # The French site (fr/) is a separate Quarto project rendered into docs/fr.
+  # A full render of this project rebuilds it too (tools/post_render.ts).
+  render:
+    - "*.qmd"
+    - "!fr/"
+  post-render: tools/post_render.ts
   resources:
     - "files/"
     - "59539aad9b76e4e4ee8ce95987b5a0c2.txt"
@@ -139,3 +145,6 @@ format:
     link-external-newwindow: true
     email-obfuscation: javascript
     include-in-header: "files/includes/_academic.qmd"
+    include-after-body: "lang-toggle.html"
+
+lang: en

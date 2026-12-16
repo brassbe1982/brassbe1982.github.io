@@ -17,7 +17,7 @@ https://badge.dimensions.ai/
 
 <script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
 
-<script type="text/javascript" src="//cdn.plu.mx/widget-popup.js"></script>
+<script type="text/javascript" src="https://cdn.plu.mx/widget-popup.js"></script>
 
 <!-- Structured data: identifies the site owner for search engines -->
 <script type="application/ld+json">
@@ -45,6 +45,7 @@ https://badge.dimensions.ai/
  "founder": {
   "@type": "Organization",
   "name": "BRASS Digital Lab",
+  "description": "A pioneering digital innovation and technology solutions research lab that specializes in the design, development and deployment of intelligent digital systems for public institutions, private enterprises and development organizations.",
   "url": "https://brassbe1982-bdlweb.share.connect.posit.cloud/"
  },
  "knowsAbout": [

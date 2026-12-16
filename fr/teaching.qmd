@@ -1,0 +1,277 @@
+---
+title: "Enseignement"
+subtitle: "Économie appliquée | Économétrie | Mathématiques et statistiques pour la gestion | Méthodologie de la recherche"
+description-meta: "Cours enseignés par le professeur Ibrahim Niankara à la Faculté de gestion de l'Université d'Al Ain, et sites de ses cours de master : Économie de l'inférence en IA avec R, Économétrie des panels généralisée avec R, Résultats conjoints et régression par copules avec R et Modèles de Roy généralisés de la complémentarité humain-IA avec R."
+description: "Enseignement du professeur Ibrahim Niankara (Université d'Al Ain) : cours de doctorat, de master et de licence, et quatre sites de cours de master en français et en anglais : Économie de l'inférence en IA avec R (AInferEcon), Économétrie des panels généralisée avec R (PanelAI), Résultats conjoints et régression par copules avec R (TriCopula) et Modèles de Roy généralisés de la complémentarité humain-IA avec R (RoyAI)."
+keywords: ["Ibrahim Niankara", "enseignement", "Université d'Al Ain", "cours de master", "R", "Quarto", "régression par copules", "copule trivariée", "copule en vigne", "régression distributionnelle", "économétrie des panels", "panel dynamique", "économie de l'inférence en IA", "tarification des jetons", "AInferEcon", "PanelAI", "TriCopula", "modèle de Roy généralisé", "autosélection", "effets de traitement marginaux", "complémentarité humain-IA", "RoyAI"]
+title-block-banner: false
+---
+
+Le professeur Niankara enseigne aux niveaux doctoral, master et licence à la Faculté de gestion de l'Université d'Al Ain (campus d'Abou Dabi). Sa démarche pédagogique associe des fondements théoriques rigoureux à des méthodes computationnelles appliquées, en s'appuyant sur des données réelles des Émirats arabes unis, du Golfe, de l'Afrique subsaharienne et de l'économie mondiale. L'apprentissage actif (études de cas, analyse critique d'articles de recherche, travaux en équipe et apprentissage par problèmes) est au cœur de chacun de ses cours.
+
+---
+
+## Sites des cours · Nouveaux cours de master
+
+Quatre nouveaux cours de master, chacun fondé sur un package R du professeur Niankara, disposent de leur propre site public, en français et en anglais, avec le calendrier complet, les diapositives, les travaux pratiques, les évaluations et les lectures. Les quatre cours comptent 3 crédits et sont proposés comme cours optionnels du MSc Business Data Analytics de l'Université d'Al Ain (sous réserve d'approbation), avec un parcours de certificat professionnel.
+
+::: {.grid}
+::: {.g-col-12 .g-col-md-6}
+::: {.course-card style="border: 1px solid #d5dee5; border-left: 5px solid #1A3A5C; border-radius: .6rem; padding: 1rem 1.2rem; height: 100%;"}
+### [Économie de l'inférence en IA avec R](https://brassbe1982.github.io/ai-inference-course/fr/){target="_blank"}
+*Jetons, marchés et croissance* · fondé sur le package R **AInferEcon**
+
+Comment l'inférence en IA est tarifée, mesurée, achetée et mise en concurrence : grilles tarifaires des jetons, indices de prix corrigés de la qualité, économie des tâches confiées aux agents, demande de jetons et effet rebond, oligopole face à une frange de modèles à poids ouverts, capacité de calcul, équilibre général et croissance augmentée par les jetons. 14 semaines, 12 TP Quarto.
+
+[Visiter le site du cours »](https://brassbe1982.github.io/ai-inference-course/fr/){.btn .btn-primary target="_blank"} [English version](https://brassbe1982.github.io/ai-inference-course/){.btn .btn-outline-primary target="_blank"}
+:::
+:::
+::: {.g-col-12 .g-col-md-6}
+::: {.course-card style="border: 1px solid #d5dee5; border-left: 5px solid #1A3A5C; border-radius: .6rem; padding: 1rem 1.2rem; height: 100%;"}
+### [Économétrie des panels généralisée avec R](https://brassbe1982.github.io/panelai-course/fr/){target="_blank"}
+*Hétérogénéité, dépendance par copules, dynamique et endogénéité* · fondé sur le package R **PanelAI**
+
+Les données de panel au-delà des effets fixes : effets aléatoires corrélés, régression de panel multivariée par copules pour des résultats de types mixtes, panels dynamiques par copules qui séparent la dépendance d'état de l'hétérogénéité, et fonctions de contrôle par copules pour les régresseurs endogènes. 14 semaines, 12 TP Quarto, parcours master, doctorat et professionnel.
+
+[Visiter le site du cours »](https://brassbe1982.github.io/panelai-course/fr/){.btn .btn-primary target="_blank"} [English version](https://brassbe1982.github.io/panelai-course/){.btn .btn-outline-primary target="_blank"}
+:::
+:::
+::: {.g-col-12 .g-col-md-6}
+::: {.course-card style="border: 1px solid #d5dee5; border-left: 5px solid #1A3A5C; border-radius: .6rem; padding: 1rem 1.2rem; height: 100%;"}
+### [Résultats conjoints et régression par copules avec R](https://brassbe1982.github.io/tricopula-course/fr/){target="_blank"}
+*Modèles distributionnels trivariés pour coupes transversales, panels et cartes* · fondé sur le package R **TriCopula**
+
+Trois résultats, un modèle : des marges de régression distributionnelle reliées par des copules gaussiennes, de Student ou en vigne dont la dépendance varie avec les covariables ; inférence après sélection de modèle ; atteinte conjointe de seuils économiques, sociaux et environnementaux ; panels dynamiques avec effets aléatoires, transitions et résilience ; champs spatiaux et cartes de risque conjoint. 14 semaines, 12 TP Quarto, parcours master, doctorat et professionnel.
+
+[Visiter le site du cours »](https://brassbe1982.github.io/tricopula-course/fr/){.btn .btn-primary target="_blank"} [English version](https://brassbe1982.github.io/tricopula-course/){.btn .btn-outline-primary target="_blank"}
+:::
+:::
+::: {.g-col-12 .g-col-md-6}
+::: {.course-card style="border: 1px solid #d5dee5; border-left: 5px solid #1A3A5C; border-radius: .6rem; padding: 1rem 1.2rem; height: 100%;"}
+### [Modèles de Roy généralisés de la complémentarité humain-IA avec R](https://brassbe1982.github.io/royai-course/fr/){target="_blank"}
+*Sélection, effets de traitement et copules* · fondé sur le package R **RoyAI**
+
+Qui choisit de travailler avec l'IA, et qu'y gagne-t-il ? L'autosélection de Roy (1951) étendue au travail purement humain, augmenté par l'IA ou dominé par l'IA : méthode en deux étapes de Heckman et maximum de vraisemblance, ATE, ATT, ATU, LATE et effets de traitement marginaux, sélection multinomiale, dépendance par copules avec un garde-fou de régularité multi-départs, intensité continue d'usage de l'IA et apprentissage dynamique de la complémentarité, appliqués aux données de compétences PIAAC reliées à l'exposition à l'IA d'O\*NET. 14 semaines, 12 TP Quarto, parcours master, doctorat et professionnel.
+
+[Visiter le site du cours »](https://brassbe1982.github.io/royai-course/fr/){.btn .btn-primary target="_blank"} [English version](https://brassbe1982.github.io/royai-course/){.btn .btn-outline-primary target="_blank"}
+:::
+:::
+:::
+
+```{=html}
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Course",
+   "name": "Économie de l'inférence en IA : jetons, marchés et croissance avec R",
+   "url": "https://brassbe1982.github.io/ai-inference-course/fr/",
+   "description": "Un cours de master et de formation professionnelle sur la tarification, la mesure, l'achat et la concurrence de l'inférence en IA, enseigné avec le package R AInferEcon.",
+   "inLanguage": ["fr", "en"],
+   "educationalLevel": "Master (QFEmirates niveau 7)",
+   "numberOfCredits": 3,
+   "provider": {"@type": "CollegeOrUniversity", "name": "Al Ain University", "url": "https://aau.ac.ae/"},
+   "instructor": {"@type": "Person", "name": "Ibrahim Niankara", "url": "https://brassbe1982.github.io/fr/"}
+  },
+  {
+   "@type": "Course",
+   "name": "Économétrie des panels généralisée avec R : hétérogénéité, dépendance par copules, dynamique et endogénéité",
+   "url": "https://brassbe1982.github.io/panelai-course/fr/",
+   "description": "Un cours de master, de doctorat et de formation professionnelle sur les données de panel avec hétérogénéité, dépendance par copules, dynamique et endogénéité, enseigné avec le package R PanelAI.",
+   "inLanguage": ["fr", "en"],
+   "educationalLevel": "Master (QFEmirates niveau 7) avec parcours doctoral",
+   "numberOfCredits": 3,
+   "provider": {"@type": "CollegeOrUniversity", "name": "Al Ain University", "url": "https://aau.ac.ae/"},
+   "instructor": {"@type": "Person", "name": "Ibrahim Niankara", "url": "https://brassbe1982.github.io/fr/"}
+  },
+  {
+   "@type": "Course",
+   "name": "Résultats conjoints et régression par copules avec R : modèles distributionnels trivariés pour coupes transversales, panels et cartes",
+   "url": "https://brassbe1982.github.io/tricopula-course/fr/",
+   "description": "Un cours de master, de doctorat et de formation professionnelle sur la modélisation conjointe de trois résultats par régression distributionnelle et copules, enseigné avec le package R TriCopula.",
+   "inLanguage": ["fr", "en"],
+   "educationalLevel": "Master (QFEmirates niveau 7) avec parcours doctoral",
+   "numberOfCredits": 3,
+   "provider": {"@type": "CollegeOrUniversity", "name": "Al Ain University", "url": "https://aau.ac.ae/"},
+   "instructor": {"@type": "Person", "name": "Ibrahim Niankara", "url": "https://brassbe1982.github.io/fr/"}
+  },
+  {
+   "@type": "Course",
+   "name": "Modèles de Roy généralisés de la complémentarité humain-IA avec R : sélection, effets de traitement et copules",
+   "url": "https://brassbe1982.github.io/royai-course/fr/",
+   "description": "Un cours de master, de doctorat et de formation professionnelle sur les modèles de Roy généralisés de l'autosélection vers l'IA au travail, enseigné avec le package R RoyAI.",
+   "inLanguage": ["fr", "en"],
+   "educationalLevel": "Master (QFEmirates niveau 7) avec parcours doctoral",
+   "numberOfCredits": 3,
+   "provider": {"@type": "CollegeOrUniversity", "name": "Al Ain University", "url": "https://aau.ac.ae/"},
+   "instructor": {"@type": "Person", "name": "Ibrahim Niankara", "url": "https://brassbe1982.github.io/fr/"}
+  }
+ ]
+}
+</script>
+```
+
+---
+
+## Cours de doctorat · QFEmirates niveau 8
+
+### Économie avancée de la stratégie (Advanced Economics of Strategy) · `0501750` · 3 crédits
+
+Ce cours explore l'intersection entre management stratégique et économie, en s'intéressant à la manière dont les entreprises se font concurrence, se positionnent sur les marchés et créent de la valeur à long terme. Mettant l'accent sur la théorie économique appliquée et la recherche empirique, les étudiants évaluent de manière critique les structures de marché, les stratégies de prix, la théorie des jeux, l'innovation et les implications pour les politiques publiques. Le cours leur donne les outils d'analyse et les compétences de recherche nécessaires pour concevoir des solutions stratégiques à des problèmes de gestion complexes, tout en contribuant à la compréhension scientifique des comportements concurrentiels et des performances économiques.
+
+**Le programme hebdomadaire** va de l'organisation industrielle et de la dynamique concurrentielle aux méthodes de recherche appliquée et à la théorie des jeux, puis aux stratégies de prix et au pouvoir de marché, à l'innovation et à la R&D, aux fusions et acquisitions, aux politiques publiques et au droit de la concurrence, à l'économie comportementale et aux biais managériaux, pour s'achever par une présentation doctorale avec retours des pairs.
+
+**Acquis d'apprentissage.** À l'issue de ce cours, les étudiants seront capables de :
+
+1. Évaluer de manière critique les théories et modèles économiques avancés relatifs à la stratégie des entreprises, à la concurrence et à la dynamique des secteurs.
+2. Analyser et synthétiser les effets de la structure de marché, des comportements de prix et de l'environnement réglementaire sur la prise de décision stratégique.
+3. Concevoir et appliquer des méthodes de recherche, à l'aide d'outils et de bases de données empiriques, pour étudier des questions stratégiques dans leur contexte économique.
+4. Formuler et justifier des recommandations stratégiques fondées sur des données probantes, éclairées par la recherche appliquée et l'analyse économique.
+5. Faire preuve de conscience éthique, de responsabilité sociale et de souci de durabilité dans l'évaluation des résultats des stratégies d'entreprise et des pratiques concurrentielles.
+
+**Évaluation.** Discussions et études de cas (40 %) · Devoir (10 %) · Présentation (10 %) · Mémoire de session (40 %).
+
+**Manuel.** Blair, R.D., & Rush, M. *The Economics of Managerial Decisions* (1re éd., Pearson, 2020). Complété par Besanko, D. et al., *Economics of Strategy* (8e éd., Wiley, 2023) et par des études de cas de la Harvard Business Review.
+
+---
+
+## Cours de master · QFEmirates niveau 7
+
+### Économie managériale (Managerial Economics) · `0509603` · 3 crédits
+
+Ce cours présente aux managers différentes approches analytiques et théoriques de l'économie au service d'une prise de décision efficace. Il couvre l'analyse des forces du marché, la production, la tarification, la structure de marché et les décisions de l'entreprise face au risque et à la rivalité. Son objectif principal est de développer une perspective économique chez les étudiants qui aspirent à diriger des entreprises et des unités très diverses, et de les préparer à concevoir des politiques économiques efficaces pour limiter les incertitudes dans un environnement mondial concurrentiel.
+
+**Le programme hebdomadaire** comprend : les forces du marché, offre et demande ; l'analyse quantitative de la demande et l'élasticité ; la théorie du comportement individuel ; le processus de production et les coûts ; l'organisation de l'entreprise et les problèmes principal-agent ; la nature des secteurs et le paradigme structure-comportement-performance ; la gestion sur des marchés concurrentiels, monopolistiques et de concurrence monopolistique ; les modèles d'oligopole (Cournot, Stackelberg, Bertrand) ; les stratégies de prix en présence de pouvoir de marché ; et les décisions dans le risque et l'incertitude avec information asymétrique.
+
+**Acquis d'apprentissage.** À l'issue de ce cours, les étudiants seront capables de :
+
+1. Analyser les implications des forces du marché pour éclairer la décision managériale.
+2. Montrer l'importance des notions d'élasticité pour saisir les réactions aux variations de diverses variables économiques.
+3. Expliquer comment l'entreprise choisit une échelle de production optimale en minimisant ses coûts.
+4. Interpréter les différences entre entreprises en matière de production, de stratégie de prix et de structure de marché dans une logique de maximisation du profit.
+5. Évaluer les facteurs de risque dans la décision d'entreprise en intégrant les effets de l'incertitude et de l'information imparfaite.
+6. Synthétiser les principales causes et difficultés liées aux externalités en soulignant le rôle de la réglementation publique pour éviter les défaillances de marché.
+
+**Évaluation.** Quiz · Examen de mi-semestre · Études de cas · Devoirs · Examen final.
+
+---
+
+## Cours de licence · QFEmirates niveau 6
+
+### Principes de microéconomie (Principles of Microeconomics) · `0509210` · 3 crédits
+
+Ce cours propose une introduction à l'économie centrée sur les questions microéconomiques. La microéconomie étudie le comportement des unités économiques individuelles : ménages, entreprises, consommateurs et producteurs. Il porte principalement sur la théorie de l'allocation des ressources, la théorie de l'offre et de la demande, la théorie du comportement du consommateur et la théorie de l'entreprise selon les conditions de marché. Le cours initie aussi aux méthodes de calcul de l'élasticité, de l'utilité et des composantes des coûts.
+
+**Le programme hebdomadaire** comprend : l'objet et la méthode de l'économie ; la rareté, le choix et le coût d'opportunité ; l'offre, la demande et l'équilibre de marché ; des applications de l'offre et de la demande ; l'élasticité-prix ; le comportement des ménages et le choix du consommateur ; le processus de production et la maximisation du profit ; les coûts et les décisions de production à court et à long terme ; les défaillances de marché et la durabilité environnementale.
+
+**Acquis d'apprentissage.** À l'issue de ce cours, les étudiants seront capables de :
+
+1. Présenter les notions microéconomiques et leur lien avec la rareté et le coût d'opportunité.
+2. Énoncer et identifier les déterminants des fonctions d'offre et de demande.
+3. Expliquer la notion d'élasticité et ses implications pour les résultats de marché.
+4. Distinguer les différents types de coûts d'une entreprise et leur lien avec le produit marginal et le produit moyen des facteurs de production.
+5. Analyser les caractéristiques des entreprises en concurrence parfaite et en monopole.
+6. Évaluer l'impact environnemental de l'activité des entreprises en tant que défaillance de marché et ses implications pour la durabilité.
+
+**Évaluation.** Quiz · Examen de mi-semestre · Devoirs · Examen final.
+
+---
+
+### Principes de macroéconomie (Principles of Macroeconomics) · `0509200` · 3 crédits
+
+Ce cours introduit l'économie en se concentrant sur les questions, problèmes et défis macroéconomiques. Il traite des grandes préoccupations macroéconomiques, dont la croissance, les cycles économiques, le chômage et l'inflation. Il met l'accent sur la théorie de la détermination du revenu et sur les politiques monétaire et budgétaire, et initie au calcul du produit intérieur brut, du revenu national et de la dépense globale.
+
+**Le programme hebdomadaire** comprend : introduction à la macroéconomie ; mesure de la production et du revenu nationaux ; chômage, inflation et croissance de long terme ; dépense globale et production d'équilibre ; l'État et la politique budgétaire ; la monnaie, la Réserve fédérale et le taux d'intérêt ; la détermination de la production globale, du niveau des prix et du taux d'intérêt ; effets des politiques et chocs de coûts dans le modèle OG/DG ; et le marché du travail dans la macroéconomie.
+
+**Acquis d'apprentissage.** À l'issue de ce cours, les étudiants seront capables de :
+
+1. Décrire le lien entre les notions macroéconomiques et l'environnement des affaires.
+2. Identifier les questions macroéconomiques fondamentales liées au cycle économique, au chômage, à l'inflation et à la croissance de long terme.
+3. Calculer les composantes du produit intérieur brut, du revenu national et de la dépense globale.
+4. Expliquer le niveau d'équilibre de la production globale par l'approche épargne/investissement.
+5. Appliquer le rôle de la politique budgétaire dans la macroéconomie.
+6. Appliquer le rôle de la politique monétaire dans la macroéconomie.
+
+**Évaluation.** Quiz (30 %) · Examen de mi-semestre (20 %) · Devoir (10 %) · Examen final (40 %).
+
+---
+
+### Statistique pour la décision en gestion (Statistics for Business Decision-Making) · `0508201` · 3 crédits · *Prérequis : Mathématiques pour la gestion (0508200)*
+
+Ce cours initie les étudiants à la décision fondée sur les données dans un contexte de gestion. Il présente les notions, sources et méthodes fondamentales de collecte des données, ainsi que leur présentation sous forme de tableaux et de graphiques. Les thèmes abordés comprennent la statistique descriptive (tendance centrale, dispersion, asymétrie, aplatissement), les mesures d'association, les probabilités, les variables aléatoires, les lois de probabilité, les distributions d'échantillonnage, l'estimation par intervalles de confiance, les méthodes d'inférence statistique et la régression simple. Le cours s'appuie sur Microsoft Excel et le complément MegaStat pour les calculs et la visualisation.
+
+**Le programme hebdomadaire** va de la statistique descriptive (tableaux, graphiques, indicateurs numériques) aux probabilités et variables aléatoires (discrètes et continues), aux distributions d'échantillonnage, aux intervalles de confiance, aux tests d'hypothèses sur un échantillon, puis à la corrélation et à la régression.
+
+**Acquis d'apprentissage.** À l'issue de ce cours, les étudiants seront capables de :
+
+1. Expliquer les notions statistiques fondamentales, dont la statistique descriptive, les probabilités, les variables aléatoires et les lois de probabilité, et leur intérêt pour la gestion.
+2. Maîtriser la statistique descriptive au moyen de distributions de fréquences, de représentations en tableaux et en graphiques, et de leur interprétation en contexte de gestion.
+3. Évaluer des situations de gestion à l'aide des notions de base des probabilités pour modéliser l'incertitude et éclairer la décision.
+4. Mettre en œuvre des techniques d'échantillonnage et des méthodes d'inférence statistique pour estimer des paramètres de population, analyser des données et tirer des conclusions utiles à la décision.
+5. Étudier les relations entre variables à l'aide de mesures d'association et de la régression pour traiter des problèmes de gestion complexes.
+6. Utiliser Microsoft Excel pour mener des calculs statistiques avancés, créer des visualisations pertinentes et résoudre des problèmes réels de données d'entreprise.
+
+**Évaluation.** Quiz (15 %) · Devoir (15 %) · Étude de cas (10 %) · Examen de mi-semestre (20 %) · Examen final (40 %).
+
+**Manuel.** Bowerman et al., *Business Statistics and Analytics in Practice* (10e éd., McGraw Hill Education, 2025).
+
+---
+
+### Mathématiques pour la gestion (Math for Business) · `0508200` · 3 crédits
+
+Ce cours donne aux étudiants de licence les outils mathématiques essentiels à une prise de décision efficace en gestion, en économie et en management. Conçu pour des étudiants ayant un bagage mathématique limité, il met l'accent sur les applications concrètes. Les principaux thèmes sont les mathématiques fondamentales, les équations linéaires et non linéaires, les mathématiques financières et les matrices. Les étudiants abordent aussi des techniques plus avancées comme l'optimisation par la dérivation, les fonctions marginales et moyennes et le calcul matriciel, appliquées à des situations concrètes comme l'analyse de l'équilibre, le seuil de rentabilité et l'optimisation.
+
+**Le programme hebdomadaire** comprend : opérations arithmétiques ; équations linéaires et systèmes d'équations ; analyse de l'offre et de la demande ; équations non linéaires et fonctions du second degré ; mathématiques financières (pourcentages, intérêts composés) ; dérivation et règles de dérivation ; recette et coût marginaux ; optimisation des fonctions économiques ; intégration des fonctions marginales ; et algèbre matricielle.
+
+**Acquis d'apprentissage.** À l'issue de ce cours, les étudiants seront capables de :
+
+1. Résoudre des équations linéaires et non linéaires par des méthodes algébriques, graphiques et numériques pour traiter des problèmes concrets de gestion et d'économie.
+2. Analyser des modèles mathématiques pour déterminer des points d'équilibre, mener une analyse du seuil de rentabilité et optimiser l'allocation des ressources.
+3. Appliquer les notions de mathématiques financières, dont les pourcentages, les intérêts composés et les annuités, à l'évaluation d'investissements et à la gestion des ressources.
+4. Utiliser la dérivation pour optimiser des fonctions de gestion comme le coût, la recette et le profit.
+5. Calculer des intégrales pour résoudre des problèmes de recettes et d'analyse des coûts en économie.
+6. Résoudre des systèmes d'équations linéaires en économie et en management à l'aide de l'algèbre matricielle.
+
+**Évaluation.** Devoir (25 %) · Quiz (15 %) · Examen de mi-semestre (20 %) · Examen final (40 %).
+
+**Manuels.** Slater, J. & Wittry, S., *Math for Business and Finance: An Algebraic Approach* (3e éd., McGraw-Hill, 2024) ; Jacques, I., *Mathematics for Economics & Business* (10e éd., Prentice-Hall, 2024).
+
+---
+
+### Méthodologie de la recherche scientifique (Scientific Research Methodology) · `0508203` · 3 crédits · *Cours optionnel général de l'université (GUE)*
+
+Ce cours propose une exploration vivante et complète du processus de recherche scientifique, afin de donner aux étudiants de licence les compétences nécessaires pour étudier et traiter méthodiquement des problèmes réels. Il accompagne les étudiants dans toutes les phases de la recherche : choix et opérationnalisation du sujet, formulation de la problématique, revue de la littérature et conception d'une méthodologie solide. Il couvre des techniques essentielles comme l'échantillonnage, la collecte de données quantitatives et qualitatives, la fiabilité et la validité. Les étudiants appliquent de manière critique les principes d'éthique de la recherche et rédigent, en fin de cours, un projet de recherche structuré.
+
+**Le programme hebdomadaire** suit un parcours de recherche structuré : comprendre la recherche scientifique et ses éléments ; revue de la littérature et citation (norme APA) ; formulation de la problématique ; identification des variables ; construction des hypothèses ; plan d'étude ; choix d'un échantillon ; méthodes de collecte des données (observation, entretiens, questionnaires) ; validité et fiabilité.
+
+**Acquis d'apprentissage.** À l'issue de ce cours, les étudiants seront capables de :
+
+1. Montrer leur compréhension du processus de recherche scientifique et de ses notions de base.
+2. Mener une revue critique de la littérature selon une méthode systématique, avec des citations conformes à la norme APA.
+3. Formuler des questions de recherche, des objectifs et des hypothèses ciblés pour des problèmes réels relevant de différentes disciplines.
+4. Appliquer la méthodologie de recherche la plus adaptée aux objectifs fixés.
+5. Choisir le plan d'échantillonnage et les techniques de collecte de données les plus adaptés à une recherche efficace.
+6. Élaborer un projet de recherche complet intégrant toutes les phases de la recherche et répondant à des enjeux académiques ou pratiques.
+
+**Évaluation.** Quiz (10 %) · Devoir (10 %) · Projet de recherche (15 %) · Examen de mi-semestre · Examen final.
+
+**Manuel.** Kumar, R. *Research Methodology: A Step-by-Step Guide for Beginners* (2019).
+
+---
+
+## Encadrement et accompagnement de la recherche
+
+Le professeur Niankara encadre des projets de recherche de licence et de master consacrés à l'analyse empirique appliquée par des méthodes microéconomiques et économétriques ; à l'économie du développement en Afrique de l'Ouest (Burkina Faso, UEMOA) et dans le Golfe ; à la finance numérique, à l'adoption des fintechs et à l'inclusion financière ; à l'économie de l'environnement et à la durabilité ; et à l'économie de l'intelligence artificielle, des marchés de plateformes et de l'innovation numérique.
+
+Les étudiants intéressés par ces thèmes sont invités à consulter les documents de travail du [BRASS Digital Lab](https://brassbe1982-bdlweb.share.connect.posit.cloud/research/index.html){.external target="_blank"} et à le contacter directement à l'adresse [Ibrahim.niankara@aau.ac.ae](mailto:Ibrahim.niankara@aau.ac.ae).
+
+---
+
+## Formation continue en pédagogie
+
+- Learner-Centered Instructional Design Training (conception pédagogique centrée sur l'apprenant), Houston Community College
+- Writing Learning Outcomes and Course Objectives (rédaction des acquis d'apprentissage et des objectifs de cours), Houston Community College
+- Orientation to Distance Education / Eagle Online 2 Training (formation à l'enseignement à distance)
+- Copyright Literacy in the Academic Environment (droit d'auteur dans le milieu académique)
+- Academic Advising, Mentoring & Tutoring (conseil pédagogique, mentorat et tutorat)

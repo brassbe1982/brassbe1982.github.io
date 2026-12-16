@@ -1,0 +1,19 @@
+---
+title: "Offre et demande mondiales de financement entrepreneurial : une approche par la théorie de l'utilité aléatoire"
+description: "Cet article du Journal of Open Innovation applique la théorie de l'utilité aléatoire à l'offre et à la demande mondiales de financement entrepreneurial, en reliant la théorie économique néoclassique aux préférences révélées sur les marchés."
+date: 2022-01-01
+categories: [article, financement-entrepreneurial, utilité-aléatoire, innovation-ouverte]
+image: ../../files/images/entrepreneurial-finance.svg
+---
+
+## Résumé
+
+Cet article, publié dans le *Journal of Open Innovation: Technology, Market, and Complexity*, propose une **analyse empirique de l'offre et de la demande mondiales de financement entrepreneurial** selon l'approche de la **théorie de l'utilité aléatoire (RUT)**. L'étude relie la théorie économique néoclassique aux données de préférences révélées afin de modéliser les choix discrets des entrepreneurs en quête de capitaux comme ceux des financeurs qui les apportent.
+
+À partir de données d'enquêtes auprès d'entreprises de nombreux pays, l'article estime des modèles bilatéraux de l'offre et de la demande de capital entrepreneurial, en examinant comment les caractéristiques des entreprises, la qualité des institutions, le développement des marchés financiers et les infrastructures numériques conditionnent l'accès au financement entrepreneurial et son offre dans différents contextes économiques.
+
+Les principaux résultats soulignent le rôle de l'**inclusion financière** et des **infrastructures numériques** comme catalyseurs de la demande, tandis que la **qualité de la réglementation** et la **stabilité macroéconomique** apparaissent comme les principaux déterminants de l'offre de capital entrepreneurial, dans les économies avancées comme émergentes.
+
+## Référence
+
+Niankara, I. (2022). Empirical Analysis of the Global Supply and Demand of Entrepreneurial Finance: A Random Utility Theory Perspective. *Journal of Open Innovation: Technology, Market, and Complexity*, 8(1), 26. doi:[10.3390/joitmc8010026](https://doi.org/10.3390/joitmc8010026){.external target="_blank"}

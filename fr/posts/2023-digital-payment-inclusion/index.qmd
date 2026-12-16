@@ -1,0 +1,23 @@
+---
+title: "Le lien entre paiement numérique et inclusion financière et l'innovation des systèmes de paiement pendant la COVID-19"
+description: "Cet article du Journal of Open Innovation examine comment l'adoption du paiement numérique et l'inclusion financière interagissent pour stimuler l'innovation des systèmes de paiement dans l'économie mondiale ouverte pendant la pandémie."
+date: 2023-12-01
+categories: [article, finance-numérique, inclusion-financière, innovation-ouverte, vedette]
+image: ../../files/images/digital-payment.svg
+---
+
+## Résumé
+
+Publié dans le *Journal of Open Innovation: Technology, Market, and Complexity*, cet article étudie le **lien entre paiement numérique et inclusion financière** et ses implications pour l'**innovation des systèmes de paiement** dans l'économie mondiale ouverte pendant la pandémie de COVID-19.
+
+À partir de données multinationales et de la théorie de l'utilité aléatoire, l'étude modélise la manière dont les décisions des ménages et des entreprises d'adopter des solutions de paiement numérique dépendent de l'inclusion financière formelle, de l'environnement réglementaire et des infrastructures numériques. La pandémie offre une expérience quasi naturelle : la COVID-19 a accéléré l'adoption du paiement numérique dans toutes les catégories de revenu, créant une variation observable de la vitesse et de l'ampleur de l'inclusion financière.
+
+Principales contributions :
+
+- un modèle théorique reliant l'inclusion financière à l'innovation des systèmes de paiement ;
+- des résultats d'économétrie spatiale sur la diffusion géographique de l'adoption du paiement numérique ;
+- des implications pour les banques centrales et les régulateurs des fintechs qui cherchent à promouvoir une innovation inclusive.
+
+## Référence
+
+Niankara, I., & Traoret, R. I. (2023). The digital payment-financial inclusion nexus and payment system innovation within the global open economy during the COVID-19 pandemic. *Journal of Open Innovation: Technology, Market, and Complexity*, 9(4), 100173. doi:[10.1016/j.joitmc.2023.100173](https://doi.org/10.1016/j.joitmc.2023.100173){.external target="_blank"}

@@ -1,0 +1,73 @@
+
+<!-- 
+Load Academicons v1: https://jpswalsh.github.io/academicons/
+-->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+
+<link rel="stylesheet" href="http://maxcdn.bootstrapcdn.com/font-awesome/4.3.0/css/font-awesome.min.css">
+
+
+<!---
+The following code are needed to show dimension citation and altmetrics.
+https://api.altmetric.com/embeds.html
+https://badge.dimensions.ai/
+--->
+
+<script type='text/javascript' src='https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js'></script>
+
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+
+<script type="text/javascript" src="https://cdn.plu.mx/widget-popup.js"></script>
+
+<!-- Structured data: identifies the site owner for search engines -->
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Person",
+ "name": "Ibrahim Niankara",
+ "givenName": "Ibrahim",
+ "familyName": "Niankara",
+ "honorificPrefix": "Prof.",
+ "url": "https://brassbe1982.github.io/",
+ "image": "https://brassbe1982.github.io/files/profile/Ibrahim-niankara-Profile-Image.jpg",
+ "email": "mailto:Ibrahim.niankara@aau.ac.ae",
+ "jobTitle": "Professor of Applied Economics and Digital Innovation",
+ "worksFor": {
+  "@type": "CollegeOrUniversity",
+  "name": "Al Ain University",
+  "department": "College of Business",
+  "url": "https://aau.ac.ae/"
+ },
+ "alumniOf": {
+  "@type": "CollegeOrUniversity",
+  "name": "Oklahoma State University"
+ },
+ "founder": {
+  "@type": "Organization",
+  "name": "BRASS Digital Lab",
+  "description": "A pioneering digital innovation and technology solutions research lab that specializes in the design, development and deployment of intelligent digital systems for public institutions, private enterprises and development organizations.",
+  "url": "https://brassbe1982-bdlweb.share.connect.posit.cloud/"
+ },
+ "knowsAbout": [
+  "Applied Econometrics",
+  "Panel Data Econometrics",
+  "Copula Models",
+  "Inference Economics",
+  "Agentic Innovation Economics",
+  "Digital Finance",
+  "Financial Inclusion"
+ ],
+ "sameAs": [
+  "https://orcid.org/0000-0001-7049-0859",
+  "https://www.scopus.com/authid/detail.uri?authorId=57200579496",
+  "https://www.linkedin.com/in/ibrahim-niankara-299a3762/",
+  "https://www.researchgate.net/profile/Ibrahim-Niankara-3",
+  "https://github.com/brassbe1982",
+  "https://business.aau.ac.ae/en/business/academic-staff/staff/ibrahim-niankara",
+  "https://brassbe1982.github.io/ai-inference-course/",
+  "https://brassbe1982.github.io/panelai-course/",
+  "https://brassbe1982.github.io/tricopula-course/",
+  "https://brassbe1982.github.io/royai-course/"
+ ]
+}
+</script>

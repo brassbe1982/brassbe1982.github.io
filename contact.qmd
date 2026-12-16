@@ -32,7 +32,7 @@ Email: <Ibrahim.niankara@aau.ac.ae>
 
 ## BRASS Digital Lab
 
-**Regulatory Technology · Supervisory Technology · UAE Higher Education**
+**Digital Innovation · Technology Solutions · Intelligent Digital Systems**
 
 Founder & Director: Ibrahim Niankara, PhD
 
@@ -44,9 +44,8 @@ Email: <brassbe1982@gmail.com>
 
 GitHub: [github.com/brassbe1982](https://github.com/brassbe1982){.external target="_blank"}
 
-*Specialists in MoHESR OBF compliance platforms, KPI analytics,*
-*and regulatory workflow engines built in R Shiny.*
-
-*100% MoHESR OBF v11.5 Certified · 76 UAE HEIs in Scope · 4 Live Platforms*
+*A pioneering digital innovation and technology solutions research lab that specializes in the design,*
+*development and deployment of intelligent digital systems for public institutions, private enterprises*
+*and development organizations.*
 
 </center>

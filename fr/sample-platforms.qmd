@@ -1,0 +1,718 @@
+---
+title: "Plateformes"
+description-meta: "Exemples de plateformes déployées par le professeur Ibrahim Niankara pour l'enseignement, la recherche, l'engagement communautaire et la valorisation commerciale."
+page-layout: full
+toc: false
+page-footer: false
+---
+
+```{=html}
+<style>
+/* ═══════════════════════════════════════════════════════════════════════════
+   Sample Platforms Page — Prof. Ibrahim Niankara
+   Visual language: shared with BRASS DIGITAL LAB OBF Portfolio
+   ═══════════════════════════════════════════════════════════════════════════ */
+
+/* ── page shell ─────────────────────────────────────────────────────────── */
+body { background: #f0f4f9; font-family: "Inter", "Segoe UI", sans-serif; }
+
+/* ── category colour tokens ─────────────────────────────────────────────── */
+:root {
+  --c-teach:   #6c3483;   /* teaching    — amethyst  */
+  --c-teach-l: #f5eef8;
+  --c-teach-b: #d7bde2;
+
+  --c-res:     #1a5276;   /* research    — navy      */
+  --c-res-l:   #eaf1fb;
+  --c-res-b:   #aed6f1;
+
+  --c-eng:     #1e7e46;   /* engagement  — forest    */
+  --c-eng-l:   #eafaf1;
+  --c-eng-b:   #a9dfbf;
+
+  --c-com:     #b9411c;   /* commercialisation — rust */
+  --c-com-l:   #fdf2ed;
+  --c-com-b:   #f0b27a;
+
+  --c-primary: #1a5276;
+  --c-link:    #2e86c1;
+}
+
+/* ── hero ───────────────────────────────────────────────────────────────── */
+.sp-hero {
+  background: linear-gradient(135deg, #0d2b52 0%, #1a5276 55%, #2e86c1 100%);
+  color: #fff;
+  padding: 52px 40px 44px;
+  text-align: center;
+  border-radius: 0 0 18px 18px;
+  margin-bottom: 44px;
+}
+.sp-hero .sp-logo-tag {
+  font-size: 0.75rem; font-weight: 700; letter-spacing: 2.5px;
+  text-transform: uppercase; color: #7ec8e3; margin-bottom: 10px;
+}
+.sp-hero h1 {
+  font-size: clamp(1.6rem, 3.2vw, 2.4rem);
+  font-weight: 800; margin: 0 0 10px; line-height: 1.25;
+}
+.sp-hero .sp-hero-sub {
+  font-size: 1rem; color: #cde5f5; max-width: 740px;
+  margin: 0 auto 28px; line-height: 1.6;
+}
+.sp-pills {
+  display: flex; justify-content: center; gap: 10px; flex-wrap: wrap;
+}
+.sp-pill {
+  padding: 7px 18px; border-radius: 30px; font-size: 0.8rem;
+  font-weight: 700; letter-spacing: 0.4px; border: 2px solid rgba(255,255,255,0.3);
+  color: #fff;
+}
+.sp-pill-teach { background: rgba(108,52,131,0.55); }
+.sp-pill-res   { background: rgba(26,82,118,0.55);  }
+.sp-pill-eng   { background: rgba(30,126,70,0.55);  }
+.sp-pill-com   { background: rgba(185,65,28,0.55);  }
+
+/* ── page wrapper ───────────────────────────────────────────────────────── */
+.sp-wrap { max-width: 1140px; margin: 0 auto; padding: 0 24px 60px; }
+
+/* ── section heading ────────────────────────────────────────────────────── */
+.sp-section-heading {
+  display: flex; align-items: center; gap: 12px;
+  font-size: 1.1rem; font-weight: 800;
+  border-left: 5px solid var(--accent);
+  padding: 4px 0 4px 14px;
+  margin: 40px 0 18px;
+  color: var(--accent);
+}
+.sp-section-heading .sp-section-count {
+  background: var(--accent); color: #fff;
+  font-size: 0.72rem; font-weight: 700;
+  padding: 2px 9px; border-radius: 20px; letter-spacing: 0.5px;
+}
+.sp-section-sub {
+  font-size: 0.87rem; color: #5d6d7e; margin: -10px 0 20px;
+  padding-left: 19px; border-left: 5px solid transparent;
+  line-height: 1.55;
+}
+
+/* ── platform card (collapsible details) ────────────────────────────────── */
+.sp-details {
+  background: #fff;
+  border-radius: 12px;
+  border: 1.5px solid var(--accent-b);
+  margin-bottom: 12px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+  overflow: hidden;
+  transition: box-shadow 0.2s, border-color 0.2s;
+}
+.sp-details[open] {
+  border-color: var(--accent);
+  box-shadow: 0 6px 28px rgba(0,0,0,0.12);
+}
+
+/* ── summary bar ────────────────────────────────────────────────────────── */
+.sp-summary {
+  display: flex; justify-content: space-between; align-items: center;
+  gap: 14px; padding: 16px 22px; cursor: pointer;
+  list-style: none; user-select: none;
+  background: #fff; transition: background 0.15s;
+}
+.sp-summary::-webkit-details-marker { display: none; }
+.sp-summary:hover { background: var(--accent-l); }
+.sp-details[open] > .sp-summary {
+  background: var(--accent-l);
+  border-bottom: 1.5px solid var(--accent-b);
+}
+.sp-summary-left { display: flex; align-items: center; gap: 14px; min-width: 0; }
+.sp-icon-wrap {
+  width: 42px; height: 42px; border-radius: 10px;
+  background: var(--accent); display: flex; align-items: center;
+  justify-content: center; font-size: 1.2rem; flex-shrink: 0;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+.sp-summary-text { min-width: 0; }
+.sp-kicker-sm {
+  font-size: 0.68rem; font-weight: 700; letter-spacing: 1.3px;
+  text-transform: uppercase; color: var(--accent); display: block;
+}
+.sp-platform-name {
+  display: block; font-size: 1rem; font-weight: 700;
+  color: #0d2b52;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+  max-width: 680px;
+}
+.sp-platform-meta { display: block; margin-top: 3px; }
+.sp-summary-right {
+  display: flex; align-items: center; gap: 10px; flex-shrink: 0;
+}
+.sp-chevron {
+  font-size: 1rem; color: var(--accent);
+  transition: transform 0.22s; display: inline-block;
+}
+.sp-details[open] .sp-chevron { transform: rotate(180deg); }
+
+/* ── card body ──────────────────────────────────────────────────────────── */
+.sp-body { padding: 0; }
+.sp-desc {
+  font-size: 0.88rem; color: #2c3e50; line-height: 1.68;
+  padding: 18px 26px 14px; margin: 0;
+  border-bottom: 1px solid var(--accent-l);
+}
+.sp-desc em { color: var(--accent); font-style: italic; }
+.sp-toolbar-inner {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 10px 22px; background: var(--accent-l);
+  border-bottom: 1px solid var(--accent-b);
+  flex-wrap: wrap; gap: 8px;
+}
+.sp-toolbar-title {
+  font-size: 0.82rem; font-weight: 600; color: var(--accent);
+}
+
+/* ── badges ─────────────────────────────────────────────────────────────── */
+.sp-badge {
+  display: inline-block; font-size: 0.7rem; font-weight: 700;
+  padding: 2px 9px; border-radius: 20px; margin-right: 4px; margin-top: 2px;
+  vertical-align: middle;
+}
+.sp-badge-cat   { background: var(--accent); color: #fff; }
+.sp-badge-stack { background: #f4f6f7; color: #5d6d7e; }
+.sp-badge-live  { background: #1e8449; color: #fff; }
+
+/* ── open button ────────────────────────────────────────────────────────── */
+.sp-open-btn {
+  display: inline-flex; align-items: center; gap: 5px;
+  background: var(--accent); color: #fff;
+  font-size: 0.8rem; font-weight: 700;
+  padding: 8px 16px; border-radius: 8px;
+  text-decoration: none; white-space: nowrap;
+  transition: opacity 0.18s, transform 0.12s;
+  flex-shrink: 0;
+}
+.sp-open-btn:hover { opacity: 0.88; transform: translateY(-1px); color: #fff; }
+
+/* ── iframe ─────────────────────────────────────────────────────────────── */
+.sp-embed-wrap { width: 100%; background: #f0f4f9; }
+.sp-frame {
+  display: block; width: 100%; border: none;
+  height: 780px; background: #f8fbff;
+}
+
+/* ── noscript ───────────────────────────────────────────────────────────── */
+.sp-noscript {
+  padding: 40px; text-align: center;
+  font-size: 0.88rem; color: #5d6d7e;
+}
+
+/* ── Commercialization sub-label ────────────────────────────────────────── */
+.sp-sub-label {
+  font-size: 0.8rem; font-weight: 700; letter-spacing: 1px;
+  text-transform: uppercase; color: var(--accent);
+  border-left: 3px solid var(--accent);
+  padding-left: 10px; margin: 24px 0 10px;
+  display: block;
+}
+
+/* ── responsive ─────────────────────────────────────────────────────────── */
+@media (max-width: 768px) {
+  .sp-hero { padding: 36px 20px 30px; }
+  .sp-summary { padding: 12px 14px; }
+  .sp-platform-name { max-width: 200px; }
+  .sp-frame { height: 600px; }
+  .sp-desc { padding: 14px 16px 12px; }
+  .sp-pills { gap: 7px; }
+}
+</style>
+```
+
+```{=html}
+<!-- ════════════════════════════════════════════════════════
+     HERO
+════════════════════════════════════════════════════════ -->
+<div class="sp-hero">
+  <p class="sp-logo-tag">Pr Ibrahim Niankara &nbsp;·&nbsp; Portfolio de plateformes</p>
+  <h1>Exemples de plateformes déployées</h1>
+  <p class="sp-hero-sub">
+    Une sélection de plateformes interactives en ligne couvrant
+    <strong>l'enseignement</strong>, <strong>la recherche</strong>,
+    <strong>l'engagement communautaire</strong> et <strong>la valorisation commerciale</strong>,
+    toutes développées en R Shiny et déployées sur Posit Cloud ou shinyapps.io.
+    Cliquez sur une carte pour l'ouvrir et lancer la plateforme intégrée, ou ouvrez-la directement dans un nouvel onglet.
+    Les plateformes elles-mêmes sont en anglais.
+  </p>
+  <div class="sp-pills">
+    <span class="sp-pill sp-pill-teach">🎓 Enseignement</span>
+    <span class="sp-pill sp-pill-res">🔬 Recherche</span>
+    <span class="sp-pill sp-pill-eng">🌍 Engagement communautaire</span>
+    <span class="sp-pill sp-pill-com">🚀 Valorisation commerciale</span>
+  </div>
+</div>
+
+<div class="sp-wrap">
+```
+
+<!-- ════════════════════════════════════════════════════════
+     SECTION 1 — TEACHING
+════════════════════════════════════════════════════════ -->
+
+```{=html}
+<h2 class="sp-section-heading" style="--accent:var(--c-teach);">
+  🎓 Enseignement
+  <span class="sp-section-count" style="background:var(--c-teach);">1 plateforme</span>
+</h2>
+<p class="sp-section-sub">
+  Plateforme d'apprentissage interactive conçue pour l'enseignement en licence,
+  qui relie la théorie statistique à la décision concrète en gestion par
+  l'exploration et la visualisation pratiques des données.
+</p>
+
+<details class="sp-details" id="teach-01"
+         style="--accent:var(--c-teach); --accent-l:var(--c-teach-l); --accent-b:var(--c-teach-b);">
+  <summary class="sp-summary">
+    <div class="sp-summary-left">
+      <div class="sp-icon-wrap">📊</div>
+      <div class="sp-summary-text">
+        <span class="sp-kicker-sm">Plateforme d'enseignement &nbsp;·&nbsp; Licence</span>
+        <strong class="sp-platform-name">Statistics for Business Decision Making</strong>
+        <span class="sp-platform-meta">
+          <span class="sp-badge sp-badge-cat">Enseignement</span>
+          <span class="sp-badge sp-badge-stack">R Shiny &nbsp;·&nbsp; Posit Cloud</span>
+          <span class="sp-badge sp-badge-live">● En ligne</span>
+        </span>
+      </div>
+    </div>
+    <div class="sp-summary-right">
+      <a class="sp-open-btn"
+         href="https://brassbe1982-statisticsforbusiness.share.connect.posit.cloud/"
+         target="_blank" rel="noopener noreferrer"
+         onclick="event.stopPropagation()">↗ Ouvrir</a>
+      <span class="sp-chevron" aria-hidden="true">▾</span>
+    </div>
+  </summary>
+  <div class="sp-body">
+    <p class="sp-desc">
+      Une plateforme d'enseignement interactive développée pour le cours de licence
+      <em>Statistics for Business Decision Making</em> (statistique pour la décision en gestion).
+      Elle couvre la statistique descriptive, les lois de probabilité, les tests d'hypothèses,
+      la régression et la visualisation de données, le tout appliqué à de véritables
+      données d'entreprise. Les étudiants explorent les notions de manière dynamique et lancent
+      leurs analyses dans le navigateur, sans installer de logiciel.
+    </p>
+    <div class="sp-toolbar-inner">
+      <span class="sp-toolbar-title">🖥 Statistics for Business Decision Making — plateforme d'enseignement</span>
+      <a class="sp-open-btn"
+         href="https://brassbe1982-statisticsforbusiness.share.connect.posit.cloud/"
+         target="_blank" rel="noopener noreferrer">↗ Ouvrir dans un nouvel onglet</a>
+    </div>
+    <div class="sp-embed-wrap">
+      <iframe
+        class="sp-frame"
+        data-src="https://brassbe1982-statisticsforbusiness.share.connect.posit.cloud/"
+        src=""
+        title="Statistics for Business Decision Making — plateforme d'enseignement"
+        loading="lazy"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allow="fullscreen; clipboard-read; clipboard-write"
+        sandbox="allow-scripts allow-same-origin allow-forms allow-downloads allow-popups allow-modals allow-top-navigation-by-user-activation">
+      </iframe>
+      <noscript>
+        <div class="sp-noscript">
+          JavaScript est nécessaire pour charger la plateforme intégrée.
+          <a href="https://brassbe1982-statisticsforbusiness.share.connect.posit.cloud/"
+             target="_blank" rel="noopener noreferrer">Ouvrir directement</a>.
+        </div>
+      </noscript>
+    </div>
+  </div>
+</details>
+```
+
+<!-- ════════════════════════════════════════════════════════
+     SECTION 2 — RESEARCH
+════════════════════════════════════════════════════════ -->
+
+```{=html}
+<h2 class="sp-section-heading" style="--accent:var(--c-res);">
+  🔬 Recherche
+  <span class="sp-section-count" style="background:var(--c-res);">1 plateforme</span>
+</h2>
+<p class="sp-section-sub">
+  Plateforme d'analyse de niveau recherche au service des travaux doctoraux sur
+  la stratégie concurrentielle, l'organisation industrielle et l'économie du comportement des entreprises,
+  qui associe modélisation économétrique avancée et exploration interactive des données.
+</p>
+
+<details class="sp-details" id="res-01"
+         style="--accent:var(--c-res); --accent-l:var(--c-res-l); --accent-b:var(--c-res-b);">
+  <summary class="sp-summary">
+    <div class="sp-summary-left">
+      <div class="sp-icon-wrap">🔬</div>
+      <div class="sp-summary-text">
+        <span class="sp-kicker-sm">Plateforme de recherche &nbsp;·&nbsp; DBA / doctorat</span>
+        <strong class="sp-platform-name">Advanced Economics of Strategy</strong>
+        <span class="sp-platform-meta">
+          <span class="sp-badge sp-badge-cat">Recherche</span>
+          <span class="sp-badge sp-badge-stack">R Shiny &nbsp;·&nbsp; Posit Cloud</span>
+          <span class="sp-badge sp-badge-live">● En ligne</span>
+        </span>
+      </div>
+    </div>
+    <div class="sp-summary-right">
+      <a class="sp-open-btn"
+         href="https://brassbe1982-econstrategydba.share.connect.posit.cloud/"
+         target="_blank" rel="noopener noreferrer"
+         onclick="event.stopPropagation()">↗ Ouvrir</a>
+      <span class="sp-chevron" aria-hidden="true">▾</span>
+    </div>
+  </summary>
+  <div class="sp-body">
+    <p class="sp-desc">
+      Une plateforme de recherche et d'enseignement développée pour le cours de DBA
+      <em>Advanced Economics of Strategy</em> (économie avancée de la stratégie). Elle aide les doctorants à
+      appliquer la théorie des jeux, l'organisation industrielle et les cadres du management
+      stratégique à des marchés concurrentiels réels. Elle propose des simulations
+      interactives, des outils économétriques et des jeux de données sélectionnés issus de recherches
+      évaluées par les pairs, pour une analyse stratégique empirique rigoureuse de niveau doctoral.
+    </p>
+    <div class="sp-toolbar-inner">
+      <span class="sp-toolbar-title">🖥 Advanced Economics of Strategy — plateforme de recherche</span>
+      <a class="sp-open-btn"
+         href="https://brassbe1982-econstrategydba.share.connect.posit.cloud/"
+         target="_blank" rel="noopener noreferrer">↗ Ouvrir dans un nouvel onglet</a>
+    </div>
+    <div class="sp-embed-wrap">
+      <iframe
+        class="sp-frame"
+        data-src="https://brassbe1982-econstrategydba.share.connect.posit.cloud/"
+        src=""
+        title="Advanced Economics of Strategy — plateforme de recherche (DBA)"
+        loading="lazy"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allow="fullscreen; clipboard-read; clipboard-write"
+        sandbox="allow-scripts allow-same-origin allow-forms allow-downloads allow-popups allow-modals allow-top-navigation-by-user-activation">
+      </iframe>
+      <noscript>
+        <div class="sp-noscript">
+          JavaScript est nécessaire pour charger la plateforme intégrée.
+          <a href="https://brassbe1982-econstrategydba.share.connect.posit.cloud/"
+             target="_blank" rel="noopener noreferrer">Ouvrir directement</a>.
+        </div>
+      </noscript>
+    </div>
+  </div>
+</details>
+```
+
+<!-- ════════════════════════════════════════════════════════
+     SECTION 3 — COMMUNITY ENGAGEMENT
+════════════════════════════════════════════════════════ -->
+
+```{=html}
+<h2 class="sp-section-heading" style="--accent:var(--c-eng);">
+  🌍 Engagement communautaire
+  <span class="sp-section-count" style="background:var(--c-eng);">2 plateformes</span>
+</h2>
+<p class="sp-section-sub">
+  Plateformes ouvertes au public et à impact social, qui mettent une information
+  accessible et fondée sur les données au service de communautés variées : des acteurs de la politique
+  commerciale des Émirats qui étudient les accords CEPA aux soignants d'une clinique du Burkina Faso
+  qui disposent d'un système de gestion entièrement numérisé, fondé sur les meilleures pratiques internationales.
+</p>
+
+<details class="sp-details" id="eng-01"
+         style="--accent:var(--c-eng); --accent-l:var(--c-eng-l); --accent-b:var(--c-eng-b);">
+  <summary class="sp-summary">
+    <div class="sp-summary-left">
+      <div class="sp-icon-wrap">🌍</div>
+      <div class="sp-summary-text">
+        <span class="sp-kicker-sm">Engagement communautaire &nbsp;·&nbsp; Analyse de politique commerciale</span>
+        <strong class="sp-platform-name">Plateforme d'analyse des CEPA des Émirats</strong>
+        <span class="sp-platform-meta">
+          <span class="sp-badge sp-badge-cat">Engagement communautaire</span>
+          <span class="sp-badge sp-badge-stack">R Shiny &nbsp;·&nbsp; Posit Cloud</span>
+          <span class="sp-badge sp-badge-live">● En ligne</span>
+        </span>
+      </div>
+    </div>
+    <div class="sp-summary-right">
+      <a class="sp-open-btn"
+         href="https://brassbe1982-cepauae.share.connect.posit.cloud/"
+         target="_blank" rel="noopener noreferrer"
+         onclick="event.stopPropagation()">↗ Ouvrir</a>
+      <span class="sp-chevron" aria-hidden="true">▾</span>
+    </div>
+  </summary>
+  <div class="sp-body">
+    <p class="sp-desc">
+      Une plateforme d'analyse interactive consacrée aux
+      <em>accords de partenariat économique global (CEPA)</em> des Émirats arabes unis.
+      Elle permet aux parties prenantes (administrations, entreprises, chercheurs
+      et grand public) d'explorer les flux commerciaux, les calendriers tarifaires et les
+      projections d'impact économique du réseau en rapide expansion des accords CEPA
+      bilatéraux des Émirats. Elle traduit des données complexes de politique commerciale en
+      informations claires et exploitables grâce à des graphiques dynamiques, des cartes et des outils de comparaison.
+    </p>
+    <div class="sp-toolbar-inner">
+      <span class="sp-toolbar-title">🖥 Analyse des CEPA des Émirats — plateforme d'engagement communautaire</span>
+      <a class="sp-open-btn"
+         href="https://brassbe1982-cepauae.share.connect.posit.cloud/"
+         target="_blank" rel="noopener noreferrer">↗ Ouvrir dans un nouvel onglet</a>
+    </div>
+    <div class="sp-embed-wrap">
+      <iframe
+        class="sp-frame"
+        data-src="https://brassbe1982-cepauae.share.connect.posit.cloud/"
+        src=""
+        title="Analyse des CEPA des Émirats — plateforme d’engagement communautaire"
+        loading="lazy"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allow="fullscreen; clipboard-read; clipboard-write"
+        sandbox="allow-scripts allow-same-origin allow-forms allow-downloads allow-popups allow-modals allow-top-navigation-by-user-activation">
+      </iframe>
+      <noscript>
+        <div class="sp-noscript">
+          JavaScript est nécessaire pour charger la plateforme intégrée.
+          <a href="https://brassbe1982-cepauae.share.connect.posit.cloud/"
+             target="_blank" rel="noopener noreferrer">Ouvrir directement</a>.
+        </div>
+      </noscript>
+    </div>
+  </div>
+</details>
+
+<!-- Card 2: CAIMS ─────────────────────────────────────────────────────── -->
+<details class="sp-details" id="eng-02"
+         style="--accent:var(--c-eng); --accent-l:var(--c-eng-l); --accent-b:var(--c-eng-b);">
+  <summary class="sp-summary">
+    <div class="sp-summary-left">
+      <div class="sp-icon-wrap">🏥</div>
+      <div class="sp-summary-text">
+        <span class="sp-kicker-sm">Engagement communautaire &nbsp;·&nbsp; Santé internationale &nbsp;·&nbsp; Burkina Faso</span>
+        <strong class="sp-platform-name">Système de gestion intégré de la Clinique Aminat (CAIMS)</strong>
+        <span class="sp-platform-meta">
+          <span class="sp-badge sp-badge-cat">Engagement communautaire</span>
+          <span class="sp-badge sp-badge-stack">R Shiny &nbsp;·&nbsp; Posit Cloud</span>
+          <span class="sp-badge sp-badge-live">● En ligne</span>
+        </span>
+      </div>
+    </div>
+    <div class="sp-summary-right">
+      <a class="sp-open-btn"
+         href="https://brassbe1982-clinique-aminat.share.connect.posit.cloud/"
+         target="_blank" rel="noopener noreferrer"
+         onclick="event.stopPropagation()">↗ Ouvrir</a>
+      <span class="sp-chevron" aria-hidden="true">▾</span>
+    </div>
+  </summary>
+  <div class="sp-body">
+    <p class="sp-desc">
+      <em>CAIMS</em> est une plateforme intégrée de gestion clinique développée dans le cadre
+      d'une initiative d'engagement communautaire en santé internationale pour la
+      <em>Clinique Aminat</em>, une clinique privée qui dessert une population
+      défavorisée de Ouagadougou, au Burkina Faso. La plateforme modernise
+      et numérise les processus essentiels de la clinique (enregistrement des patients,
+      prise de rendez-vous, dossiers de consultation, stock de la pharmacie et facturation)
+      et remplace les procédures papier par un système numérique unifié fondé sur
+      les meilleures pratiques internationales de gestion des soins. En dotant la clinique
+      d'un système numérique intégré unique, CAIMS améliore directement la sécurité des patients,
+      l'efficacité opérationnelle et la qualité des soins offerts à la population locale.
+    </p>
+    <div class="sp-toolbar-inner">
+      <span class="sp-toolbar-title">🖥 CAIMS &mdash; système de gestion intégré de la Clinique Aminat</span>
+      <a class="sp-open-btn"
+         href="https://brassbe1982-clinique-aminat.share.connect.posit.cloud/"
+         target="_blank" rel="noopener noreferrer">↗ Ouvrir dans un nouvel onglet</a>
+    </div>
+    <div class="sp-embed-wrap">
+      <iframe
+        class="sp-frame"
+        data-src="https://brassbe1982-clinique-aminat.share.connect.posit.cloud/"
+        src=""
+        title="CAIMS — système de gestion intégré de la Clinique Aminat"
+        loading="lazy"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allow="fullscreen; clipboard-read; clipboard-write"
+        sandbox="allow-scripts allow-same-origin allow-forms allow-downloads allow-popups allow-modals allow-top-navigation-by-user-activation">
+      </iframe>
+      <noscript>
+        <div class="sp-noscript">
+          JavaScript est nécessaire pour charger la plateforme intégrée.
+          <a href="https://brassbe1982-clinique-aminat.share.connect.posit.cloud/"
+             target="_blank" rel="noopener noreferrer">Ouvrir directement</a>.
+        </div>
+      </noscript>
+    </div>
+  </div>
+</details>
+```
+
+<!-- ════════════════════════════════════════════════════════
+     SECTION 4 — COMMERCIALISATION
+════════════════════════════════════════════════════════ -->
+
+```{=html}
+<h2 class="sp-section-heading" style="--accent:var(--c-com);">
+  🚀 Valorisation commerciale
+  <span class="sp-section-count" style="background:var(--c-com);">2 plateformes</span>
+</h2>
+<p class="sp-section-sub">
+  Systèmes numériques intelligents de niveau production conçus par le BRASS DIGITAL LAB pour
+  l'enseignement supérieur des Émirats : une plateforme de performance pour un établissement et
+  une plateforme à l'échelle du secteur pour les autorités de l'enseignement supérieur, toutes deux fondées sur
+  le cadre d'évaluation fondé sur les résultats OBEF v11 du MoHESR.
+</p>
+
+<!-- Sub-label: institutional platform -->
+<span class="sp-sub-label"
+      style="--accent:var(--c-com);">Plateforme d'établissement</span>
+
+<details class="sp-details" id="com-01"
+         style="--accent:var(--c-com); --accent-l:var(--c-com-l); --accent-b:var(--c-com-b);">
+  <summary class="sp-summary">
+    <div class="sp-summary-left">
+      <div class="sp-icon-wrap">🎓</div>
+      <div class="sp-summary-text">
+        <span class="sp-kicker-sm">Plateforme d'établissement &nbsp;·&nbsp; Évaluation fondée sur les résultats · American University in Dubai</span>
+        <strong class="sp-platform-name">Plateforme OBF de l'AUD</strong>
+        <span class="sp-platform-meta">
+          <span class="sp-badge sp-badge-cat">Valorisation commerciale</span>
+          <span class="sp-badge sp-badge-stack">R Shiny &nbsp;·&nbsp; shinyapps.io</span>
+          <span class="sp-badge" style="background:#b9411c; color:#fff;">Établissement</span>
+          <span class="sp-badge sp-badge-live">● En ligne</span>
+        </span>
+      </div>
+    </div>
+    <div class="sp-summary-right">
+      <a class="sp-open-btn"
+         href="https://brassbe1982.shinyapps.io/BRASS-DIGITAL-LAB-AUD-OBF-VERS9/"
+         target="_blank" rel="noopener noreferrer"
+         onclick="event.stopPropagation()">↗ Ouvrir</a>
+      <span class="sp-chevron" aria-hidden="true">▾</span>
+    </div>
+  </summary>
+  <div class="sp-body">
+    <p class="sp-desc">
+      Une plateforme numérique intelligente développée par le BRASS DIGITAL LAB pour
+      l'<em>American University in Dubai (AUD)</em>. Fondée sur le
+      <strong>cadre d'évaluation fondé sur les résultats du MoHESR (OBEF v11)</strong>,
+      elle permet à l'AUD de suivre, de déclarer et de comparer ses performances
+      sur 6 piliers et 24 indicateurs clés (insertion professionnelle, acquis d'apprentissage,
+      collaboration avec les entreprises, recherche, réputation et engagement communautaire),
+      conformément aux exigences d'accréditation de la CAA.
+    </p>
+    <div class="sp-toolbar-inner">
+      <span class="sp-toolbar-title">🖥 Plateforme OBF de l'AUD — OBF v9 (OBEF v11)</span>
+      <a class="sp-open-btn"
+         href="https://brassbe1982.shinyapps.io/BRASS-DIGITAL-LAB-AUD-OBF-VERS9/"
+         target="_blank" rel="noopener noreferrer">↗ Ouvrir dans un nouvel onglet</a>
+    </div>
+    <div class="sp-embed-wrap">
+      <iframe
+        class="sp-frame"
+        data-src="https://brassbe1982.shinyapps.io/BRASS-DIGITAL-LAB-AUD-OBF-VERS9/"
+        src=""
+        title="AUD — plateforme d’évaluation fondée sur les résultats"
+        loading="lazy"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allow="fullscreen; clipboard-read; clipboard-write"
+        sandbox="allow-scripts allow-same-origin allow-forms allow-downloads allow-popups allow-modals allow-top-navigation-by-user-activation">
+      </iframe>
+      <noscript>
+        <div class="sp-noscript">
+          JavaScript est nécessaire pour charger la plateforme intégrée.
+          <a href="https://brassbe1982.shinyapps.io/BRASS-DIGITAL-LAB-AUD-OBF-VERS9/"
+             target="_blank" rel="noopener noreferrer">Ouvrir directement</a>.
+        </div>
+      </noscript>
+    </div>
+  </div>
+</details>
+
+<!-- Sub-label: sector-wide platform -->
+<span class="sp-sub-label"
+      style="--accent:var(--c-com);">Plateforme sectorielle</span>
+
+<details class="sp-details" id="com-02"
+         style="--accent:var(--c-com); --accent-l:var(--c-com-l); --accent-b:var(--c-com-b);">
+  <summary class="sp-summary">
+    <div class="sp-summary-left">
+      <div class="sp-icon-wrap">🏛</div>
+      <div class="sp-summary-text">
+        <span class="sp-kicker-sm">Plateforme sectorielle &nbsp;·&nbsp; MoHESR et CAA, Émirats arabes unis</span>
+        <strong class="sp-platform-name">Plateforme OBF MoHESR–CAA</strong>
+        <span class="sp-platform-meta">
+          <span class="sp-badge sp-badge-cat">Valorisation commerciale</span>
+          <span class="sp-badge sp-badge-stack">R Shiny &nbsp;·&nbsp; shinyapps.io</span>
+          <span class="sp-badge" style="background:#1a5276; color:#fff;">Secteur</span>
+          <span class="sp-badge sp-badge-live">● En ligne</span>
+        </span>
+      </div>
+    </div>
+    <div class="sp-summary-right">
+      <a class="sp-open-btn"
+         href="https://brassbe1982.shinyapps.io/BRASS-DIGITAL-LAB-MoHESR-CAA-OBF-V01/"
+         target="_blank" rel="noopener noreferrer"
+         onclick="event.stopPropagation()">↗ Ouvrir</a>
+      <span class="sp-chevron" aria-hidden="true">▾</span>
+    </div>
+  </summary>
+  <div class="sp-body">
+    <p class="sp-desc">
+      Une plateforme numérique intelligente développée par le BRASS DIGITAL LAB pour le
+      <em>ministère de l'Enseignement supérieur et de la Recherche scientifique (MoHESR)</em> et
+      la <em>Commission d'accréditation académique (CAA)</em>, autorité centrale de
+      l'enseignement supérieur des Émirats. Elle réunit les données de performance OBEF v11
+      des établissements accrédités et permet le suivi en temps réel de l'ensemble du secteur,
+      la surveillance des risques, la gestion des cycles d'évaluation, le suivi des recommandations
+      et l'aide à la décision au plus haut niveau, en remplaçant des déclarations manuelles fragmentées
+      par une infrastructure de gouvernance numérique unifiée et en direct.
+    </p>
+    <div class="sp-toolbar-inner">
+      <span class="sp-toolbar-title">🖥 Plateforme OBF MoHESR–CAA — OBF v1 (OBEF v11)</span>
+      <a class="sp-open-btn"
+         href="https://brassbe1982.shinyapps.io/BRASS-DIGITAL-LAB-MoHESR-CAA-OBF-V01/"
+         target="_blank" rel="noopener noreferrer">↗ Ouvrir dans un nouvel onglet</a>
+    </div>
+    <div class="sp-embed-wrap">
+      <iframe
+        class="sp-frame"
+        data-src="https://brassbe1982.shinyapps.io/BRASS-DIGITAL-LAB-MoHESR-CAA-OBF-V01/"
+        src=""
+        title="MoHESR–CAA — plateforme d’évaluation fondée sur les résultats"
+        loading="lazy"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allow="fullscreen; clipboard-read; clipboard-write"
+        sandbox="allow-scripts allow-same-origin allow-forms allow-downloads allow-popups allow-modals allow-top-navigation-by-user-activation">
+      </iframe>
+      <noscript>
+        <div class="sp-noscript">
+          JavaScript est nécessaire pour charger la plateforme intégrée.
+          <a href="https://brassbe1982.shinyapps.io/BRASS-DIGITAL-LAB-MoHESR-CAA-OBF-V01/"
+             target="_blank" rel="noopener noreferrer">Ouvrir directement</a>.
+        </div>
+      </noscript>
+    </div>
+  </div>
+</details>
+
+</div><!-- end sp-wrap -->
+```
+
+```{=html}
+<script>
+// ── Lazy-load iframes: inject src only when <details> is opened ──────────────
+document.querySelectorAll('.sp-details').forEach(function(det) {
+  det.addEventListener('toggle', function () {
+    if (!this.open) return;
+    var iframe = this.querySelector('iframe[data-src]');
+    if (iframe && !iframe.getAttribute('src')) {
+      iframe.setAttribute('src', iframe.getAttribute('data-src'));
+    }
+    // Smooth scroll so the opened card comes into view
+    setTimeout(function () {
+      det.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }, 80);
+  });
+});
+</script>
+```

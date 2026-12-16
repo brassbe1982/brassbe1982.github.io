@@ -1,0 +1,19 @@
+---
+title: "Stratégie numérique, certification qualité et performance commerciale : une approche par l'apprentissage automatique"
+description: "Publié dans le Journal of Open Innovation, cet article mobilise la science des données et l'apprentissage automatique pour évaluer comment la stratégie numérique modère la relation entre certification qualité et ventes des entreprises."
+date: 2024-07-01
+categories: [article, apprentissage-automatique, stratégie-numérique, innovation-ouverte, vedette]
+image: ../../files/images/ml-business.svg
+---
+
+## Résumé
+
+Cet article, publié dans le *Journal of Open Innovation: Technology, Market, and Complexity*, évalue l'influence de la **stratégie numérique** sur l'interaction entre la **certification qualité** (par exemple les normes ISO) et la **performance commerciale**, à l'aide de la science des données et d'algorithmes d'apprentissage automatique.
+
+À partir de données d'entreprises de plusieurs régions, l'étude applique un ensemble d'algorithmes d'apprentissage automatique (méthodes d'ensemble, gradient boosting et analyse de l'importance des variables) pour identifier les canaux conditionnels par lesquels les entreprises numériquement matures transforment leurs certifications qualité en meilleures ventes.
+
+Les résultats indiquent que la stratégie numérique joue un rôle modérateur décisif : les entreprises dotées d'une infrastructure numérique solide tirent des gains de ventes nettement plus importants de la certification qualité, ce qui révèle des complémentarités entre investissements numériques et investissements en management de la qualité que les approches de régression traditionnelles tendent à sous-estimer.
+
+## Référence
+
+Niankara, I. (2024). Evaluating the influence of digital strategy on the interplay between quality certification and sales performance using data science and machine learning algorithms. *Journal of Open Innovation: Technology, Market, and Complexity*, 10(3), 100354. doi:[10.1016/j.joitmc.2024.100354](https://doi.org/10.1016/j.joitmc.2024.100354){.external target="_blank"}

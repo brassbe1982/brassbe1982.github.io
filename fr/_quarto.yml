@@ -1,0 +1,148 @@
+# French site: a separate Quarto project rendered into the English site's docs/fr folder.
+# A full render of the English site (quarto render at the repository root) renders this one too.
+# Shared assets (theme, styles, images, includes, publications) are copied in by tools/fr_prep.ts.
+project:
+  type: website
+  output-dir: ../docs/fr
+  render:
+    - "*.qmd"
+  pre-render: ../tools/fr_prep.ts
+  resources:
+    - "files/"
+
+description-meta: "Le professeur Ibrahim Niankara est professeur d'économie appliquée et d'innovation numérique à la Faculté de gestion (College of Business) de l'Université d'Al Ain. Ses travaux portent sur l'économétrie appliquée, l'économie de l'inférence, l'économie de l'innovation agentique, la finance numérique, l'inclusion financière et l'économie internationale. Fondateur du BRASS Digital Lab."
+author-meta: "Ibrahim Niankara"
+
+website:
+  title: "Pr Ibrahim Niankara"
+  image: "/files/profile/Ibrahim-niankara-Profile-Image.jpg"
+  description: "Pr Ibrahim Niankara, professeur d'économie appliquée et d'innovation numérique, Université d'Al Ain. Fondateur du BRASS Digital Lab."
+  site-url: "https://brassbe1982.github.io/fr"
+
+  open-graph:
+    locale: fr_FR
+  twitter-card: true
+  reader-mode: false
+  search:
+    location: navbar
+    type: textbox
+
+  navbar:
+    pinned: true
+
+    left:
+      - text: À propos
+        menu:
+          - text: Recherche
+            href: research.qmd
+          - text: En ce moment
+            href: now.qmd
+          - text: Contact
+            href: contact.qmd
+      - text: Publications
+        href: publications.qmd
+      - text: Enseignement
+        menu:
+          - text: Cours enseignés
+            href: teaching.qmd
+          - text: "---"
+          - text: "Site du cours : Économie de l'inférence en IA avec R"
+            href: https://brassbe1982.github.io/ai-inference-course/fr/
+            target: _blank
+          - text: "Site du cours : Économétrie des panels généralisée avec R"
+            href: https://brassbe1982.github.io/panelai-course/fr/
+            target: _blank
+          - text: "Site du cours : Résultats conjoints et régression par copules avec R"
+            href: https://brassbe1982.github.io/tricopula-course/fr/
+            target: _blank
+          - text: "Site du cours : Modèles de Roy généralisés de la complémentarité humain-IA avec R"
+            href: https://brassbe1982.github.io/royai-course/fr/
+            target: _blank
+      - text: Billets
+        href: posts.qmd
+      - text: BRASS Digital Lab
+        menu:
+          - text: Accueil du laboratoire
+            href: https://brassbe1982-bdlweb.share.connect.posit.cloud/
+            target: _blank
+          - text: Toute la recherche (27 articles)
+            href: https://brassbe1982-bdlweb.share.connect.posit.cloud/research/index.html
+            target: _blank
+          - text: "---"
+          - text: Économie de l'inférence
+            href: "https://brassbe1982-bdlweb.share.connect.posit.cloud/research/#category=Inference%20Economics"
+            target: _blank
+          - text: Économie de l'innovation agentique
+            href: "https://brassbe1982-bdlweb.share.connect.posit.cloud/research/#category=Agentic%20Innovation%20Economics"
+            target: _blank
+          - text: Recherches liées à l'OBEF
+            href: "https://brassbe1982-bdlweb.share.connect.posit.cloud/research/#category=OBEF%20related%20Research"
+            target: _blank
+          - text: Numérisation, inclusion et développement
+            href: "https://brassbe1982-bdlweb.share.connect.posit.cloud/research/#category=Digitalization%20Inclusion%20and%20Development"
+            target: _blank
+          - text: Économie de l'orientation stratégique
+            href: "https://brassbe1982-bdlweb.share.connect.posit.cloud/research/#category=Strategic%20Orientation%20Economics"
+            target: _blank
+          - text: Autres travaux d'économie de l'innovation numérique
+            href: "https://brassbe1982-bdlweb.share.connect.posit.cloud/research/#category=Other%20Digital%20Innovation%20Economics"
+            target: _blank
+          - text: "---"
+          - text: Portfolio
+            href: https://brassbe1982-bdlweb.share.connect.posit.cloud/portfolio/index.html
+            target: _blank
+          - text: À propos du laboratoire
+            href: https://brassbe1982-bdlweb.share.connect.posit.cloud/about.html
+            target: _blank
+      - text: Plateformes
+        href: sample-platforms.qmd
+
+    right:
+      - text: "**CV**"
+        href: https://brassbe1982.github.io/files/CV_Prof_Niankara.pdf
+        target: _blank
+      - icon: linkedin
+        href: https://www.linkedin.com/in/ibrahim-niankara-299a3762/
+        target: _blank
+      - icon: github
+        href: https://github.com/brassbe1982
+        target: _blank
+      - text: "{{< ai orcid >}} ORCID"
+        href: https://orcid.org/0000-0001-7049-0859
+        target: _blank
+
+  page-navigation: true
+
+  page-footer:
+    left: |
+      <span class="faux-block">&#169; 2024&ndash;2026 Ibrahim Niankara</span>
+      <span class="faux-block">Professeur d'économie appliquée et d'innovation numérique<br>Université d'Al Ain &middot; Faculté de gestion</span>
+    center: |
+      <span class="faux-block"><strong>ORCID</strong> <a href="https://orcid.org/0000-0001-7049-0859" target="_blank">0000-0001-7049-0859</a></span>
+      <span class="faux-block"><strong>Scopus</strong> <a href="https://www.scopus.com/authid/detail.uri?authorId=57200579496" target="_blank">57200579496</a></span>
+      <span class="faux-block"><a href="https://brassbe1982-bdlweb.share.connect.posit.cloud/" target="_blank">BRASS Digital Lab</a></span>
+    right: |
+      <span class="faux-block">Réalisé avec R et <a href="https://quarto.org/" target="_blank">Quarto</a></span>
+      <span class="faux-block"><a href="https://github.com/brassbe1982" target="_blank">Code source sur GitHub</a></span>
+
+bibliography: references.bib
+
+lang: fr
+
+format:
+  html:
+    theme:
+      - cosmo
+      - html/ath-niankara.scss
+    css: styles.css
+    toc: true
+    footnotes-hover: true
+    code-copy: true
+    code-link: true
+    code-overflow: wrap
+    fig-align: center
+    link-external-icon: false
+    link-external-newwindow: true
+    email-obfuscation: javascript
+    include-in-header: "files/includes/_academic.qmd"
+    include-after-body: "lang-toggle.html"

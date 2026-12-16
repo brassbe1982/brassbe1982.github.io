@@ -8,7 +8,7 @@ title-block-banner: false
 
 I am the founder and director of the [**BRASS Digital Lab**](https://brassbe1982-bdlweb.share.connect.posit.cloud/){.external target="_blank"} — a pioneering digital innovation and technology solutions research lab that specializes in the design, development and deployment of intelligent digital systems for public institutions, private enterprises and development organizations.
 
-The Lab currently operates **4 live compliance platforms**, with **20 completed builds** and **52 in active development** — serving universities (Edu-RegTech: institutional compliance management) and government bodies (Edu-SupTech: real-time sector-wide oversight for MoHESR and CAA).
+Its work ranges from analytics and decision-support platforms to integrated management systems, in education, health, trade policy and research. A selection is shown on the [Sample Platforms](sample-platforms.qmd) page.
 
 [📁 View Portfolio](https://brassbe1982-bdlweb.share.connect.posit.cloud/portfolio/index.html){.external target="_blank"} &nbsp; | &nbsp; [📋 About the Lab](https://brassbe1982-bdlweb.share.connect.posit.cloud/about.html){.external target="_blank"}
 
@@ -38,9 +38,9 @@ All working papers are hosted on the **[BRASS Digital Lab Research Portal](https
 - **[A Complete Formal Endogenous Growth Model with Autonomous AI Innovation Agents](https://brassbe1982-bdlweb.share.connect.posit.cloud/research/growth-model-with-autonomous-ai-innovation-agents.html){.external target="_blank"}** — Full equilibrium analysis and simulation.
 - **[AI's Impact on Fresh Graduate Labor Demand](https://brassbe1982-bdlweb.share.connect.posit.cloud/research/ai-graduate-labor-demand-agentic.html){.external target="_blank"}** — CES production framework + Monte Carlo, IEEE conference paper.
 
-**OBEF / RegTech Research:**
+**OBEF Related Research:**
 
-- **[Regulation-Induced Innovation in UAE Higher Education](https://brassbe1982-bdlweb.share.connect.posit.cloud/research/obf-regulation-innovation.html){.external target="_blank"}** — Formal model and Monte Carlo simulation of the Edu-RegTech market emerging from the MoHESR OBF mandate.
+- **[Regulation-Induced Innovation in UAE Higher Education](https://brassbe1982-bdlweb.share.connect.posit.cloud/research/obf-regulation-innovation.html){.external target="_blank"}** — Formal model and Monte Carlo simulation of the market for digital solutions emerging from the MoHESR OBF mandate.
 - **[Digital Fair Trade Platforms for UAE HE Regulation](https://brassbe1982-bdlweb.share.connect.posit.cloud/research/obf-digital-fair-trade.html){.external target="_blank"}** — Platform-economics model integrating mechanism design and Monte Carlo calibration.
 
 **Digitalization, Inclusion & Development:**
@@ -52,7 +52,8 @@ All working papers are hosted on the **[BRASS Digital Lab Research Portal](https
 ### I welcome collaborations on:
 
 - Economics of AI, inference tokens, and agentic systems
-- UAE/GCC higher education RegTech and OBF compliance
+- Intelligent digital systems for public institutions, enterprises and development organizations
+- Outcome-based quality assurance in UAE/GCC higher education (OBF)
 - Digital finance, open banking, and financial inclusion
 - Spatial and computational econometrics
 - West African and Gulf development economics
