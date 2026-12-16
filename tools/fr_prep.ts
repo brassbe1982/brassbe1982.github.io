@@ -3,7 +3,7 @@
 // and makes a French copy of the publication listing template.
 
 const SHARED_DIRS = ["html", "_extensions", "files/includes", "files/scripts", "files/images", "files/profile"];
-const SHARED_FILES = ["styles.css", "index-grids.css", "pub-listing.css", "publications.yml",
+const SHARED_FILES = ["styles.css", "index-grids.css", "pub-listing.css",
                       "chicago-intext.csl", "references.bib", "lang-toggle.html"];
 
 async function copyDir(src: string, dst: string) {
@@ -20,6 +20,9 @@ for (const d of SHARED_DIRS) {
   await copyDir(`../${d}`, d);
 }
 for (const f of SHARED_FILES) await Deno.copyFile(`../${f}`, f);
+// Under another name: the English listing would otherwise also pick up fr/publications.yml
+await Deno.copyFile("../publications.yml", "publications-fr.yml");
+try { await Deno.remove("publications.yml"); } catch { /* not there */ }
 
 // French labels in the publication listing template
 let ejs = await Deno.readTextFile("../pub-listing.ejs");

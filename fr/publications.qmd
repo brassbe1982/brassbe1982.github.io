@@ -4,7 +4,7 @@ description-meta: "Liste complète des publications du professeur Ibrahim Nianka
 title-block-banner: false
 listing:
   - id: selected-work
-    contents: publications.yml
+    contents: publications-fr.yml
     type: custom
     page-size: 100
     categories: numbered
@@ -12,7 +12,7 @@ listing:
     include:
       section: "Selected Work"
   - id: peer-reviewed
-    contents: publications.yml
+    contents: publications-fr.yml
     type: custom
     page-size: 100
     categories: numbered
