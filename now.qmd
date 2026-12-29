@@ -61,17 +61,6 @@ All working papers are hosted on the **[BRASS Digital Lab Research Portal](https
 
 ---
 
-## Teaching
-
-Each semester at Al Ain University, College of Business:
-
-- **Applied Econometrics** (graduate)
-- **Managerial Economics** (graduate)
-- **Business Economics** (undergraduate)
-- **Economics of Digital Innovation** (undergraduate elective)
-
----
-
 ## PhD Thesis Supervision
 
 **[Accès aux services publics de qualité et bien-être des ménages au Burkina Faso : eau potable, assainissement et électricité](https://brassbe1982.github.io/ehcvm-burkina-faso/essais/){.external target="_blank"}**
@@ -90,7 +79,7 @@ The linked page presents the five essays derived from the thesis.
 
 ---
 
-## Upcoming Events (2025–2026)
+## Recent & Upcoming Conferences
 
 - **SNAMS 2025** — 12th International Conference on Social Networks Analysis, Management and Security · Vienna, Austria · November 25–28, 2025
 - **GCET 2025** — 12th International Conference on the Global Congress on Emerging Technologies · University Lyon 1, Lyon, France · December 2–5, 2025

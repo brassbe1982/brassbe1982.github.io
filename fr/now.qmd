@@ -61,17 +61,6 @@ Tous les documents de travail sont hébergés sur le **[portail de recherche du 
 
 ---
 
-## Enseignement
-
-Chaque semestre, à la Faculté de gestion de l'Université d'Al Ain :
-
-- **Économétrie appliquée** (master)
-- **Économie managériale** (master)
-- **Économie de l'entreprise** (licence)
-- **Économie de l'innovation numérique** (licence, cours optionnel)
-
----
-
 ## Encadrement de thèse de doctorat
 
 **[Accès aux services publics de qualité et bien-être des ménages au Burkina Faso : eau potable, assainissement et électricité](https://brassbe1982.github.io/ehcvm-burkina-faso/essais/){.external target="_blank"}**
@@ -90,7 +79,7 @@ La page en lien présente les cinq essais issus de la thèse.
 
 ---
 
-## Événements à venir (2025–2026)
+## Conférences récentes et à venir
 
 - **SNAMS 2025** : 12^e^ Conférence internationale sur l'analyse, la gestion et la sécurité des réseaux sociaux · Vienne, Autriche · 25–28 novembre 2025
 - **GCET 2025** : 12^e^ Conférence internationale Global Congress on Emerging Technologies · Université Lyon 1, Lyon, France · 2–5 décembre 2025
