@@ -1,177 +1,194 @@
 ---
-title: "Ibrahim Niankara, PhD"
-subtitle: |
-  Professor of Applied Economics & Digital Innovation \
-  Finance & Banking Department · College of Business \
-  Al Ain University (Abu Dhabi Campus) \
-  Email: Ibrahim.niankara@aau.ac.ae
+pagetitle: "Ibrahim Niankara, PhD"
 description-meta: "Ibrahim Niankara is a Professor of Applied Economics and Digital Innovation at the College of Business, Al Ain University, UAE. Founder of BRASS Digital Lab, a digital innovation and technology solutions research lab. Research: Inference Economics, Agentic Innovation Economics, Applied Econometrics, Digital Finance, Financial Inclusion."
 image: "files/profile/Ibrahim-niankara-Profile-Image.jpg"
-title-block-banner: "#1A3A5C"
+page-layout: custom
 page-navigation: false
 toc: false
-page-layout: full
-css: index-grids.css
-format:
-  html:
-    quarto-template-params:
-      banner-header-class: "home"
-about:
-  id: hero-heading
-  template: trestles
-  image-width: 80%
-  links:
-    - text: "BRASS Digital Lab"
-      href: https://brassbe1982-bdlweb.share.connect.posit.cloud/
-      target: _blank
-    - text: "Lab Research"
-      href: https://brassbe1982-bdlweb.share.connect.posit.cloud/research/index.html
-      target: _blank
-    - text: "Course: AI Inference"
-      href: https://brassbe1982.github.io/ai-inference-course/
-      target: _blank
-    - text: "Course: Panel Econometrics"
-      href: https://brassbe1982.github.io/panelai-course/
-      target: _blank
-    - text: "Course: Copula Regression"
-      href: https://brassbe1982.github.io/tricopula-course/
-      target: _blank
-    - text: "Course: Roy Models & AI"
-      href: https://brassbe1982.github.io/royai-course/
-      target: _blank
-    - text: "AAU Profile"
-      href: https://business.aau.ac.ae/en/business/academic-staff/staff/ibrahim-niankara
-      target: _blank
-    - icon: linkedin
-      text: LinkedIn
-      href: https://www.linkedin.com/in/ibrahim-niankara-299a3762/
-      target: _blank
-    - text: "{{< ai orcid >}} ORCID"
-      href: https://orcid.org/0000-0001-7049-0859
-      target: _blank
-    - text: "{{< ai scopus >}} Scopus"
-      href: https://www.scopus.com/authid/detail.uri?authorId=57200579496
-      target: _blank
-    - text: "{{< ai researchgate >}} ResearchGate"
-      href: https://www.researchgate.net/profile/Ibrahim-Niankara-3
-      target: _blank
-
+body-classes: home
+title-block-banner: false
 listing:
-  - id: recent-posts
-    contents:
-      - posts
-    exclude:
-      categories: [paper, featured]
-    type: grid
-    grid-columns: 1
-    max-items: 3
-    page-size: 3
-    fields: [image, date, title]
-    max-description-length: 75
-    sort:
-      - "date desc"
-      - "title asc"
   - id: latest-papers
     contents:
       - posts
     include:
       categories: [paper]
     type: grid
-    grid-columns: 1
+    grid-columns: 3
     max-items: 3
-    page-size: 3
+    image-height: 190px
     fields: [image, date, title]
-    max-description-length: 75
-    sort:
-      - "date desc"
-      - "title asc"
-  - id: featured-posts
-    contents:
-      - posts
-    include:
-      categories: [featured]
-    type: grid
-    grid-columns: 1
-    max-items: 3
-    page-size: 3
-    fields: [image, date, title]
-    max-description-length: 75
     sort:
       - "date desc"
       - "title asc"
 ---
 
-::: {#hero-heading}
+```{=html}
+<header class="hero">
+  <div class="wrap">
+    <div class="hero-text">
+      <p class="hero-place">College of Business · Al Ain University, Abu Dhabi</p>
+      <h1>Ibrahim Niankara, PhD</h1>
+      <p class="role">Professor of Applied Economics &amp; Digital Innovation</p>
+      <p class="lead-text">Founder and director of the BRASS Digital Lab. He studies the economics of AI inference and of autonomous AI agents, alongside applied econometrics, digital finance and financial inclusion.</p>
+      <div class="actions">
+        <a class="btn btn-gold" href="research.qmd">Explore the research</a>
+        <a class="btn btn-ghost" href="files/CV_Prof_Niankara.pdf" target="_blank">Download the CV</a>
+      </div>
+      <ul class="profiles" aria-label="Profiles">
+        <li><a href="https://orcid.org/0000-0001-7049-0859" target="_blank" rel="noopener"><i class="ai ai-orcid" aria-hidden="true"></i>ORCID</a></li>
+        <li><a href="https://www.scopus.com/authid/detail.uri?authorId=57200579496" target="_blank" rel="noopener"><i class="ai ai-scopus" aria-hidden="true"></i>Scopus</a></li>
+        <li><a href="https://www.researchgate.net/profile/Ibrahim-Niankara-3" target="_blank" rel="noopener"><i class="ai ai-researchgate" aria-hidden="true"></i>ResearchGate</a></li>
+        <li><a href="https://www.linkedin.com/in/ibrahim-niankara-299a3762/" target="_blank" rel="noopener"><i class="bi bi-linkedin" aria-hidden="true"></i>LinkedIn</a></li>
+        <li><a href="https://github.com/brassbe1982" target="_blank" rel="noopener"><i class="bi bi-github" aria-hidden="true"></i>GitHub</a></li>
+        <li><a href="https://business.aau.ac.ae/en/business/academic-staff/staff/ibrahim-niankara" target="_blank" rel="noopener"><i class="bi bi-bank" aria-hidden="true"></i>AAU profile</a></li>
+      </ul>
+    </div>
+    <div class="hero-figure">
+      <img class="contours" src="files/images/contours-hero.svg" alt="">
+      <img class="portrait" src="files/profile/portrait-cutout.webp" alt="Portrait of Prof. Ibrahim Niankara" width="900" height="900">
+    </div>
+  </div>
+</header>
+
+<section class="figures wrap" aria-label="Key figures">
+  <ul>
+    <li><a href="publications.qmd"><span class="label">Scopus-indexed documents <i class="bi bi-journal-text" aria-hidden="true"></i></span><strong>40+</strong></a></li>
+    <li><a href="https://brassbe1982-bdlweb.share.connect.posit.cloud/research/index.html" target="_blank" rel="noopener"><span class="label">Working papers at BRASS Digital Lab <i class="bi bi-file-earmark-text" aria-hidden="true"></i></span><strong>27</strong></a></li>
+    <li><a href="research.qmd"><span class="label">Research programmes <i class="bi bi-diagram-3" aria-hidden="true"></i></span><strong>6</strong></a></li>
+    <li><a href="teaching.qmd"><span class="label">Graduate courses, each built on his own R package <i class="bi bi-mortarboard" aria-hidden="true"></i></span><strong>4</strong></a></li>
+  </ul>
+</section>
+
+<section class="band"><div class="wrap">
+  <h2>Two theoretical frameworks</h2>
+  <p class="intro">His academic research is organized around two pioneering frameworks, developed in working papers at BRASS Digital Lab.</p>
+  <div class="frameworks">
+  <article class="framework">
+    <svg viewBox="0 0 560 250" role="img" aria-label="Sketch of the Token Kuznets Curve: inequality rises and then falls as AI-token intensity grows">
+      <path d="M70 28V205H520" fill="none" stroke="currentColor" stroke-width="1.5"/>
+      <path d="M78 196C190 190 200 62 290 62S400 186 508 192V204H78Z" fill="currentColor" opacity=".09"/>
+      <path class="draw" pathLength="1" d="M78 196C190 190 200 62 290 62S400 186 508 192" fill="none" stroke="#E0A526" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="290" cy="62" r="6" fill="#E0A526"/>
+      <text x="290" y="40" text-anchor="middle" fill="currentColor" font-weight="650">Token Kuznets Curve</text>
+      <text x="520" y="230" text-anchor="end" fill="currentColor">AI-token intensity</text>
+      <text transform="translate(50 205) rotate(-90)" fill="currentColor">Economic inequality</text>
+    </svg>
+    <div class="body"><h3>Inference Economics</h3><p>Treats the AI inference token, the atomic commodity that gives access to machine cognition, as a formal economic good with supply, demand, price, welfare implications and distributional consequences. Its core constructs are:</p><ul><li>Token Production Function</li><li>Token Kuznets Curve</li><li>Jevons Paradox of AI Tokens</li></ul>
+    <p class="more"><a href="https://brassbe1982-bdlweb.share.connect.posit.cloud/research/#category=Inference%20Economics" target="_blank" rel="noopener">Read the working papers</a></p></div>
+  </article>
+  <article class="framework">
+    <svg viewBox="0 0 560 250" role="img" aria-label="Sketch: human researchers and autonomous AI agents both feed innovation, which drives growth">
+      <g fill="none" stroke="currentColor" stroke-width="1.5" opacity=".6"><path d="M206 70C250 70 246 118 288 122"/><path d="M206 180C250 180 246 132 288 128"/></g>
+      <path d="M396 125H434" stroke="#E0A526" stroke-width="4"/><path d="M430 116L444 125L430 134Z" fill="#E0A526"/>
+      <g fill="none" stroke="currentColor" stroke-width="1.5"><rect x="18" y="44" width="188" height="52" rx="8"/><rect x="18" y="154" width="188" height="52" rx="8" stroke="#E0A526" stroke-width="3"/><circle cx="342" cy="125" r="54"/></g>
+      <g fill="currentColor" text-anchor="middle" font-weight="600"><text x="112" y="75">Human researchers</text><text x="112" y="185">Autonomous AI agents</text><text x="342" y="130">Innovation</text><text x="497" y="130">Growth</text></g>
+    </svg>
+    <div class="body"><h3>Agentic Innovation Economics</h3><p>Extends classical endogenous growth theory to accommodate autonomous AI agents as independent innovators, studied through formal theoretical models and Monte Carlo simulations.</p>
+    <p class="more"><a href="https://brassbe1982-bdlweb.share.connect.posit.cloud/research/#category=Agentic%20Innovation%20Economics" target="_blank" rel="noopener">Read the working papers</a></p></div>
+  </article>
+  </div>
+</div></section>
+
+<section class="band band-sunken"><div class="wrap">
+  <h2>Six research programmes</h2>
+  <p class="intro">Complementing the frontier agenda, a broad empirical program spans applied econometrics, digital finance and financial inclusion, open innovation, strategic orientation economics and development economics.</p>
+  <ul class="programmes">
+    <li><a href="https://brassbe1982-bdlweb.share.connect.posit.cloud/research/#category=Inference%20Economics" target="_blank" rel="noopener">Inference Economics <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a></li>
+    <li><a href="https://brassbe1982-bdlweb.share.connect.posit.cloud/research/#category=Agentic%20Innovation%20Economics" target="_blank" rel="noopener">Agentic Innovation Economics <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a></li>
+    <li><a href="https://brassbe1982-bdlweb.share.connect.posit.cloud/research/#category=OBEF%20related%20Research" target="_blank" rel="noopener">OBEF Related Research <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a></li>
+    <li><a href="https://brassbe1982-bdlweb.share.connect.posit.cloud/research/#category=Digitalization%20Inclusion%20and%20Development" target="_blank" rel="noopener">Digitalization, Inclusion & Development <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a></li>
+    <li><a href="https://brassbe1982-bdlweb.share.connect.posit.cloud/research/#category=Strategic%20Orientation%20Economics" target="_blank" rel="noopener">Strategic Orientation Economics <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a></li>
+    <li><a href="https://brassbe1982-bdlweb.share.connect.posit.cloud/research/#category=Other%20Digital%20Innovation%20Economics" target="_blank" rel="noopener">Other Digital Innovation Economics <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a></li>
+  </ul>
+  <div class="scope">
+    <div><h3>Where</h3><p>Sub-Saharan Africa (Burkina Faso, WAEMU), the Gulf Cooperation Council, Europe and Central Asia, the Philippines, and the United States.</p></div>
+    <div><h3>How</h3><p>Random Utility Theory, Bayesian approaches, spatial copula regression, Data Envelopment Analysis, Statistical Process Control, and machine-learning prescriptive analytics.</p></div>
+  </div>
+</div></section>
+
+<section class="band band-night"><div class="wrap">
+  <h2>Graduate courses with public websites</h2>
+  <p class="intro">He teaches across doctoral, graduate and undergraduate levels, and leads four new graduate courses built on his own R packages.</p>
+  <div class="courses">
+    <a class="course" href="https://brassbe1982.github.io/ai-inference-course/" target="_blank" rel="noopener"><span class="pkg">AInferEcon</span><h3>Economics of AI Inference with R</h3><p>Tokens, markets and growth</p><span class="go">Visit the course <i class="bi bi-arrow-up-right" aria-hidden="true"></i></span></a>
+    <a class="course" href="https://brassbe1982.github.io/panelai-course/" target="_blank" rel="noopener"><span class="pkg">PanelAI</span><h3>Generalized Panel Econometrics with R</h3><p>Heterogeneity, copula dependence, dynamics and endogeneity</p><span class="go">Visit the course <i class="bi bi-arrow-up-right" aria-hidden="true"></i></span></a>
+    <a class="course" href="https://brassbe1982.github.io/tricopula-course/" target="_blank" rel="noopener"><span class="pkg">TriCopula</span><h3>Joint Outcomes with Copula Regression in R</h3><p>Trivariate distributional models for cross-sections, panels and maps</p><span class="go">Visit the course <i class="bi bi-arrow-up-right" aria-hidden="true"></i></span></a>
+    <a class="course" href="https://brassbe1982.github.io/royai-course/" target="_blank" rel="noopener"><span class="pkg">RoyAI</span><h3>Generalized Roy Models of Human-AI Complementarity in R</h3><p>Selection, treatment effects and copulas</p><span class="go">Visit the course <i class="bi bi-arrow-up-right" aria-hidden="true"></i></span></a>
+  </div>
+  <p class="more"><a href="teaching.qmd">All courses taught</a></p>
+</div></section>
+```
+
+:::: {.band}
+::: {.wrap}
+## Latest papers
+
+::: {#latest-papers}
+:::
+
+[Full publication list](publications.qmd) · [All posts](posts.qmd)
+:::
+::::
+
+```{=html}
+<section class="band band-sunken"><div class="wrap">
+  <h2>Platforms in use</h2>
+  <p class="intro">Live interactive platforms for teaching, research, community engagement and commercialization, each built in R Shiny.</p>
+  <ul class="tiles">
+    <li><a href="https://brassbe1982-statisticsforbusiness.share.connect.posit.cloud/" target="_blank" rel="noopener"><i class="bi bi-bar-chart-line" aria-hidden="true"></i><span class="key">Teaching</span><strong>Statistics for Business Decision Making</strong><i class="go bi bi-arrow-up-right" aria-hidden="true"></i></a></li>
+    <li><a href="https://brassbe1982-econstrategydba.share.connect.posit.cloud/" target="_blank" rel="noopener"><i class="bi bi-graph-up" aria-hidden="true"></i><span class="key">Research</span><strong>Advanced Economics of Strategy</strong><i class="go bi bi-arrow-up-right" aria-hidden="true"></i></a></li>
+    <li class="wide"><a href="https://brassbe1982-cepauae.share.connect.posit.cloud/" target="_blank" rel="noopener"><i class="bi bi-globe-europe-africa" aria-hidden="true"></i><span class="key">Community</span><strong>UAE CEPA Analysis Platform</strong><i class="go bi bi-arrow-up-right" aria-hidden="true"></i></a></li>
+    <li class="wide"><a href="https://brassbe1982-clinique-aminat.share.connect.posit.cloud/" target="_blank" rel="noopener"><i class="bi bi-hospital" aria-hidden="true"></i><span class="key">Community</span><strong>Clinique Aminat Integrated Management System (CAIMS)</strong><i class="go bi bi-arrow-up-right" aria-hidden="true"></i></a></li>
+    <li><a href="https://brassbe1982.shinyapps.io/BRASS-DIGITAL-LAB-AUD-OBF-VERS9/" target="_blank" rel="noopener"><i class="bi bi-mortarboard" aria-hidden="true"></i><span class="key">Commercial</span><strong>AUD OBF Platform</strong><i class="go bi bi-arrow-up-right" aria-hidden="true"></i></a></li>
+    <li><a href="https://brassbe1982.shinyapps.io/BRASS-DIGITAL-LAB-MoHESR-CAA-OBF-V01/" target="_blank" rel="noopener"><i class="bi bi-bank" aria-hidden="true"></i><span class="key">Commercial</span><strong>MoHESR–CAA OBF Platform</strong><i class="go bi bi-arrow-up-right" aria-hidden="true"></i></a></li>
+  </ul>
+  <p class="more"><a href="sample-platforms.qmd">Open the platform portfolio</a></p>
+</div></section>
+```
+
+::::: {.band}
+:::: {.wrap}
+## Background
+
+```{=html}
+<ol class="timeline" aria-label="Education and current position">
+  <li><span class="when">2007</span><h3>B.S. in Economics</h3><p>Quantitative Studies option, <em>Magna Cum Laude</em>, Oklahoma State University</p></li>
+  <li><span class="when">2009</span><h3>M.S. in Economics</h3><p>Graduate Minor in Statistics, Oklahoma State University</p></li>
+  <li><span class="when">2011</span><h3>Ph.D. in Economics</h3><p>Oklahoma State University</p></li>
+  <li class="now"><span class="when">Today</span><h3>Professor and lab founder</h3><p>Al Ain University, Abu Dhabi Campus, and BRASS Digital Lab</p></li>
+</ol>
+```
+
+::: {.bio}
 Ibrahim Niankara is a Professor of Applied Economics and Digital Innovation at the [College of Business](https://business.aau.ac.ae/){.external target="_blank"}, [Al Ain University](https://aau.ac.ae/){.external target="_blank"} (Abu Dhabi Campus), UAE. He is the founder and director of the [**BRASS Digital Lab**](https://brassbe1982-bdlweb.share.connect.posit.cloud/){.external target="_blank"} — a pioneering digital innovation and technology solutions research lab that specializes in the design, development and deployment of intelligent digital systems for public institutions, private enterprises and development organizations.
-
-His academic research is organized around two pioneering theoretical frameworks. **Inference Economics** treats the AI inference token — the atomic commodity that gives access to machine cognition — as a formal economic good with supply, demand, price, welfare implications, and distributional consequences. Its core constructs (the Token Production Function, the Token Kuznets Curve, and the Jevons Paradox of AI Tokens) are developed in a [series of working papers](https://brassbe1982-bdlweb.share.connect.posit.cloud/research/#category=Inference%20Economics){.external target="_blank"} at BRASS Digital Lab. **Agentic Innovation Economics** extends classical endogenous growth theory to accommodate autonomous AI agents as independent innovators — studied through [formal theoretical models and Monte Carlo simulations](https://brassbe1982-bdlweb.share.connect.posit.cloud/research/#category=Agentic%20Innovation%20Economics){.external target="_blank"}.
-
-Complementing this frontier agenda, his broader empirical program spans **Applied Econometrics**, **Digital Finance and Financial Inclusion**, **Open Innovation**, **Strategic Orientation Economics**, and **Development Economics** — with a geographic focus on Sub-Saharan Africa (Burkina Faso, WAEMU), the Gulf Cooperation Council, Europe and Central Asia, the Philippines, and the United States. His methods draw on Random Utility Theory, Bayesian approaches, spatial copula regression, Data Envelopment Analysis, Statistical Process Control, and machine-learning prescriptive analytics.
-
-He teaches across doctoral, graduate and undergraduate levels, and leads four new graduate courses built on his own R packages, each with a public course website: [**Economics of AI Inference with R**](https://brassbe1982.github.io/ai-inference-course/){.external target="_blank"} (AInferEcon), [**Generalized Panel Econometrics with R**](https://brassbe1982.github.io/panelai-course/){.external target="_blank"} (PanelAI), [**Joint Outcomes with Copula Regression in R**](https://brassbe1982.github.io/tricopula-course/){.external target="_blank"} (TriCopula) and [**Generalized Roy Models of Human-AI Complementarity in R**](https://brassbe1982.github.io/royai-course/){.external target="_blank"} (RoyAI). See [Teaching](teaching.qmd).
 
 He has published in internationally recognized peer-reviewed journals including the *Journal of Open Innovation: Technology, Market, and Complexity*; the *Global Business and Economics Review*; *Human Behavior and Emerging Technologies*; the *International Journal of Finance & Economics*; the *African Journal of Science, Technology, Innovation and Development*; *Scientific African*; and *Global Ecology and Conservation*.
 
 Prof. Niankara received his **Ph.D. in Economics** from [Oklahoma State University](https://business.okstate.edu/departments_programs/economics){.external target="_blank"} (2011), where he also earned an M.S. in Economics with a Graduate Minor in Statistics (2009) and a B.S. in Economics — Quantitative Studies option, *Magna Cum Laude* (2007). He previously held positions at the University of Illinois College of Medicine at Peoria, the University of Houston Downtown, and Université Aube Nouvelle (Burkina Faso).
 :::
-
-------------------------------------------------------------------------
-
-:::::::::::: grid
-::::: {.g-col-12 .g-col-md-4 style="display: flex; flex-direction: column;"}
-<p align="center" style="font-size:24px; font-weight:bold;">
-
-Recent Posts
-
-</p>
-
-::: {#recent-posts style="flex: 1;"}
-:::
-
-::: {.button style="margin-top: auto;"}
-<p align="center">
-
-[All Posts »](/posts.qmd)
-
-</p>
-:::
+::::
 :::::
 
-::::: {.g-col-12 .g-col-md-4 style="border-left: 1px solid #ccc; padding-left: 24px; display: flex; flex-direction: column;"}
-<p align="center" style="font-size:24px; font-weight:bold;">
+::::: {.band .band-contact}
+:::: {.wrap}
+::: {}
+## Contact
 
-Latest Papers
+Finance & Banking Department, College of Business, Al Ain University, Abu Dhabi Campus.
 
-</p>
+::: {.contact-lines}
+[University]{.key} <Ibrahim.niankara@aau.ac.ae>
 
-::: {#latest-papers style="flex: 1;"}
+[BRASS Digital Lab]{.key} <brassbe1982@gmail.com>
+:::
 :::
 
-::: {.button style="margin-top: auto;"}
-<p align="center">
-
-[More Papers »](/posts.qmd#category=paper)
-
-</p>
-:::
+```{=html}
+<div class="actions">
+  <a class="btn btn-gold" href="contact.qmd">All contact details</a>
+  <a class="btn btn-ghost" href="https://brassbe1982-bdlweb.share.connect.posit.cloud/" target="_blank" rel="noopener">Visit the lab</a>
+</div>
+```
+::::
 :::::
-
-::::: {.g-col-12 .g-col-md-4 style="border-left: 1px solid #ccc; padding-left: 24px; display: flex; flex-direction: column;"}
-<p align="center" style="font-size:24px; font-weight:bold;">
-
-Featured
-
-</p>
-
-::: {#featured-posts style="flex: 1;"}
-:::
-
-::: {.button style="margin-top: auto;"}
-<p align="center">
-
-[Featured Posts »](/posts.qmd#category=featured)
-
-</p>
-:::
-:::::
-::::::::::::

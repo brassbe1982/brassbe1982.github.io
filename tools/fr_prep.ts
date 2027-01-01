@@ -2,8 +2,8 @@
 // Copies the assets shared with the English site into fr/ (they are git-ignored there),
 // and makes a French copy of the publication listing template.
 
-const SHARED_DIRS = ["html", "_extensions", "files/includes", "files/scripts", "files/images", "files/profile"];
-const SHARED_FILES = ["styles.css", "index-grids.css", "pub-listing.css",
+const SHARED_DIRS = ["html", "_extensions", "files/includes", "files/scripts", "files/images", "files/profile", "files/fonts"];
+const SHARED_FILES = ["styles.css", "pub-listing.css",
                       "chicago-intext.csl", "references.bib", "lang-toggle.html"];
 
 async function copyDir(src: string, dst: string) {

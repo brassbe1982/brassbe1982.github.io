@@ -1,7 +1,6 @@
 ---
 title: "Billets"
 description-meta: "Actualités, articles, événements et nouvelles du professeur Ibrahim Niankara"
-title-block-banner: false
 listing:
   contents: posts
   sort: "date desc"

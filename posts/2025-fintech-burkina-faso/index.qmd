@@ -3,7 +3,7 @@ title: "Formal Financial Inclusion and Mobile Financial Services Among Women in 
 description: "New paper in Human Behavior and Emerging Technologies examines the endogenous nexus between mobile/smart telecom access and women's consumption of mobile financial services in post-COVID-19 Burkina Faso."
 date: 2025-01-01
 categories: [paper, financial-inclusion, africa, fintech]
-image: ../../files/images/fintech-africa.svg
+image: ../../files/images/covers/fintech-africa.svg
 ---
 
 ## Summary

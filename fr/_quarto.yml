@@ -25,10 +25,11 @@ website:
   reader-mode: false
   search:
     location: navbar
-    type: textbox
+    type: overlay
 
   navbar:
     pinned: true
+    collapse-below: xl
 
     left:
       - text: À propos
@@ -101,21 +102,12 @@ website:
       - text: "**CV**"
         href: https://brassbe1982.github.io/files/CV_Prof_Niankara.pdf
         target: _blank
-      - icon: linkedin
-        href: https://www.linkedin.com/in/ibrahim-niankara-299a3762/
-        target: _blank
-      - icon: github
-        href: https://github.com/brassbe1982
-        target: _blank
-      - text: "{{< ai orcid >}} ORCID"
-        href: https://orcid.org/0000-0001-7049-0859
-        target: _blank
 
   page-navigation: true
 
   page-footer:
     left: |
-      <span class="faux-block">&#169; 2024&ndash;2026 Ibrahim Niankara</span>
+      <span class="faux-block">&#169; 2024&ndash;2027 Ibrahim Niankara</span>
       <span class="faux-block">Professeur d'économie appliquée et d'innovation numérique<br>Université d'Al Ain &middot; Faculté de gestion</span>
     center: |
       <span class="faux-block"><strong>ORCID</strong> <a href="https://orcid.org/0000-0001-7049-0859" target="_blank">0000-0001-7049-0859</a></span>
@@ -123,6 +115,7 @@ website:
       <span class="faux-block"><a href="https://brassbe1982-bdlweb.share.connect.posit.cloud/" target="_blank">BRASS Digital Lab</a></span>
     right: |
       <span class="faux-block">Réalisé avec R et <a href="https://quarto.org/" target="_blank">Quarto</a></span>
+      <span class="faux-block"><a href="https://www.linkedin.com/in/ibrahim-niankara-299a3762/" target="_blank">LinkedIn</a></span>
       <span class="faux-block"><a href="https://github.com/brassbe1982" target="_blank">Code source sur GitHub</a></span>
 
 bibliography: references.bib
@@ -132,8 +125,9 @@ lang: fr
 format:
   html:
     theme:
-      - cosmo
-      - html/ath-niankara.scss
+      light: [html/frontier-light.scss, html/site.scss]
+      dark: [html/frontier-dark.scss, html/site.scss]
+    title-block-banner: true
     css: styles.css
     toc: true
     footnotes-hover: true

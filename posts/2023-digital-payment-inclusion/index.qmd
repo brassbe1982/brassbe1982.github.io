@@ -3,7 +3,7 @@ title: "Digital Payment–Financial Inclusion Nexus and Payment System Innovatio
 description: "This paper in the Journal of Open Innovation examines how digital payment adoption and financial inclusion interact to drive payment system innovation in the global open economy during the pandemic."
 date: 2023-12-01
 categories: [paper, digital-finance, financial-inclusion, open-innovation, featured]
-image: ../../files/images/digital-payment.svg
+image: ../../files/images/covers/digital-payment.svg
 ---
 
 ## Summary

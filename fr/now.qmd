@@ -1,7 +1,6 @@
 ---
 title: "En ce moment"
 subtitle: "Mes travaux en cours"
-title-block-banner: false
 ---
 
 ## BRASS Digital Lab
@@ -10,7 +9,7 @@ Je suis le fondateur et le directeur du [**BRASS Digital Lab**](https://brassbe1
 
 Ses réalisations vont des plateformes d'analyse et d'aide à la décision aux systèmes de gestion intégrés, dans l'éducation, la santé, la politique commerciale et la recherche. Une sélection en est présentée sur la page [Plateformes](sample-platforms.qmd).
 
-[📁 Voir le portfolio](https://brassbe1982-bdlweb.share.connect.posit.cloud/portfolio/index.html){.external target="_blank"} &nbsp; | &nbsp; [📋 À propos du laboratoire](https://brassbe1982-bdlweb.share.connect.posit.cloud/about.html){.external target="_blank"}
+[Voir le portfolio](https://brassbe1982-bdlweb.share.connect.posit.cloud/portfolio/index.html){.external target="_blank"} &nbsp; | &nbsp; [À propos du laboratoire](https://brassbe1982-bdlweb.share.connect.posit.cloud/about.html){.external target="_blank"}
 
 ---
 

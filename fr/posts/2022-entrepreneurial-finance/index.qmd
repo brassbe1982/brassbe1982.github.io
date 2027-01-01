@@ -3,7 +3,7 @@ title: "Offre et demande mondiales de financement entrepreneurial : une approche
 description: "Cet article du Journal of Open Innovation applique la théorie de l'utilité aléatoire à l'offre et à la demande mondiales de financement entrepreneurial, en reliant la théorie économique néoclassique aux préférences révélées sur les marchés."
 date: 2022-01-01
 categories: [article, financement-entrepreneurial, utilité-aléatoire, innovation-ouverte]
-image: ../../files/images/entrepreneurial-finance.svg
+image: ../../files/images/covers/entrepreneurial-finance.svg
 ---
 
 ## Résumé

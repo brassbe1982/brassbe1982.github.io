@@ -1,0 +1,281 @@
+/*-- scss:defaults --*/
+// Frontier theme, dark mode. Written by bslib::bs_theme_export_quarto(): do not edit by hand.
+
+$blue: #1A3A5C !default;
+$primary: #1A3A5C !default;
+$secondary: #4A5A6B !default;
+$success: #16803C !default;
+$info: #1A7AAD !default;
+$warning: #E0A526 !default;
+$danger: #C42B2B !default;
+$light: #F6F7F8 !default;
+$dark: #313438 !default;
+$gray-100: #F6F7F8 !default;
+$gray-200: #EBEDEF !default;
+$gray-300: #D7D9DD !default;
+$gray-400: #BDC1C7 !default;
+$gray-500: #9FA3AA !default;
+$gray-600: #6C7177 !default;
+$gray-700: #575B61 !default;
+$gray-800: #43474C !default;
+$gray-900: #313438 !default;
+$gray: #43474C !default;
+$default: #D7D9DD !default;
+$body-bg: #0F1318 !default;
+$body-color: #E1E7EF !default;
+$body-emphasis-color: #F7FAFF !default;
+$body-secondary-color: #BDC1C7 !default;
+$body-secondary-bg: #1F2329 !default;
+$body-tertiary-color: #9FA3AA !default;
+$body-tertiary-bg: #171B20 !default;
+$border-color: #31363C !default;
+$link-color: #86A6CB !default;
+$link-hover-color: #AAC4E2 !default;
+$primary-text-emphasis: #C9DBF0 !default;
+$primary-bg-subtle: #142435 !default;
+$primary-border-subtle: #2F4864 !default;
+$secondary-text-emphasis: #D1DAE4 !default;
+$secondary-bg-subtle: #1C242C !default;
+$secondary-border-subtle: #3B4855 !default;
+$success-text-emphasis: #BBE6C2 !default;
+$success-bg-subtle: #002C0E !default;
+$success-border-subtle: #005623 !default;
+$info-text-emphasis: #B8DFFA !default;
+$info-bg-subtle: #00263B !default;
+$info-border-subtle: #004C70 !default;
+$warning-text-emphasis: #F1D5A4 !default;
+$warning-bg-subtle: #302000 !default;
+$warning-border-subtle: #5D4100 !default;
+$danger-text-emphasis: #FFCBC4 !default;
+$danger-bg-subtle: #490004 !default;
+$danger-border-subtle: #850D13 !default;
+$border-radius-sm: 0.25rem !default;
+$border-radius: 0.5rem !default;
+$border-radius-lg: 0.75rem !default;
+$border-radius-xl: 1rem !default;
+$border-radius-xxl: 1rem !default;
+$border-radius-pill: 50rem !default;
+$card-border-radius: 0.75rem !default;
+$box-shadow-sm: 0 1px 2px rgba(16, 24, 40, 0.06), 0 1px 3px rgba(16, 24, 40, 0.08) !default;
+$box-shadow: 0 4px 8px -2px rgba(16, 24, 40, 0.1), 0 2px 4px -2px rgba(16, 24, 40, 0.06) !default;
+$box-shadow-lg: 0 12px 24px -6px rgba(16, 24, 40, 0.14), 0 4px 8px -4px rgba(16, 24, 40, 0.06) !default;
+$popover-box-shadow: 0 12px 24px -6px rgba(16, 24, 40, 0.14), 0 4px 8px -4px rgba(16, 24, 40, 0.06) !default;
+$spacer: 1rem !default;
+$font-size-base: 1rem !default;
+$input-btn-font-size: 1rem !default;
+$line-height-base: 1.5 !default;
+$input-btn-padding-y: 0.4375rem !default;
+$input-btn-padding-x: 0.875rem !default;
+$btn-padding-y: 0.4375rem !default;
+$btn-padding-x: 0.875rem !default;
+$card-spacer-y: 1.125rem !default;
+$card-spacer-x: 1.125rem !default;
+$font-family-base: "Inter Variable", "IBM Plex Sans Arabic", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", "Noto Sans", "Liberation Sans", Arial, sans-serif !default;
+$font-family-sans-serif: "Inter Variable", "IBM Plex Sans Arabic", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", "Noto Sans", "Liberation Sans", Arial, sans-serif !default;
+$font-family-monospace: "IBM Plex Mono", ui-monospace, "Cascadia Code", "Source Code Pro", Menlo, Consolas, "DejaVu Sans Mono", monospace !default;
+$font-size-root: clamp(0.9375rem, 0.9rem + 0.125vw, 1rem) !default;
+$headings-font-weight: 600 !default;
+$btn-font-weight: 500 !default;
+$focus-ring-width: 0.25rem !default;
+$focus-ring-opacity: 0.4 !default;
+$focus-ring-color: rgba(104, 139, 178, 0.4) !default;
+$card-border-color: var(--bs-border-color) !default;
+$border-color-translucent: rgba(255, 255, 255, 0.12) !default;
+$web-font-path: false !default;
+$input-border-color: var(--bslib-input-border-color) !default;
+$headings-font-family: "Source Serif 4 Variable", "IBM Plex Sans Arabic", Georgia, "Times New Roman", serif !default;
+
+/*-- scss:rules --*/
+
+:root { color-scheme: dark; }
+
+:root {
+  --bslib-color-primary-50: #F3F7FD;
+  --bslib-color-primary-100: #E5EEF9;
+  --bslib-color-primary-200: #C9DBF0;
+  --bslib-color-primary-300: #AAC4E2;
+  --bslib-color-primary-400: #86A6CB;
+  --bslib-color-primary-500: #688BB2;
+  --bslib-color-primary-600: #517399;
+  --bslib-color-primary-700: #3F5D7F;
+  --bslib-color-primary-800: #2F4864;
+  --bslib-color-primary-900: #22364B;
+  --bslib-color-primary-950: #142435;
+  --bslib-color-secondary-50: #F5F7F9;
+  --bslib-color-secondary-100: #E9EDF2;
+  --bslib-color-secondary-200: #D1DAE4;
+  --bslib-color-secondary-300: #B5C3D1;
+  --bslib-color-secondary-400: #95A5B6;
+  --bslib-color-secondary-500: #798A9C;
+  --bslib-color-secondary-600: #617284;
+  --bslib-color-secondary-700: #4E5C6C;
+  --bslib-color-secondary-800: #3B4855;
+  --bslib-color-secondary-900: #2C353F;
+  --bslib-color-secondary-950: #1C242C;
+  --bslib-color-success-50: #EFFAF1;
+  --bslib-color-success-100: #DEF4E1;
+  --bslib-color-success-200: #BBE6C2;
+  --bslib-color-success-300: #92D39F;
+  --bslib-color-success-400: #64B977;
+  --bslib-color-success-500: #3E9E58;
+  --bslib-color-success-600: #1F8541;
+  --bslib-color-success-700: #096D30;
+  --bslib-color-success-800: #005623;
+  --bslib-color-success-900: #004018;
+  --bslib-color-success-950: #002C0E;
+  --bslib-color-info-50: #EFF8FF;
+  --bslib-color-info-100: #DCF0FE;
+  --bslib-color-info-200: #B8DFFA;
+  --bslib-color-info-300: #8EC9F1;
+  --bslib-color-info-400: #5FACDE;
+  --bslib-color-info-500: #3890C5;
+  --bslib-color-info-600: #1778AB;
+  --bslib-color-info-700: #00628F;
+  --bslib-color-info-800: #004C70;
+  --bslib-color-info-900: #003855;
+  --bslib-color-info-950: #00263B;
+  --bslib-color-warning-50: #FDF6EA;
+  --bslib-color-warning-100: #FAEBD2;
+  --bslib-color-warning-200: #F1D5A4;
+  --bslib-color-warning-300: #E4BA6E;
+  --bslib-color-warning-400: #CE9929;
+  --bslib-color-warning-500: #AF7E00;
+  --bslib-color-warning-600: #916800;
+  --bslib-color-warning-700: #775400;
+  --bslib-color-warning-800: #5D4100;
+  --bslib-color-warning-900: #463000;
+  --bslib-color-warning-950: #302000;
+  --bslib-color-danger-50: #FFF4F2;
+  --bslib-color-danger-100: #FFE6E3;
+  --bslib-color-danger-200: #FFCBC4;
+  --bslib-color-danger-300: #FFA69C;
+  --bslib-color-danger-400: #FD7066;
+  --bslib-color-danger-500: #E34B45;
+  --bslib-color-danger-600: #C72E2D;
+  --bslib-color-danger-700: #A71B1E;
+  --bslib-color-danger-800: #850D13;
+  --bslib-color-danger-900: #65070B;
+  --bslib-color-danger-950: #490004;
+  --bslib-color-neutral-50: #F6F7F8;
+  --bslib-color-neutral-100: #EBEDEF;
+  --bslib-color-neutral-200: #D7D9DD;
+  --bslib-color-neutral-300: #BDC1C7;
+  --bslib-color-neutral-400: #9FA3AA;
+  --bslib-color-neutral-500: #83888F;
+  --bslib-color-neutral-600: #6C7177;
+  --bslib-color-neutral-700: #575B61;
+  --bslib-color-neutral-800: #43474C;
+  --bslib-color-neutral-900: #313438;
+  --bslib-color-neutral-950: #212326;
+  --bslib-radius-sm: 0.25rem;
+  --bslib-radius-md: 0.5rem;
+  --bslib-radius-lg: 0.75rem;
+  --bslib-radius-xl: 1rem;
+  --bslib-radius-pill: 50rem;
+  --bslib-duration-fast: 120ms;
+  --bslib-duration-base: 200ms;
+  --bslib-duration-slow: 320ms;
+  --bslib-ease-standard: cubic-bezier(0.2, 0, 0, 1);
+  --bslib-ease-emphasized: cubic-bezier(0.3, 0, 0, 1);
+  --bslib-ease-exit: cubic-bezier(0.4, 0, 1, 1);
+  --bslib-card-padding: 1.125rem;
+  --bslib-card-gap: 1rem;
+  --bslib-sidebar-width: 250px;
+  --bslib-navbar-height: 56px;
+  --bslib-focus-ring-width: 3px;
+  --bslib-focus-ring-offset: 2px;
+  --bslib-target-size-min: 24px;
+  --bslib-space: 1rem;
+}
+
+
+:root {
+  --bslib-surface-raised: #181C22;
+  --bslib-surface-sunken: #090C12;
+  --bslib-border-strong: #494D54;
+  --bslib-focus-ring-color: #86A6CB;
+  --bslib-input-border-color: #83888F;
+  --bslib-primary-text: #86A6CB;
+  --bslib-secondary-text: #95A5B6;
+  --bslib-success-text: #64B977;
+  --bslib-info-text: #5FACDE;
+  --bslib-warning-text: #CE9929;
+  --bslib-danger-text: #FD7066;
+  --bslib-elevation-1: 0 0 0 1px var(--bs-border-color);
+  --bslib-elevation-2: 0 0 0 1px var(--bs-border-color), 0 4px 12px rgba(0, 0, 0, 0.45);
+  --bslib-elevation-3: 0 0 0 1px var(--bs-border-color), 0 16px 40px rgba(0, 0, 0, 0.6);
+}
+
+
+@supports (color: light-dark(#000, #fff)) {
+  :root {
+    --bslib-surface-raised: light-dark(#FFFFFF, #181C22);
+    --bslib-surface-sunken: light-dark(#F6F7F8, #090C12);
+    --bslib-border-strong: light-dark(#BDC1C7, #494D54);
+    --bslib-focus-ring-color: light-dark(#688BB2, #86A6CB);
+    --bslib-input-border-color: light-dark(#83888F, #83888F);
+    --bslib-primary-text: light-dark(#517399, #86A6CB);
+    --bslib-secondary-text: light-dark(#617284, #95A5B6);
+    --bslib-success-text: light-dark(#096D30, #64B977);
+    --bslib-info-text: light-dark(#1778AB, #5FACDE);
+    --bslib-warning-text: light-dark(#916800, #CE9929);
+    --bslib-danger-text: light-dark(#C72E2D, #FD7066);
+  }
+}
+
+@property --bslib-duration-fast {
+  syntax: "<time>";
+  inherits: true;
+  initial-value: 120ms;
+}
+@property --bslib-duration-base {
+  syntax: "<time>";
+  inherits: true;
+  initial-value: 200ms;
+}
+@property --bslib-duration-slow {
+  syntax: "<time>";
+  inherits: true;
+  initial-value: 320ms;
+}
+@property --bslib-sidebar-width {
+  syntax: "<length-percentage>";
+  inherits: true;
+  initial-value: 250px;
+}
+@property --bslib-navbar-height {
+  syntax: "<length-percentage>";
+  inherits: true;
+  initial-value: 56px;
+}
+@property --bslib-focus-ring-width {
+  syntax: "<length-percentage>";
+  inherits: true;
+  initial-value: 3px;
+}
+@property --bslib-focus-ring-offset {
+  syntax: "<length-percentage>";
+  inherits: true;
+  initial-value: 2px;
+}
+@property --bslib-target-size-min {
+  syntax: "<length-percentage>";
+  inherits: true;
+  initial-value: 24px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --bslib-duration-fast: 0ms;
+    --bslib-duration-base: 0ms;
+    --bslib-duration-slow: 0ms;
+  }
+}
+
+:root {
+  --bs-border-color: #31363C;
+  --bs-border-radius-sm: 0.25rem;
+  --bs-border-radius: 0.5rem;
+  --bs-border-radius-lg: 0.75rem;
+  --bs-border-radius-xl: 1rem;
+}

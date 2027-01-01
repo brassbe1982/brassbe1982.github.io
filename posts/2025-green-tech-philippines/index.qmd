@@ -3,7 +3,7 @@ title: "Green Technology Innovation and Firm-Level Technical Efficiency in the P
 description: "Using Data Envelopment Analysis and spatial Tobit models on 748 firms from the 2024 World Bank Green Economy Survey, this paper shows that green innovation improves technical efficiency by 8.7%, with greater gains for large firms and urban manufacturers."
 date: 2025-02-01
 categories: [paper, green-innovation, firm-efficiency, DEA]
-image: ../../files/images/green-tech.svg
+image: ../../files/images/covers/green-tech.svg
 ---
 
 ## Summary

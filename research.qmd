@@ -2,16 +2,15 @@
 title: "Research"
 subtitle: "Applied Econometrics · Inference Economics · Agentic Innovation Economics · Digital Finance · International Economics"
 description-meta: "Research interests, working papers, and current projects of Prof. Ibrahim Niankara, Al Ain University. BRASS Digital Lab research programmes."
-title-block-banner: false
 ---
 
 Prof. Niankara's research is conducted through the **[BRASS Digital Lab](https://brassbe1982-bdlweb.share.connect.posit.cloud/){.external target="_blank"}** — a pioneering digital innovation and technology solutions research lab that specializes in the design, development and deployment of intelligent digital systems for public institutions, private enterprises and development organizations — and the **Finance & Banking Department** at Al Ain University's College of Business. His work spans six interconnected research programmes, organized below.
 
-[🔬 Browse All 27 Working Papers on the BRASS Digital Lab Research Portal »](https://brassbe1982-bdlweb.share.connect.posit.cloud/research/index.html){.btn .btn-primary .external target="_blank"}
+[Browse All 27 Working Papers on the BRASS Digital Lab Research Portal »](https://brassbe1982-bdlweb.share.connect.posit.cloud/research/index.html){.btn .btn-primary .external target="_blank"}
 
 ---
 
-## ⚡ Inference Economics
+## Inference Economics
 
 [View all Inference Economics papers →](https://brassbe1982-bdlweb.share.connect.posit.cloud/research/#category=Inference%20Economics){.external target="_blank"}
 
@@ -52,7 +51,7 @@ Forthcoming research programme overview — the economics of AI inference market
 
 ---
 
-## 🤖 Agentic Innovation Economics
+## Agentic Innovation Economics
 
 [View all Agentic Innovation Economics papers →](https://brassbe1982-bdlweb.share.connect.posit.cloud/research/#category=Agentic%20Innovation%20Economics){.external target="_blank"}
 
@@ -82,7 +81,7 @@ Forthcoming research programme on agent-based economic innovation — how autono
 
 ---
 
-## 🏛️ OBEF Related Research
+## OBEF Related Research
 
 [View all OBEF Related Research papers →](https://brassbe1982-bdlweb.share.connect.posit.cloud/research/#category=OBEF%20related%20Research){.external target="_blank"}
 
@@ -107,7 +106,7 @@ Employs a mixed-methods design — qualitative policy analysis and a synthetic p
 
 ---
 
-## 🌐 Digitalization, Inclusion & Development
+## Digitalization, Inclusion & Development
 
 [View all Digitalization Inclusion and Development papers →](https://brassbe1982-bdlweb.share.connect.posit.cloud/research/#category=Digitalization%20Inclusion%20and%20Development){.external target="_blank"}
 
@@ -147,7 +146,7 @@ Develops and estimates a micro-founded trading demand function for retail invest
 
 ---
 
-## 📈 Strategic Orientation Economics
+## Strategic Orientation Economics
 
 [View all Strategic Orientation Economics papers →](https://brassbe1982-bdlweb.share.connect.posit.cloud/research/#category=Strategic%20Orientation%20Economics){.external target="_blank"}
 
@@ -177,7 +176,7 @@ Formal governance structures and political embeddedness are two foundational but
 
 ---
 
-## 💡 Other Digital Innovation Economics
+## Other Digital Innovation Economics
 
 [View all Other Digital Innovation Economics papers →](https://brassbe1982-bdlweb.share.connect.posit.cloud/research/#category=Other%20Digital%20Innovation%20Economics){.external target="_blank"}
 

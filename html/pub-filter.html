@@ -1,0 +1,42 @@
+<script>
+// Publications page: search box and topic buttons (works on every entry, journal papers and lists)
+(function () {
+  const bar = document.querySelector('.pub-tools');
+  if (!bar) return;
+  const plain = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+  const entries = [...document.querySelectorAll('main .pub-item, main section > ul > li')]
+    .filter(el => el.offsetHeight) // Quarto keeps a hidden copy of entries a listing leaves out
+    .map(el => {
+      // Quarto stores an entry's categories base64-encoded in data-categories
+      const topics = el.dataset.categories ? decodeURIComponent(atob(el.dataset.categories)).split(',') : [];
+      const copy = el.cloneNode(true);
+      copy.querySelectorAll('.d-none').forEach(x => x.remove());
+      const text = plain(copy.textContent + ' ' + topics.join(' '));
+      return { el, topics, text: text + ' ' + text.replace(/-/g, ' ') };
+    });
+  const sections = [...document.querySelectorAll('main section.level2')].filter(s => s.querySelector('.pub-item, :scope > ul > li'));
+  const input = bar.querySelector('input'), buttons = [...bar.querySelectorAll('button')];
+  const count = bar.querySelector('.pub-count'), none = bar.querySelector('.pub-none');
+  let topic = '';
+  function apply() {
+    const words = plain(input.value).split(/\s+/).filter(Boolean);
+    let n = 0;
+    entries.forEach(e => {
+      const show = (!topic || e.topics.includes(topic)) && words.every(w => e.text.includes(w));
+      e.el.hidden = !show;
+      if (show) n++;
+    });
+    sections.forEach(s => { s.hidden = !s.querySelector('.pub-item:not([hidden]), :scope > ul > li:not([hidden])'); });
+    count.textContent = bar.dataset.count.replace('{n}', n).replace('{t}', entries.length);
+    none.hidden = n > 0;
+  }
+  input.addEventListener('input', apply);
+  buttons.forEach(b => b.addEventListener('click', () => {
+    topic = b.dataset.topic;
+    buttons.forEach(x => x.setAttribute('aria-pressed', String(x === b)));
+    apply();
+  }));
+  bar.hidden = false;
+  apply();
+})();
+</script>

@@ -3,7 +3,7 @@ title: "COVID-19 Vaccine Development in a Quadruple Helix Innovation System: The
 description: "This paper in the Journal of Open Innovation uncovers the preferences of civil society — the fourth helix — in the UAE's COVID-19 vaccine development innovation system, using discrete choice modelling."
 date: 2020-10-01
 categories: [paper, health-economics, UAE, covid-19, open-innovation]
-image: ../../files/images/vaccine-innovation.svg
+image: ../../files/images/covers/vaccine-innovation.svg
 ---
 
 ## Summary

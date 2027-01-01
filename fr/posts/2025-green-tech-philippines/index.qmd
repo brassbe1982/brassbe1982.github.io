@@ -3,7 +3,7 @@ title: "Innovation technologique verte et efficacité technique des entreprises 
 description: "À partir de l'analyse par enveloppement des données et de modèles Tobit spatiaux sur 748 entreprises de l'enquête Économie verte 2024 de la Banque mondiale, cet article montre que l'innovation verte améliore l'efficacité technique de 8,7 %, avec des gains plus élevés pour les grandes entreprises et les industriels urbains."
 date: 2025-02-01
 categories: [article, innovation-verte, efficacité-des-entreprises, DEA]
-image: ../../files/images/green-tech.svg
+image: ../../files/images/covers/green-tech.svg
 ---
 
 ## Résumé

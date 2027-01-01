@@ -9,7 +9,7 @@
 <meta name="author" content="Ibrahim Niankara">
 <meta name="description" content="Ibrahim Niankara is a Professor of Applied Economics and Digital Innovation at the College of Business, Al Ain University, UAE. Founder of BRASS Digital Lab, a digital innovation and technology solutions research lab. Research: Inference Economics, Agentic Innovation Economics, Applied Econometrics, Digital Finance, Financial Inclusion.">
 
-<title>Ibrahim Niankara, PhD – Prof.&nbsp;Ibrahim Niankara</title>
+<title>Ibrahim Niankara, PhD – Prof. Ibrahim Niankara</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -43,19 +43,22 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-288caeda1d2dd50aaf3f22d03f35e106.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-18b38c05a86337311db293cfce6b94e6.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-288caeda1d2dd50aaf3f22d03f35e106.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-a805a1c2ec70c0593fd7e5e4720ed335.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/quarto-contrib/academicons-1.9.4/all.css" rel="stylesheet">
-<link href="site_libs/quarto-contrib/academicons-1.9.4/size.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-f245d6a648fa09c5c949e62ab3b19895.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-5c0ce92ebe878e299c118ae9c21d397f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-f245d6a648fa09c5c949e62ab3b19895.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
   "collapse-after": 3,
   "panel-placement": "end",
-  "type": "textbox",
+  "type": "overlay",
   "limit": 50,
   "keyboard-shortcut": [
     "f",
@@ -79,34 +82,6 @@ ul.task-list li input[type="checkbox"] {
 <script>
 
   window.document.addEventListener("DOMContentLoaded", function (_event) {
-    const listingTargetEl = window.document.querySelector('#listing-recent-posts .list');
-    if (!listingTargetEl) {
-      // No listing discovered, do not attach.
-      return; 
-    }
-
-    const options = {
-      valueNames: ['listing-image','listing-date','listing-title',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
-      
-      searchColumns: ["listing-image"],
-    };
-
-    window['quarto-listings'] = window['quarto-listings'] || {};
-    window['quarto-listings']['listing-recent-posts'] = new List('listing-recent-posts', options);
-
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  });
-
-  window.addEventListener('hashchange',() => {
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  })
-  
-
-  window.document.addEventListener("DOMContentLoaded", function (_event) {
     const listingTargetEl = window.document.querySelector('#listing-latest-papers .list');
     if (!listingTargetEl) {
       // No listing discovered, do not attach.
@@ -115,8 +90,7 @@ ul.task-list li input[type="checkbox"] {
 
     const options = {
       valueNames: ['listing-image','listing-date','listing-title',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
-      page: 3,
-    pagination: { item: "<li class='page-item'><a class='page page-link' href='#'></a></li>" },
+      
       searchColumns: ["listing-title","listing-author","listing-date","listing-image","listing-description"],
     };
 
@@ -133,187 +107,80 @@ ul.task-list li input[type="checkbox"] {
       window['quarto-listing-loaded']();
     }
   })
-  
-
-  window.document.addEventListener("DOMContentLoaded", function (_event) {
-    const listingTargetEl = window.document.querySelector('#listing-featured-posts .list');
-    if (!listingTargetEl) {
-      // No listing discovered, do not attach.
-      return; 
-    }
-
-    const options = {
-      valueNames: ['listing-image','listing-date','listing-title',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
-      
-      searchColumns: ["listing-title","listing-author","listing-date","listing-image","listing-description"],
-    };
-
-    window['quarto-listings'] = window['quarto-listings'] || {};
-    window['quarto-listings']['listing-featured-posts'] = new List('listing-featured-posts', options);
-
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  });
-
-  window.addEventListener('hashchange',() => {
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  })
   </script>
-<style>
-
-      .quarto-title-block .quarto-title-banner {
-        background: #1A3A5C;
-      }
-</style>
-
 
 <!-- 
-
 Load Academicons v1: https://jpswalsh.github.io/academicons/
-
 -->
-
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
-
-
 
 <link rel="stylesheet" href="http://maxcdn.bootstrapcdn.com/font-awesome/4.3.0/css/font-awesome.min.css">
 
 
-
-
-
 <!---
-
 The following code are needed to show dimension citation and altmetrics.
-
 https://api.altmetric.com/embeds.html
-
 https://badge.dimensions.ai/
-
 --->
-
-
 
 <script type="text/javascript" src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
 
-
-
 <script async="" src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
-
-
 
 <script type="text/javascript" src="https://cdn.plu.mx/widget-popup.js"></script>
 
-
-
 <!-- Structured data: identifies the site owner for search engines -->
-
 <script type="application/ld+json">
-
 {
-
  "@context": "https://schema.org",
-
  "@type": "Person",
-
  "name": "Ibrahim Niankara",
-
  "givenName": "Ibrahim",
-
  "familyName": "Niankara",
-
  "honorificPrefix": "Prof.",
-
  "url": "https://brassbe1982.github.io/",
-
  "image": "https://brassbe1982.github.io/files/profile/Ibrahim-niankara-Profile-Image.jpg",
-
  "email": "mailto:Ibrahim.niankara@aau.ac.ae",
-
  "jobTitle": "Professor of Applied Economics and Digital Innovation",
-
  "worksFor": {
-
   "@type": "CollegeOrUniversity",
-
   "name": "Al Ain University",
-
   "department": "College of Business",
-
   "url": "https://aau.ac.ae/"
-
  },
-
  "alumniOf": {
-
   "@type": "CollegeOrUniversity",
-
   "name": "Oklahoma State University"
-
  },
-
  "founder": {
-
   "@type": "Organization",
-
   "name": "BRASS Digital Lab",
-
   "description": "A pioneering digital innovation and technology solutions research lab that specializes in the design, development and deployment of intelligent digital systems for public institutions, private enterprises and development organizations.",
-
   "url": "https://brassbe1982-bdlweb.share.connect.posit.cloud/"
-
  },
-
  "knowsAbout": [
-
   "Applied Econometrics",
-
   "Panel Data Econometrics",
-
   "Copula Models",
-
   "Inference Economics",
-
   "Agentic Innovation Economics",
-
   "Digital Finance",
-
   "Financial Inclusion"
-
  ],
-
  "sameAs": [
-
   "https://orcid.org/0000-0001-7049-0859",
-
   "https://www.scopus.com/authid/detail.uri?authorId=57200579496",
-
   "https://www.linkedin.com/in/ibrahim-niankara-299a3762/",
-
   "https://www.researchgate.net/profile/Ibrahim-Niankara-3",
-
   "https://github.com/brassbe1982",
-
   "https://business.aau.ac.ae/en/business/academic-staff/staff/ibrahim-niankara",
-
   "https://brassbe1982.github.io/ai-inference-course/",
-
   "https://brassbe1982.github.io/panelai-course/",
-
   "https://brassbe1982.github.io/tricopula-course/",
-
   "https://brassbe1982.github.io/royai-course/"
-
  ]
-
 }
-
 </script>
-
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
   <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
@@ -346,19 +213,10 @@ window.Quarto = {
 </script>
 
 <link rel="stylesheet" href="styles.css">
-<link rel="stylesheet" href="index-grids.css">
-<meta property="og:title" content="Ibrahim Niankara, PhD – Prof.&nbsp;Ibrahim Niankara">
-<meta property="og:description" content="Professor of Applied Economics &amp; Digital Innovation
-Finance &amp; Banking Department · College of Business
-Al Ain University (Abu Dhabi Campus)
-Email: Ibrahim.niankara@aau.ac.ae">
+<meta property="og:title" content="Ibrahim Niankara, PhD">
 <meta property="og:image" content="https://brassbe1982.github.io/files/profile/Ibrahim-niankara-Profile-Image.jpg">
 <meta property="og:site_name" content="Prof.&nbsp;Ibrahim Niankara">
-<meta name="twitter:title" content="Ibrahim Niankara, PhD – Prof.&nbsp;Ibrahim Niankara">
-<meta name="twitter:description" content="Professor of Applied Economics &amp; Digital Innovation
-Finance &amp; Banking Department · College of Business
-Al Ain University (Abu Dhabi Campus)
-Email: Ibrahim.niankara@aau.ac.ae">
+<meta name="twitter:title" content="Ibrahim Niankara, PhD">
 <meta name="twitter:image" content="https://brassbe1982.github.io/files/profile/Ibrahim-niankara-Profile-Image.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <!-- hreflang -->
@@ -368,11 +226,173 @@ Email: Ibrahim.niankara@aau.ac.ae">
 <!-- /hreflang -->
 </head>
 
-<body class="nav-fixed quarto-light">
+<body class="nav-fixed home fullcontent quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+      // Hack to workaround the fact that safari doesn't
+      // properly recolor the scrollbar when toggling (#1455)
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        window.scrollTo(0, 1);
+        setTimeout(() => {
+          window.scrollTo(0, 0);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
 
 <div id="quarto-search-results"></div>
-  <header id="quarto-header" class="headroom fixed-top quarto-banner">
-    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-xl " data-bs-theme="dark">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="./index.html">
@@ -491,7 +511,7 @@ Email: Ibrahim.niankara@aau.ac.ae">
   </li>
   <li class="nav-item">
     <a class="nav-link" href="./sample-platforms.html"> 
-<span class="menu-text">Sample Platforms</span></a>
+<span class="menu-text">Platforms</span></a>
   </li>  
 </ul>
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
@@ -499,132 +519,128 @@ Email: Ibrahim.niankara@aau.ac.ae">
     <a class="nav-link" href="./files/CV_Prof_Niankara.pdf" target="_blank"> 
 <span class="menu-text"><strong>CV</strong></span></a>
   </li>  
-  <li class="nav-item compact">
-    <a class="nav-link" href="https://www.linkedin.com/in/ibrahim-niankara-299a3762/" target="_blank"> <i class="bi bi-linkedin" role="img">
-</i> 
-<span class="menu-text"></span></a>
-  </li>  
-  <li class="nav-item compact">
-    <a class="nav-link" href="https://github.com/brassbe1982" target="_blank"> <i class="bi bi-github" role="img">
-</i> 
-<span class="menu-text"></span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="https://orcid.org/0000-0001-7049-0859" target="_blank"> 
-<span class="menu-text"><i class="ai  ai-orcid" aria-label="orcid"></i> ORCID</span></a>
-  </li>  
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
 </div>
       </div> <!-- /container-fluid -->
     </nav>
 </header>
 <!-- content -->
-<header id="title-block-header" class="quarto-title-block default home page-columns page-full">
-  <div class="quarto-title-banner page-columns page-full">
-    <div class="quarto-title column-page">
-      <h1 class="title">Ibrahim Niankara, PhD</h1>
-            <p class="subtitle lead">Professor of Applied Economics &amp; Digital Innovation<br>
-Finance &amp; Banking Department · College of Business<br>
-Al Ain University (Abu Dhabi Campus)<br>
-Email: Ibrahim.niankara@aau.ac.ae</p>
-                      </div>
-  </div>
-  <div class="quarto-title-meta column-page">
-    </div>
-  </header><div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
+<div id="quarto-content" class="quarto-container page-layout-custom page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    
 <!-- main -->
-<main class="content quarto-banner-title-block column-page" id="quarto-document-content">
 
 
 
 
 
-<div class="quarto-about-trestles column-page">
-  <div class="about-entity">
-    <img src="files/profile/Ibrahim-niankara-Profile-Image.jpg" class="about-image
-  rounded " style="width: 80%;">
-
-    <div class="about-links">
-  <a href="https://brassbe1982-bdlweb.share.connect.posit.cloud/" class="about-link" rel="" target="_blank">
-     <span class="about-link-text">BRASS Digital Lab</span>
-  </a>
-  <a href="https://brassbe1982-bdlweb.share.connect.posit.cloud/research/index.html" class="about-link" rel="" target="_blank">
-     <span class="about-link-text">Lab Research</span>
-  </a>
-  <a href="https://brassbe1982.github.io/ai-inference-course/" class="about-link" rel="" target="_blank">
-     <span class="about-link-text">Course: AI Inference</span>
-  </a>
-  <a href="https://brassbe1982.github.io/panelai-course/" class="about-link" rel="" target="_blank">
-     <span class="about-link-text">Course: Panel Econometrics</span>
-  </a>
-  <a href="https://brassbe1982.github.io/tricopula-course/" class="about-link" rel="" target="_blank">
-     <span class="about-link-text">Course: Copula Regression</span>
-  </a>
-  <a href="https://brassbe1982.github.io/royai-course/" class="about-link" rel="" target="_blank">
-     <span class="about-link-text">Course: Roy Models &amp; AI</span>
-  </a>
-  <a href="https://business.aau.ac.ae/en/business/academic-staff/staff/ibrahim-niankara" class="about-link" rel="" target="_blank">
-     <span class="about-link-text">AAU Profile</span>
-  </a>
-  <a href="https://www.linkedin.com/in/ibrahim-niankara-299a3762/" class="about-link" rel="" target="_blank">
-    <i class="bi bi-linkedin"></i>
-     <span class="about-link-text">LinkedIn</span>
-  </a>
-  <a href="https://orcid.org/0000-0001-7049-0859" class="about-link" rel="" target="_blank">
-     <span class="about-link-text"><i class="ai  ai-orcid" aria-label="orcid"></i> ORCID</span>
-  </a>
-  <a href="https://www.scopus.com/authid/detail.uri?authorId=57200579496" class="about-link" rel="" target="_blank">
-     <span class="about-link-text"><i class="ai  ai-scopus" aria-label="scopus"></i> Scopus</span>
-  </a>
-  <a href="https://www.researchgate.net/profile/Ibrahim-Niankara-3" class="about-link" rel="" target="_blank">
-     <span class="about-link-text"><i class="ai  ai-researchgate" aria-label="researchgate"></i> ResearchGate</span>
-  </a>
-</div>
+<header class="hero">
+  <div class="wrap">
+    <div class="hero-text">
+      <p class="hero-place">College of Business · Al Ain University, Abu Dhabi</p>
+      <h1>Ibrahim Niankara, PhD</h1>
+      <p class="role">Professor of Applied Economics &amp; Digital Innovation</p>
+      <p class="lead-text">Founder and director of the BRASS Digital Lab. He studies the economics of AI inference and of autonomous AI agents, alongside applied econometrics, digital finance and financial inclusion.</p>
+      <div class="actions">
+        <a class="btn btn-gold" href="./research.html">Explore the research</a>
+        <a class="btn btn-ghost" href="files/CV_Prof_Niankara.pdf" target="_blank">Download the CV</a>
+      </div>
+      <ul class="profiles" aria-label="Profiles">
+        <li><a href="https://orcid.org/0000-0001-7049-0859" target="_blank" rel="noopener"><i class="ai ai-orcid" aria-hidden="true"></i>ORCID</a></li>
+        <li><a href="https://www.scopus.com/authid/detail.uri?authorId=57200579496" target="_blank" rel="noopener"><i class="ai ai-scopus" aria-hidden="true"></i>Scopus</a></li>
+        <li><a href="https://www.researchgate.net/profile/Ibrahim-Niankara-3" target="_blank" rel="noopener"><i class="ai ai-researchgate" aria-hidden="true"></i>ResearchGate</a></li>
+        <li><a href="https://www.linkedin.com/in/ibrahim-niankara-299a3762/" target="_blank" rel="noopener"><i class="bi bi-linkedin" aria-hidden="true"></i>LinkedIn</a></li>
+        <li><a href="https://github.com/brassbe1982" target="_blank" rel="noopener"><i class="bi bi-github" aria-hidden="true"></i>GitHub</a></li>
+        <li><a href="https://business.aau.ac.ae/en/business/academic-staff/staff/ibrahim-niankara" target="_blank" rel="noopener"><i class="bi bi-bank" aria-hidden="true"></i>AAU profile</a></li>
+      </ul>
+    </div>
+    <div class="hero-figure">
+      <img class="contours" src="files/images/contours-hero.svg" alt="">
+      <img class="portrait" src="files/profile/portrait-cutout.webp" alt="Portrait of Prof. Ibrahim Niankara" width="900" height="900">
+    </div>
   </div>
-  <div class="about-contents"><div id="hero-heading">
-<p>Ibrahim Niankara is a Professor of Applied Economics and Digital Innovation at the <a href="https://business.aau.ac.ae/" class="external" target="_blank">College of Business</a>, <a href="https://aau.ac.ae/" class="external" target="_blank">Al Ain University</a> (Abu Dhabi Campus), UAE. He is the founder and director of the <a href="https://brassbe1982-bdlweb.share.connect.posit.cloud/" class="external" target="_blank"><strong>BRASS Digital Lab</strong></a> — a pioneering digital innovation and technology solutions research lab that specializes in the design, development and deployment of intelligent digital systems for public institutions, private enterprises and development organizations.</p>
-<p>His academic research is organized around two pioneering theoretical frameworks. <strong>Inference Economics</strong> treats the AI inference token — the atomic commodity that gives access to machine cognition — as a formal economic good with supply, demand, price, welfare implications, and distributional consequences. Its core constructs (the Token Production Function, the Token Kuznets Curve, and the Jevons Paradox of AI Tokens) are developed in a <a href="https://brassbe1982-bdlweb.share.connect.posit.cloud/research/#category=Inference%20Economics" class="external" target="_blank">series of working papers</a> at BRASS Digital Lab. <strong>Agentic Innovation Economics</strong> extends classical endogenous growth theory to accommodate autonomous AI agents as independent innovators — studied through <a href="https://brassbe1982-bdlweb.share.connect.posit.cloud/research/#category=Agentic%20Innovation%20Economics" class="external" target="_blank">formal theoretical models and Monte Carlo simulations</a>.</p>
-<p>Complementing this frontier agenda, his broader empirical program spans <strong>Applied Econometrics</strong>, <strong>Digital Finance and Financial Inclusion</strong>, <strong>Open Innovation</strong>, <strong>Strategic Orientation Economics</strong>, and <strong>Development Economics</strong> — with a geographic focus on Sub-Saharan Africa (Burkina Faso, WAEMU), the Gulf Cooperation Council, Europe and Central Asia, the Philippines, and the United States. His methods draw on Random Utility Theory, Bayesian approaches, spatial copula regression, Data Envelopment Analysis, Statistical Process Control, and machine-learning prescriptive analytics.</p>
-<p>He teaches across doctoral, graduate and undergraduate levels, and leads four new graduate courses built on his own R packages, each with a public course website: <a href="https://brassbe1982.github.io/ai-inference-course/" class="external" target="_blank"><strong>Economics of AI Inference with R</strong></a> (AInferEcon), <a href="https://brassbe1982.github.io/panelai-course/" class="external" target="_blank"><strong>Generalized Panel Econometrics with R</strong></a> (PanelAI), <a href="https://brassbe1982.github.io/tricopula-course/" class="external" target="_blank"><strong>Joint Outcomes with Copula Regression in R</strong></a> (TriCopula) and <a href="https://brassbe1982.github.io/royai-course/" class="external" target="_blank"><strong>Generalized Roy Models of Human-AI Complementarity in R</strong></a> (RoyAI). See <a href="./teaching.html">Teaching</a>.</p>
-<p>He has published in internationally recognized peer-reviewed journals including the <em>Journal of Open Innovation: Technology, Market, and Complexity</em>; the <em>Global Business and Economics Review</em>; <em>Human Behavior and Emerging Technologies</em>; the <em>International Journal of Finance &amp; Economics</em>; the <em>African Journal of Science, Technology, Innovation and Development</em>; <em>Scientific African</em>; and <em>Global Ecology and Conservation</em>.</p>
-<p>Prof.&nbsp;Niankara received his <strong>Ph.D.&nbsp;in Economics</strong> from <a href="https://business.okstate.edu/departments_programs/economics" class="external" target="_blank">Oklahoma State University</a> (2011), where he also earned an M.S. in Economics with a Graduate Minor in Statistics (2009) and a B.S. in Economics — Quantitative Studies option, <em>Magna Cum Laude</em> (2007). He previously held positions at the University of Illinois College of Medicine at Peoria, the University of Houston Downtown, and Université Aube Nouvelle (Burkina Faso).</p>
-</div></div>
-</div>
+</header>
 
-<hr>
-<div class="grid">
-<div class="g-col-12 g-col-md-4" style="display: flex; flex-direction: column;">
-<p align="center" style="font-size:24px; font-weight:bold;">
-</p><p>Recent Posts</p>
-<p></p>
-<div id="listing-recent-posts" style="flex: 1;" class="quarto-listing quarto-listing-container-grid">
-<div class="list grid quarto-listing-cols-1">
+<section class="figures wrap" aria-label="Key figures">
+  <ul>
+    <li><a href="./publications.html"><span class="label">Scopus-indexed documents <i class="bi bi-journal-text" aria-hidden="true"></i></span><strong>40+</strong></a></li>
+    <li><a href="https://brassbe1982-bdlweb.share.connect.posit.cloud/research/index.html" target="_blank" rel="noopener"><span class="label">Working papers at BRASS Digital Lab <i class="bi bi-file-earmark-text" aria-hidden="true"></i></span><strong>27</strong></a></li>
+    <li><a href="./research.html"><span class="label">Research programmes <i class="bi bi-diagram-3" aria-hidden="true"></i></span><strong>6</strong></a></li>
+    <li><a href="./teaching.html"><span class="label">Graduate courses, each built on his own R package <i class="bi bi-mortarboard" aria-hidden="true"></i></span><strong>4</strong></a></li>
+  </ul>
+</section>
 
-</div>
-<div class="listing-no-matching d-none">No matching items</div>
-</div>
-<div class="button" style="margin-top: auto;">
-<p align="center">
-</p><p><a href="./posts.html">All Posts »</a></p>
-<p></p>
-</div>
-</div>
-<div class="g-col-12 g-col-md-4" style="border-left: 1px solid #ccc; padding-left: 24px; display: flex; flex-direction: column;">
-<p align="center" style="font-size:24px; font-weight:bold;">
-</p><p>Latest Papers</p>
-<p></p>
-<div id="listing-latest-papers" style="flex: 1;" class="quarto-listing quarto-listing-container-grid">
-<div class="list grid quarto-listing-cols-1">
-<div class="g-col-1" data-index="0" data-categories="cGFwZXIlMkNncmVlbi1pbm5vdmF0aW9uJTJDZmlybS1lZmZpY2llbmN5JTJDREVB" data-listing-date-sort="1738353600000" data-listing-file-modified-sort="1797196975685" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="187">
+<section class="band"><div class="wrap">
+  <h2>Two theoretical frameworks</h2>
+  <p class="intro">His academic research is organized around two pioneering frameworks, developed in working papers at BRASS Digital Lab.</p>
+  <div class="frameworks">
+  <article class="framework">
+    <svg viewbox="0 0 560 250" role="img" aria-label="Sketch of the Token Kuznets Curve: inequality rises and then falls as AI-token intensity grows">
+      <path d="M70 28V205H520" fill="none" stroke="currentColor" stroke-width="1.5"></path>
+      <path d="M78 196C190 190 200 62 290 62S400 186 508 192V204H78Z" fill="currentColor" opacity=".09"></path>
+      <path class="draw" pathlength="1" d="M78 196C190 190 200 62 290 62S400 186 508 192" fill="none" stroke="#E0A526" stroke-width="4" stroke-linecap="round"></path>
+      <circle cx="290" cy="62" r="6" fill="#E0A526"></circle>
+      <text x="290" y="40" text-anchor="middle" fill="currentColor" font-weight="650">Token Kuznets Curve</text>
+      <text x="520" y="230" text-anchor="end" fill="currentColor">AI-token intensity</text>
+      <text transform="translate(50 205) rotate(-90)" fill="currentColor">Economic inequality</text>
+    </svg>
+    <div class="body"><h3>Inference Economics</h3><p>Treats the AI inference token, the atomic commodity that gives access to machine cognition, as a formal economic good with supply, demand, price, welfare implications and distributional consequences. Its core constructs are:</p><ul><li>Token Production Function</li><li>Token Kuznets Curve</li><li>Jevons Paradox of AI Tokens</li></ul>
+    <p class="more"><a href="https://brassbe1982-bdlweb.share.connect.posit.cloud/research/#category=Inference%20Economics" target="_blank" rel="noopener">Read the working papers</a></p></div>
+  </article>
+  <article class="framework">
+    <svg viewbox="0 0 560 250" role="img" aria-label="Sketch: human researchers and autonomous AI agents both feed innovation, which drives growth">
+      <g fill="none" stroke="currentColor" stroke-width="1.5" opacity=".6"><path d="M206 70C250 70 246 118 288 122"></path><path d="M206 180C250 180 246 132 288 128"></path></g>
+      <path d="M396 125H434" stroke="#E0A526" stroke-width="4"></path><path d="M430 116L444 125L430 134Z" fill="#E0A526"></path>
+      <g fill="none" stroke="currentColor" stroke-width="1.5"><rect x="18" y="44" width="188" height="52" rx="8"></rect><rect x="18" y="154" width="188" height="52" rx="8" stroke="#E0A526" stroke-width="3"></rect><circle cx="342" cy="125" r="54"></circle></g>
+      <g fill="currentColor" text-anchor="middle" font-weight="600"><text x="112" y="75">Human researchers</text><text x="112" y="185">Autonomous AI agents</text><text x="342" y="130">Innovation</text><text x="497" y="130">Growth</text></g>
+    </svg>
+    <div class="body"><h3>Agentic Innovation Economics</h3><p>Extends classical endogenous growth theory to accommodate autonomous AI agents as independent innovators, studied through formal theoretical models and Monte Carlo simulations.</p>
+    <p class="more"><a href="https://brassbe1982-bdlweb.share.connect.posit.cloud/research/#category=Agentic%20Innovation%20Economics" target="_blank" rel="noopener">Read the working papers</a></p></div>
+  </article>
+  </div>
+</div></section>
+
+<section class="band band-sunken"><div class="wrap">
+  <h2>Six research programmes</h2>
+  <p class="intro">Complementing the frontier agenda, a broad empirical program spans applied econometrics, digital finance and financial inclusion, open innovation, strategic orientation economics and development economics.</p>
+  <ul class="programmes">
+    <li><a href="https://brassbe1982-bdlweb.share.connect.posit.cloud/research/#category=Inference%20Economics" target="_blank" rel="noopener">Inference Economics <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a></li>
+    <li><a href="https://brassbe1982-bdlweb.share.connect.posit.cloud/research/#category=Agentic%20Innovation%20Economics" target="_blank" rel="noopener">Agentic Innovation Economics <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a></li>
+    <li><a href="https://brassbe1982-bdlweb.share.connect.posit.cloud/research/#category=OBEF%20related%20Research" target="_blank" rel="noopener">OBEF Related Research <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a></li>
+    <li><a href="https://brassbe1982-bdlweb.share.connect.posit.cloud/research/#category=Digitalization%20Inclusion%20and%20Development" target="_blank" rel="noopener">Digitalization, Inclusion &amp; Development <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a></li>
+    <li><a href="https://brassbe1982-bdlweb.share.connect.posit.cloud/research/#category=Strategic%20Orientation%20Economics" target="_blank" rel="noopener">Strategic Orientation Economics <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a></li>
+    <li><a href="https://brassbe1982-bdlweb.share.connect.posit.cloud/research/#category=Other%20Digital%20Innovation%20Economics" target="_blank" rel="noopener">Other Digital Innovation Economics <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a></li>
+  </ul>
+  <div class="scope">
+    <div><h3>Where</h3><p>Sub-Saharan Africa (Burkina Faso, WAEMU), the Gulf Cooperation Council, Europe and Central Asia, the Philippines, and the United States.</p></div>
+    <div><h3>How</h3><p>Random Utility Theory, Bayesian approaches, spatial copula regression, Data Envelopment Analysis, Statistical Process Control, and machine-learning prescriptive analytics.</p></div>
+  </div>
+</div></section>
+
+<section class="band band-night"><div class="wrap">
+  <h2>Graduate courses with public websites</h2>
+  <p class="intro">He teaches across doctoral, graduate and undergraduate levels, and leads four new graduate courses built on his own R packages.</p>
+  <div class="courses">
+    <a class="course" href="https://brassbe1982.github.io/ai-inference-course/" target="_blank" rel="noopener"><span class="pkg">AInferEcon</span><h3>Economics of AI Inference with R</h3><p>Tokens, markets and growth</p><span class="go">Visit the course <i class="bi bi-arrow-up-right" aria-hidden="true"></i></span></a>
+    <a class="course" href="https://brassbe1982.github.io/panelai-course/" target="_blank" rel="noopener"><span class="pkg">PanelAI</span><h3>Generalized Panel Econometrics with R</h3><p>Heterogeneity, copula dependence, dynamics and endogeneity</p><span class="go">Visit the course <i class="bi bi-arrow-up-right" aria-hidden="true"></i></span></a>
+    <a class="course" href="https://brassbe1982.github.io/tricopula-course/" target="_blank" rel="noopener"><span class="pkg">TriCopula</span><h3>Joint Outcomes with Copula Regression in R</h3><p>Trivariate distributional models for cross-sections, panels and maps</p><span class="go">Visit the course <i class="bi bi-arrow-up-right" aria-hidden="true"></i></span></a>
+    <a class="course" href="https://brassbe1982.github.io/royai-course/" target="_blank" rel="noopener"><span class="pkg">RoyAI</span><h3>Generalized Roy Models of Human-AI Complementarity in R</h3><p>Selection, treatment effects and copulas</p><span class="go">Visit the course <i class="bi bi-arrow-up-right" aria-hidden="true"></i></span></a>
+  </div>
+  <p class="more"><a href="./teaching.html">All courses taught</a></p>
+</div></section>
+<div class="band">
+<section id="latest-papers" class="level2 wrap">
+<h2 data-anchor-id="latest-papers">Latest papers</h2>
+<div id="listing-latest-papers" class="quarto-listing quarto-listing-container-grid">
+<div class="list grid quarto-listing-cols-3">
+<div class="g-col-1" data-index="0" data-categories="cGFwZXIlMkNncmVlbi1pbm5vdmF0aW9uJTJDZmlybS1lZmZpY2llbmN5JTJDREVB" data-listing-date-sort="1738368000000" data-listing-file-modified-sort="1798798158735" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="187">
 <a href="./posts/2025-green-tech-philippines/index.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
-<img loading="lazy" src="./files/images/green-tech.svg" class="thumbnail-image card-img" style="height: 150px;">
+<img loading="lazy" src="./files/images/covers/green-tech.svg" class="thumbnail-image card-img" style="height: 190px;">
 </p>
 <div class="card-body post-contents">
 <h5 class="no-anchor card-title listing-title">
@@ -638,11 +654,11 @@ Feb 1, 2025
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="1" data-categories="cGFwZXIlMkNmaW5hbmNpYWwtaW5jbHVzaW9uJTJDYWZyaWNhJTJDZmludGVjaA==" data-listing-date-sort="1735675200000" data-listing-file-modified-sort="1797196975685" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="189">
+<div class="g-col-1" data-index="1" data-categories="cGFwZXIlMkNmaW5hbmNpYWwtaW5jbHVzaW9uJTJDYWZyaWNhJTJDZmludGVjaA==" data-listing-date-sort="1735689600000" data-listing-file-modified-sort="1798798158734" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="189">
 <a href="./posts/2025-fintech-burkina-faso/index.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
-<img loading="lazy" src="./files/images/fintech-africa.svg" class="thumbnail-image card-img" style="height: 150px;">
+<img loading="lazy" src="./files/images/covers/fintech-africa.svg" class="thumbnail-image card-img" style="height: 190px;">
 </p>
 <div class="card-body post-contents">
 <h5 class="no-anchor card-title listing-title">
@@ -656,11 +672,11 @@ Jan 1, 2025
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="2" data-categories="cGFwZXIlMkNtYWNoaW5lLWxlYXJuaW5nJTJDZGlnaXRhbC1zdHJhdGVneSUyQ29wZW4taW5ub3ZhdGlvbiUyQ2ZlYXR1cmVk" data-listing-date-sort="1719777600000" data-listing-file-modified-sort="1797196975684" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="154">
+<div class="g-col-1" data-index="2" data-categories="cGFwZXIlMkNtYWNoaW5lLWxlYXJuaW5nJTJDZGlnaXRhbC1zdHJhdGVneSUyQ29wZW4taW5ub3ZhdGlvbiUyQ2ZlYXR1cmVk" data-listing-date-sort="1719792000000" data-listing-file-modified-sort="1798798158734" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="154">
 <a href="./posts/2024-digital-strategy-ml/index.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
-<img loading="lazy" src="./files/images/ml-business.svg" class="thumbnail-image card-img" style="height: 150px;">
+<img loading="lazy" src="./files/images/covers/ml-business.svg" class="thumbnail-image card-img" style="height: 190px;">
 </p>
 <div class="card-body post-contents">
 <h5 class="no-anchor card-title listing-title">
@@ -677,61 +693,61 @@ Jul 1, 2024
 </div>
 <div class="listing-no-matching d-none">No matching items</div>
 </div>
-<div class="button" style="margin-top: auto;">
-<p align="center">
-</p><p><a href="./posts.html#category=paper">More Papers »</a></p>
-<p></p>
+<p><a href="./publications.html">Full publication list</a> · <a href="./posts.html">All posts</a></p>
+</section>
 </div>
+<section class="band band-sunken"><div class="wrap">
+  <h2>Platforms in use</h2>
+  <p class="intro">Live interactive platforms for teaching, research, community engagement and commercialization, each built in R Shiny.</p>
+  <ul class="tiles">
+    <li><a href="https://brassbe1982-statisticsforbusiness.share.connect.posit.cloud/" target="_blank" rel="noopener"><i class="bi bi-bar-chart-line" aria-hidden="true"></i><span class="key">Teaching</span><strong>Statistics for Business Decision Making</strong><i class="go bi bi-arrow-up-right" aria-hidden="true"></i></a></li>
+    <li><a href="https://brassbe1982-econstrategydba.share.connect.posit.cloud/" target="_blank" rel="noopener"><i class="bi bi-graph-up" aria-hidden="true"></i><span class="key">Research</span><strong>Advanced Economics of Strategy</strong><i class="go bi bi-arrow-up-right" aria-hidden="true"></i></a></li>
+    <li class="wide"><a href="https://brassbe1982-cepauae.share.connect.posit.cloud/" target="_blank" rel="noopener"><i class="bi bi-globe-europe-africa" aria-hidden="true"></i><span class="key">Community</span><strong>UAE CEPA Analysis Platform</strong><i class="go bi bi-arrow-up-right" aria-hidden="true"></i></a></li>
+    <li class="wide"><a href="https://brassbe1982-clinique-aminat.share.connect.posit.cloud/" target="_blank" rel="noopener"><i class="bi bi-hospital" aria-hidden="true"></i><span class="key">Community</span><strong>Clinique Aminat Integrated Management System (CAIMS)</strong><i class="go bi bi-arrow-up-right" aria-hidden="true"></i></a></li>
+    <li><a href="https://brassbe1982.shinyapps.io/BRASS-DIGITAL-LAB-AUD-OBF-VERS9/" target="_blank" rel="noopener"><i class="bi bi-mortarboard" aria-hidden="true"></i><span class="key">Commercial</span><strong>AUD OBF Platform</strong><i class="go bi bi-arrow-up-right" aria-hidden="true"></i></a></li>
+    <li><a href="https://brassbe1982.shinyapps.io/BRASS-DIGITAL-LAB-MoHESR-CAA-OBF-V01/" target="_blank" rel="noopener"><i class="bi bi-bank" aria-hidden="true"></i><span class="key">Commercial</span><strong>MoHESR–CAA OBF Platform</strong><i class="go bi bi-arrow-up-right" aria-hidden="true"></i></a></li>
+  </ul>
+  <p class="more"><a href="./sample-platforms.html">Open the platform portfolio</a></p>
+</div></section>
+<div class="band">
+<section id="background" class="level2 wrap">
+<h2 data-anchor-id="background">Background</h2>
+<ol class="timeline" aria-label="Education and current position">
+  <li><span class="when">2007</span><h3>B.S. in Economics</h3><p>Quantitative Studies option, <em>Magna Cum Laude</em>, Oklahoma State University</p></li>
+  <li><span class="when">2009</span><h3>M.S. in Economics</h3><p>Graduate Minor in Statistics, Oklahoma State University</p></li>
+  <li><span class="when">2011</span><h3>Ph.D. in Economics</h3><p>Oklahoma State University</p></li>
+  <li class="now"><span class="when">Today</span><h3>Professor and lab founder</h3><p>Al Ain University, Abu Dhabi Campus, and BRASS Digital Lab</p></li>
+</ol>
+<div class="bio">
+<p>Ibrahim Niankara is a Professor of Applied Economics and Digital Innovation at the <a href="https://business.aau.ac.ae/" class="external" target="_blank">College of Business</a>, <a href="https://aau.ac.ae/" class="external" target="_blank">Al Ain University</a> (Abu Dhabi Campus), UAE. He is the founder and director of the <a href="https://brassbe1982-bdlweb.share.connect.posit.cloud/" class="external" target="_blank"><strong>BRASS Digital Lab</strong></a> — a pioneering digital innovation and technology solutions research lab that specializes in the design, development and deployment of intelligent digital systems for public institutions, private enterprises and development organizations.</p>
+<p>He has published in internationally recognized peer-reviewed journals including the <em>Journal of Open Innovation: Technology, Market, and Complexity</em>; the <em>Global Business and Economics Review</em>; <em>Human Behavior and Emerging Technologies</em>; the <em>International Journal of Finance &amp; Economics</em>; the <em>African Journal of Science, Technology, Innovation and Development</em>; <em>Scientific African</em>; and <em>Global Ecology and Conservation</em>.</p>
+<p>Prof.&nbsp;Niankara received his <strong>Ph.D.&nbsp;in Economics</strong> from <a href="https://business.okstate.edu/departments_programs/economics" class="external" target="_blank">Oklahoma State University</a> (2011), where he also earned an M.S. in Economics with a Graduate Minor in Statistics (2009) and a B.S. in Economics — Quantitative Studies option, <em>Magna Cum Laude</em> (2007). He previously held positions at the University of Illinois College of Medicine at Peoria, the University of Houston Downtown, and Université Aube Nouvelle (Burkina Faso).</p>
 </div>
-<div class="g-col-12 g-col-md-4" style="border-left: 1px solid #ccc; padding-left: 24px; display: flex; flex-direction: column;">
-<p align="center" style="font-size:24px; font-weight:bold;">
-</p><p>Featured</p>
-<p></p>
-<div id="listing-featured-posts" style="flex: 1;" class="quarto-listing quarto-listing-container-grid">
-<div class="list grid quarto-listing-cols-1">
-<div class="g-col-1" data-index="0" data-categories="cGFwZXIlMkNtYWNoaW5lLWxlYXJuaW5nJTJDZGlnaXRhbC1zdHJhdGVneSUyQ29wZW4taW5ub3ZhdGlvbiUyQ2ZlYXR1cmVk" data-listing-date-sort="1719777600000" data-listing-file-modified-sort="1797196975684" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="154">
-<a href="./posts/2024-digital-strategy-ml/index.html" class="quarto-grid-link">
-<div class="quarto-grid-item card h-100 card-left">
-<p class="card-img-top">
-<img loading="lazy" src="./files/images/ml-business.svg" class="thumbnail-image card-img" style="height: 150px;">
-</p>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-Digital Strategy, Quality Certification, and Sales Performance: A Machine Learning Approach
-</h5>
-<div class="card-attribution card-text-small end">
-<div class="listing-date">
-Jul 1, 2024
+</section>
 </div>
+<div class="band band-contact">
+<div class="wrap">
+<section id="contact" class="level2">
+<h2 data-anchor-id="contact">Contact</h2>
+<p>Finance &amp; Banking Department, College of Business, Al Ain University, Abu Dhabi Campus.</p>
+<div class="contact-lines">
+<p><span class="key">University</span> <script type="text/javascript">
+<!--
+h='&#x61;&#x61;&#x75;&#46;&#x61;&#x63;&#46;&#x61;&#x65;';a='&#64;';n='&#x49;&#98;&#114;&#x61;&#104;&#x69;&#x6d;&#46;&#110;&#x69;&#x61;&#110;&#x6b;&#x61;&#114;&#x61;';e=n+a+h;
+document.write('<a h'+'ref'+'="ma'+'ilto'+':'+e+'" clas'+'s="em' + 'ail email">'+e+'<\/'+'a'+'>');
+// -->
+</script><noscript>Ibrahim.niankara at aau dot ac dot ae</noscript></p>
+<p><span class="key">BRASS Digital Lab</span> <script type="text/javascript">
+<!--
+h='&#x67;&#x6d;&#x61;&#x69;&#108;&#46;&#x63;&#x6f;&#x6d;';a='&#64;';n='&#98;&#114;&#x61;&#x73;&#x73;&#98;&#x65;&#x31;&#x39;&#56;&#50;';e=n+a+h;
+document.write('<a h'+'ref'+'="ma'+'ilto'+':'+e+'" clas'+'s="em' + 'ail email">'+e+'<\/'+'a'+'>');
+// -->
+</script><noscript>brassbe1982 at gmail dot com</noscript></p>
 </div>
-</div>
-</div></a>
-</div>
-<div class="g-col-1" data-index="1" data-categories="cGFwZXIlMkNkaWdpdGFsLWZpbmFuY2UlMkNmaW5hbmNpYWwtaW5jbHVzaW9uJTJDb3Blbi1pbm5vdmF0aW9uJTJDZmVhdHVyZWQ=" data-listing-date-sort="1701374400000" data-listing-file-modified-sort="1797196975683" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="169">
-<a href="./posts/2023-digital-payment-inclusion/index.html" class="quarto-grid-link">
-<div class="quarto-grid-item card h-100 card-left">
-<p class="card-img-top">
-<img loading="lazy" src="./files/images/digital-payment.svg" class="thumbnail-image card-img" style="height: 150px;">
-</p>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-Digital Payment–Financial Inclusion Nexus and Payment System Innovation During COVID-19
-</h5>
-<div class="card-attribution card-text-small end">
-<div class="listing-date">
-Dec 1, 2023
-</div>
-</div>
-</div>
-</div></a>
-</div>
-</div>
-<div class="listing-no-matching d-none">No matching items</div>
-</div>
-<div class="button" style="margin-top: auto;">
-<p align="center">
-</p><p><a href="./posts.html#category=featured">Featured Posts »</a></p>
-<p></p>
+</section>
+<div class="actions">
+  <a class="btn btn-gold" href="./contact.html">All contact details</a>
+  <a class="btn btn-ghost" href="https://brassbe1982-bdlweb.share.connect.posit.cloud/" target="_blank" rel="noopener">Visit the lab</a>
 </div>
 </div>
 </div>
@@ -740,7 +756,6 @@ Dec 1, 2023
 
 
 
-</main> <!-- /main -->
 <!-- FR | EN language switch. The French site is the same page tree under /fr/.
      The visitor's choice is remembered (localStorage "site-lang"); a visitor who
      arrives from another site is sent to the language they last chose. -->
@@ -793,6 +808,26 @@ Dec 1, 2023
 </script>
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const a = window.document.createElement('a');
+      a.classList.add('top-right');
+      a.classList.add('quarto-color-scheme-toggle');
+      a.href = "";
+      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      a.appendChild(i);
+      window.document.body.appendChild(a);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
     const isCodeAnnotation = (el) => {
       for (const clz of el.classList) {
         if (clz.startsWith('code-annotation-')) {                     
@@ -1193,13 +1228,13 @@ Dec 1, 2023
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-<p><span class="faux-block">© 2024–2026 Ibrahim Niankara</span> <span class="faux-block">Professor of Applied Economics &amp; Digital Innovation<br>Al Ain University · College of Business</span></p>
+<p><span class="faux-block">© 2024–2027 Ibrahim Niankara</span> <span class="faux-block">Professor of Applied Economics &amp; Digital Innovation<br>Al Ain University · College of Business</span></p>
 </div>   
     <div class="nav-footer-center">
 <p><span class="faux-block"><strong>ORCID</strong> <a href="https://orcid.org/0000-0001-7049-0859" target="_blank">0000-0001-7049-0859</a></span> <span class="faux-block"><strong>Scopus</strong> <a href="https://www.scopus.com/authid/detail.uri?authorId=57200579496" target="_blank">57200579496</a></span> <span class="faux-block"><a href="https://brassbe1982-bdlweb.share.connect.posit.cloud/" target="_blank">BRASS Digital Lab</a></span></p>
 </div>
     <div class="nav-footer-right">
-<p><span class="faux-block">Made with R and <a href="https://quarto.org/" target="_blank">Quarto</a></span> <span class="faux-block"><a href="https://github.com/brassbe1982" target="_blank">View source on GitHub</a></span></p>
+<p><span class="faux-block">Made with R and <a href="https://quarto.org/" target="_blank">Quarto</a></span> <span class="faux-block"><a href="https://www.linkedin.com/in/ibrahim-niankara-299a3762/" target="_blank">LinkedIn</a></span> <span class="faux-block"><a href="https://github.com/brassbe1982" target="_blank">View source on GitHub</a></span></p>
 </div>
   </div>
 </footer>

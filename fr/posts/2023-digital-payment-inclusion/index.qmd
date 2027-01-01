@@ -3,7 +3,7 @@ title: "Le lien entre paiement numérique et inclusion financière et l'innovati
 description: "Cet article du Journal of Open Innovation examine comment l'adoption du paiement numérique et l'inclusion financière interagissent pour stimuler l'innovation des systèmes de paiement dans l'économie mondiale ouverte pendant la pandémie."
 date: 2023-12-01
 categories: [article, finance-numérique, inclusion-financière, innovation-ouverte, vedette]
-image: ../../files/images/digital-payment.svg
+image: ../../files/images/covers/digital-payment.svg
 ---
 
 ## Résumé
