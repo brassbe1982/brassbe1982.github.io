@@ -58,72 +58,15 @@ hr.pub-divider {
   padding: 0.18rem 0.55rem;
   font-size: 0.80rem;
   font-weight: 500;
-  border-radius: 4px;
-  text-decoration: none;
+  border: 1px solid var(--bs-border-color);
+  border-radius: 999px;
+  color: var(--bs-link-color);
+  text-decoration: none !important;
   line-height: 1.4;
-  transition: filter 0.15s ease;
 }
 
 .pub-btn:hover {
-  filter: brightness(88%);
-  text-decoration: none;
-}
-
-/* PDF – red */
-.btn-pdf {
-  background-color: #c0392b;
-  opacity: 0.8;
-  color: #fff !important;
-  border: 1px solid #a93226;
-}
-
-/* Preprint – teal */
-.btn-preprint {
-  background-color: #117a8b;
-  opacity: 0.8;
-  color: #fff !important;
-  border: 1px solid #0d6370;
-}
-
-/* SharedIt – green */
-.btn-shareit {
-  background-color: #1e7e34;
-  opacity: 0.8;
-  color: #fff !important;
-  border: 1px solid #196429;
-}
-
-/* GitHub – blue */
-.btn-github {
-  background-color: #007bff;
-  opacity: 0.8;
-  color: #fff !important;
-  border: 1px solid #0056b3;
-}
-
-
-/* Code – indigo */
-.btn-code {
-  background-color: #3d3d8f;
-  opacity: 0.8;
-  color: #fff !important;
-  border: 1px solid #2e2e6e;
-}
-
-/* Data – amber */
-.btn-data {
-  background-color: #b45309;
-  opacity: 0.8;
-  color: #fff !important;
-  border: 1px solid #92400e;
-}
-
-/* Supplemental – slate */
-.btn-supplemental {
-  background-color: #475569;
-  opacity: 0.8;
-  color: #fff !important;
-  border: 1px solid #334155;
+  border-color: var(--bs-link-color);
 }
 
 /* ── Line 3 – Awards ────────────────────────────────────────── */
@@ -218,3 +161,18 @@ hr.pub-divider {
   }
 }
 
+
+/* ── Search and topic buttons (html/pub-filter.html) ─────────── */
+.pub-tools { margin: 2rem 0 0; }
+.pub-search { position: relative; }
+.pub-search .bi { position: absolute; left: 1.15rem; top: 50%; transform: translateY(-50%); color: var(--bs-secondary-color); }
+.pub-search .form-control { min-height: 3.1rem; padding-left: 2.9rem; border-radius: 999px; font-size: 1rem; }
+.pub-topics { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 1rem; }
+.pub-topics span { flex-basis: 100%; color: var(--bs-secondary-color); font-size: .95rem; }
+.pub-topics button { padding: .45rem 1rem; border: 1px solid var(--bs-border-color); border-radius: 999px; background: var(--bslib-surface-raised); color: var(--bs-body-color); font-size: .95rem; font-weight: 500; }
+.pub-topics button:hover { border-color: var(--gold); }
+.pub-topics button[aria-pressed="true"] { background: var(--navy); border-color: var(--navy); color: #fff; }
+.pub-topics button:focus-visible { border-radius: 999px; }
+.pub-count { margin: 1rem 0 2rem; color: var(--bs-secondary-color); }
+.pub-none { margin: 1rem 0 3rem; }
+.pub-item[hidden], main section[hidden], main li[hidden] { display: none !important; }

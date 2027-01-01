@@ -6,7 +6,7 @@ listing:
     contents: publications-fr.yml
     type: custom
     page-size: 100
-    categories: numbered
+    categories: false
     template: pub-listing.ejs
     include:
       section: "Selected Work"
@@ -14,11 +14,12 @@ listing:
     contents: publications-fr.yml
     type: custom
     page-size: 100
-    categories: numbered
+    categories: false
     template: pub-listing.ejs
     include:
       section: "Peer-reviewed Journal Paper"
 css: pub-listing.css
+include-after-body: html/pub-filter.html
 filters: [files/scripts/remove-stray-divfence.lua]
 ---
 
@@ -30,7 +31,26 @@ filters: [files/scripts/remove-stray-divfence.lua]
 
 Note : \* auteur correspondant. Les titres et références sont donnés dans leur langue de publication.
 
----
+```{=html}
+<div class="pub-tools" data-count="{n} références sur {t}" hidden>
+  <div class="pub-search"><i class="bi bi-search" aria-hidden="true"></i><input type="search" class="form-control" id="pub-q" placeholder="Rechercher par titre, coauteur, revue ou année" aria-label="Rechercher par titre, coauteur, revue ou année" autocomplete="off"></div>
+  <div class="pub-topics" role="group" aria-label="Articles de revue par thème">
+    <span>Articles de revue par thème</span>
+    <button type="button" data-topic="" aria-pressed="true">Tous</button>
+    <button type="button" data-topic="health-economics" aria-pressed="false">Économie de la santé</button>
+    <button type="button" data-topic="africa" aria-pressed="false">Afrique</button>
+    <button type="button" data-topic="digital-finance" aria-pressed="false">Finance numérique</button>
+    <button type="button" data-topic="financial-inclusion" aria-pressed="false">Inclusion financière</button>
+    <button type="button" data-topic="environment" aria-pressed="false">Environnement</button>
+    <button type="button" data-topic="youth" aria-pressed="false">Jeunesse</button>
+    <button type="button" data-topic="open-innovation" aria-pressed="false">Innovation ouverte</button>
+    <button type="button" data-topic="labor" aria-pressed="false">Travail</button>
+    <button type="button" data-topic="spatial-econometrics" aria-pressed="false">Économétrie spatiale</button>
+  </div>
+  <p class="pub-count" role="status"></p>
+  <p class="pub-none" hidden>Aucune référence ne correspond. Essayez un autre mot ou thème.</p>
+</div>
+```
 
 ## Travaux récents choisis
 

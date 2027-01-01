@@ -582,7 +582,7 @@ window.Quarto = {
     <svg viewbox="0 0 560 250" role="img" aria-label="Schéma de la courbe de Kuznets des jetons : les inégalités augmentent puis diminuent avec l'intensité en jetons d'IA">
       <path d="M70 28V205H520" fill="none" stroke="currentColor" stroke-width="1.5"></path>
       <path d="M78 196C190 190 200 62 290 62S400 186 508 192V204H78Z" fill="currentColor" opacity=".09"></path>
-      <path d="M78 196C190 190 200 62 290 62S400 186 508 192" fill="none" stroke="#E0A526" stroke-width="4" stroke-linecap="round"></path>
+      <path class="draw" pathlength="1" d="M78 196C190 190 200 62 290 62S400 186 508 192" fill="none" stroke="#E0A526" stroke-width="4" stroke-linecap="round"></path>
       <circle cx="290" cy="62" r="6" fill="#E0A526"></circle>
       <text x="290" y="40" text-anchor="middle" fill="currentColor" font-weight="650">Courbe de Kuznets des jetons</text>
       <text x="520" y="230" text-anchor="end" fill="currentColor">Intensité en jetons d'IA</text>
@@ -697,30 +697,58 @@ Stratégie numérique, certification qualité et performance commerciale : une a
 <p><a href="./publications.html">Liste complète des publications</a> · <a href="./posts.html">Tous les billets</a></p>
 </section>
 </div>
-<section class="band band-sunken"><div class="wrap split">
-  <div>
-    <h2>Plateformes en service</h2>
-    <p class="intro">Des plateformes interactives en ligne pour l'enseignement, la recherche, l'engagement communautaire et la valorisation commerciale, toutes développées en R Shiny.</p>
-    <p class="more"><a href="./sample-platforms.html">Ouvrir le portfolio de plateformes</a></p>
-  </div>
-  <ul class="rows">
-      <li><span class="key">Enseignement</span><strong><a href="https://brassbe1982-statisticsforbusiness.share.connect.posit.cloud/" target="_blank" rel="noopener">Statistics for Business Decision Making</a></strong></li>
-      <li><span class="key">Recherche</span><strong><a href="https://brassbe1982-econstrategydba.share.connect.posit.cloud/" target="_blank" rel="noopener">Advanced Economics of Strategy</a></strong></li>
-      <li><span class="key">Communauté</span><strong><a href="https://brassbe1982-cepauae.share.connect.posit.cloud/" target="_blank" rel="noopener">Plateforme d'analyse des CEPA des Émirats</a></strong></li>
-      <li><span class="key">Communauté</span><strong><a href="https://brassbe1982-clinique-aminat.share.connect.posit.cloud/" target="_blank" rel="noopener">Système de gestion intégré de la Clinique Aminat (CAIMS)</a></strong></li>
-      <li><span class="key">Valorisation</span><strong><a href="https://brassbe1982.shinyapps.io/BRASS-DIGITAL-LAB-AUD-OBF-VERS9/" target="_blank" rel="noopener">Plateforme OBF de l'AUD</a></strong></li>
-      <li><span class="key">Valorisation</span><strong><a href="https://brassbe1982.shinyapps.io/BRASS-DIGITAL-LAB-MoHESR-CAA-OBF-V01/" target="_blank" rel="noopener">Plateforme OBF MoHESR–CAA</a></strong></li>
+<section class="band band-sunken"><div class="wrap">
+  <h2>Plateformes en service</h2>
+  <p class="intro">Des plateformes interactives en ligne pour l'enseignement, la recherche, l'engagement communautaire et la valorisation commerciale, toutes développées en R Shiny.</p>
+  <ul class="tiles">
+    <li><a href="https://brassbe1982-statisticsforbusiness.share.connect.posit.cloud/" target="_blank" rel="noopener"><i class="bi bi-bar-chart-line" aria-hidden="true"></i><span class="key">Enseignement</span><strong>Statistics for Business Decision Making</strong><i class="go bi bi-arrow-up-right" aria-hidden="true"></i></a></li>
+    <li><a href="https://brassbe1982-econstrategydba.share.connect.posit.cloud/" target="_blank" rel="noopener"><i class="bi bi-graph-up" aria-hidden="true"></i><span class="key">Recherche</span><strong>Advanced Economics of Strategy</strong><i class="go bi bi-arrow-up-right" aria-hidden="true"></i></a></li>
+    <li class="wide"><a href="https://brassbe1982-cepauae.share.connect.posit.cloud/" target="_blank" rel="noopener"><i class="bi bi-globe-europe-africa" aria-hidden="true"></i><span class="key">Communauté</span><strong>Plateforme d'analyse des CEPA des Émirats</strong><i class="go bi bi-arrow-up-right" aria-hidden="true"></i></a></li>
+    <li class="wide"><a href="https://brassbe1982-clinique-aminat.share.connect.posit.cloud/" target="_blank" rel="noopener"><i class="bi bi-hospital" aria-hidden="true"></i><span class="key">Communauté</span><strong>Système de gestion intégré de la Clinique Aminat (CAIMS)</strong><i class="go bi bi-arrow-up-right" aria-hidden="true"></i></a></li>
+    <li><a href="https://brassbe1982.shinyapps.io/BRASS-DIGITAL-LAB-AUD-OBF-VERS9/" target="_blank" rel="noopener"><i class="bi bi-mortarboard" aria-hidden="true"></i><span class="key">Valorisation</span><strong>Plateforme OBF de l'AUD</strong><i class="go bi bi-arrow-up-right" aria-hidden="true"></i></a></li>
+    <li><a href="https://brassbe1982.shinyapps.io/BRASS-DIGITAL-LAB-MoHESR-CAA-OBF-V01/" target="_blank" rel="noopener"><i class="bi bi-bank" aria-hidden="true"></i><span class="key">Valorisation</span><strong>Plateforme OBF MoHESR–CAA</strong><i class="go bi bi-arrow-up-right" aria-hidden="true"></i></a></li>
   </ul>
+  <p class="more"><a href="./sample-platforms.html">Ouvrir le portfolio de plateformes</a></p>
 </div></section>
 <div class="band">
-<div class="wrap split">
-<section id="parcours" class="level2">
+<section id="parcours" class="level2 wrap">
 <h2 data-anchor-id="parcours">Parcours</h2>
-</section>
-<div>
+<ol class="timeline" aria-label="Formation et fonction actuelle">
+  <li><span class="when">2007</span><h3>B.S. en économie</h3><p>Option études quantitatives, <em>Magna Cum Laude</em>, Université d'État de l'Oklahoma</p></li>
+  <li><span class="when">2009</span><h3>M.S. en économie</h3><p>Mineure en statistique, Université d'État de l'Oklahoma</p></li>
+  <li><span class="when">2011</span><h3>Doctorat (Ph.D.) en économie</h3><p>Université d'État de l'Oklahoma</p></li>
+  <li class="now"><span class="when">Aujourd'hui</span><h3>Professeur et fondateur de laboratoire</h3><p>Université d'Al Ain, campus d'Abou Dabi, et BRASS Digital Lab</p></li>
+</ol>
+<div class="bio">
 <p>Ibrahim Niankara est professeur d’économie appliquée et d’innovation numérique à la <a href="https://business.aau.ac.ae/" class="external" target="_blank">Faculté de gestion (College of Business)</a> de l’<a href="https://aau.ac.ae/" class="external" target="_blank">Université d’Al Ain</a> (campus d’Abou Dabi), aux Émirats arabes unis. Il est le fondateur et le directeur du <a href="https://brassbe1982-bdlweb.share.connect.posit.cloud/" class="external" target="_blank"><strong>BRASS Digital Lab</strong></a>, un laboratoire de recherche pionnier en innovation numérique et en solutions technologiques, spécialisé dans la conception, le développement et le déploiement de systèmes numériques intelligents pour les institutions publiques, les entreprises privées et les organisations de développement.</p>
 <p>Il a publié dans des revues internationales à comité de lecture reconnues, dont le <em>Journal of Open Innovation: Technology, Market, and Complexity</em>, la <em>Global Business and Economics Review</em>, <em>Human Behavior and Emerging Technologies</em>, l’<em>International Journal of Finance &amp; Economics</em>, l’<em>African Journal of Science, Technology, Innovation and Development</em>, <em>Scientific African</em> et <em>Global Ecology and Conservation</em>.</p>
 <p>Le professeur Niankara est titulaire d’un <strong>doctorat (Ph.D.) en économie</strong> de l’<a href="https://business.okstate.edu/departments_programs/economics" class="external" target="_blank">Université d’État de l’Oklahoma</a> (2011), où il a également obtenu un M.S. en économie avec une mineure en statistique (2009) et un B.S. en économie, option études quantitatives, <em>Magna Cum Laude</em> (2007). Il a auparavant exercé à l’University of Illinois College of Medicine at Peoria, à l’University of Houston-Downtown et à l’Université Aube Nouvelle (Burkina Faso).</p>
+</div>
+</section>
+</div>
+<div class="band band-contact">
+<div class="wrap">
+<section id="contact" class="level2">
+<h2 data-anchor-id="contact">Contact</h2>
+<p>Département de finance et banque, Faculté de gestion (College of Business), Université d’Al Ain, campus d’Abou Dabi.</p>
+<div class="contact-lines">
+<p><span class="key">Université</span> <script type="text/javascript">
+<!--
+h='&#x61;&#x61;&#x75;&#46;&#x61;&#x63;&#46;&#x61;&#x65;';a='&#64;';n='&#x49;&#98;&#114;&#x61;&#104;&#x69;&#x6d;&#46;&#110;&#x69;&#x61;&#110;&#x6b;&#x61;&#114;&#x61;';e=n+a+h;
+document.write('<a h'+'ref'+'="ma'+'ilto'+':'+e+'" clas'+'s="em' + 'ail email">'+e+'<\/'+'a'+'>');
+// -->
+</script><noscript>Ibrahim.niankara at aau dot ac dot ae</noscript></p>
+<p><span class="key">BRASS Digital Lab</span> <script type="text/javascript">
+<!--
+h='&#x67;&#x6d;&#x61;&#x69;&#108;&#46;&#x63;&#x6f;&#x6d;';a='&#64;';n='&#98;&#114;&#x61;&#x73;&#x73;&#98;&#x65;&#x31;&#x39;&#56;&#50;';e=n+a+h;
+document.write('<a h'+'ref'+'="ma'+'ilto'+':'+e+'" clas'+'s="em' + 'ail email">'+e+'<\/'+'a'+'>');
+// -->
+</script><noscript>brassbe1982 at gmail dot com</noscript></p>
+</div>
+</section>
+<div class="actions">
+  <a class="btn btn-gold" href="./contact.html">Toutes les coordonnées</a>
+  <a class="btn btn-ghost" href="https://brassbe1982-bdlweb.share.connect.posit.cloud/" target="_blank" rel="noopener">Visiter le laboratoire</a>
 </div>
 </div>
 </div>

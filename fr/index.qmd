@@ -68,7 +68,7 @@ listing:
     <svg viewBox="0 0 560 250" role="img" aria-label="Schéma de la courbe de Kuznets des jetons : les inégalités augmentent puis diminuent avec l'intensité en jetons d'IA">
       <path d="M70 28V205H520" fill="none" stroke="currentColor" stroke-width="1.5"/>
       <path d="M78 196C190 190 200 62 290 62S400 186 508 192V204H78Z" fill="currentColor" opacity=".09"/>
-      <path d="M78 196C190 190 200 62 290 62S400 186 508 192" fill="none" stroke="#E0A526" stroke-width="4" stroke-linecap="round"/>
+      <path class="draw" pathLength="1" d="M78 196C190 190 200 62 290 62S400 186 508 192" fill="none" stroke="#E0A526" stroke-width="4" stroke-linecap="round"/>
       <circle cx="290" cy="62" r="6" fill="#E0A526"/>
       <text x="290" y="40" text-anchor="middle" fill="currentColor" font-weight="650">Courbe de Kuznets des jetons</text>
       <text x="520" y="230" text-anchor="end" fill="currentColor">Intensité en jetons d'IA</text>
@@ -132,34 +132,63 @@ listing:
 ::::
 
 ```{=html}
-<section class="band band-sunken"><div class="wrap split">
-  <div>
-    <h2>Plateformes en service</h2>
-    <p class="intro">Des plateformes interactives en ligne pour l'enseignement, la recherche, l'engagement communautaire et la valorisation commerciale, toutes développées en R Shiny.</p>
-    <p class="more"><a href="sample-platforms.qmd">Ouvrir le portfolio de plateformes</a></p>
-  </div>
-  <ul class="rows">
-      <li><span class="key">Enseignement</span><strong><a href="https://brassbe1982-statisticsforbusiness.share.connect.posit.cloud/" target="_blank" rel="noopener">Statistics for Business Decision Making</a></strong></li>
-      <li><span class="key">Recherche</span><strong><a href="https://brassbe1982-econstrategydba.share.connect.posit.cloud/" target="_blank" rel="noopener">Advanced Economics of Strategy</a></strong></li>
-      <li><span class="key">Communauté</span><strong><a href="https://brassbe1982-cepauae.share.connect.posit.cloud/" target="_blank" rel="noopener">Plateforme d'analyse des CEPA des Émirats</a></strong></li>
-      <li><span class="key">Communauté</span><strong><a href="https://brassbe1982-clinique-aminat.share.connect.posit.cloud/" target="_blank" rel="noopener">Système de gestion intégré de la Clinique Aminat (CAIMS)</a></strong></li>
-      <li><span class="key">Valorisation</span><strong><a href="https://brassbe1982.shinyapps.io/BRASS-DIGITAL-LAB-AUD-OBF-VERS9/" target="_blank" rel="noopener">Plateforme OBF de l'AUD</a></strong></li>
-      <li><span class="key">Valorisation</span><strong><a href="https://brassbe1982.shinyapps.io/BRASS-DIGITAL-LAB-MoHESR-CAA-OBF-V01/" target="_blank" rel="noopener">Plateforme OBF MoHESR–CAA</a></strong></li>
+<section class="band band-sunken"><div class="wrap">
+  <h2>Plateformes en service</h2>
+  <p class="intro">Des plateformes interactives en ligne pour l'enseignement, la recherche, l'engagement communautaire et la valorisation commerciale, toutes développées en R Shiny.</p>
+  <ul class="tiles">
+    <li><a href="https://brassbe1982-statisticsforbusiness.share.connect.posit.cloud/" target="_blank" rel="noopener"><i class="bi bi-bar-chart-line" aria-hidden="true"></i><span class="key">Enseignement</span><strong>Statistics for Business Decision Making</strong><i class="go bi bi-arrow-up-right" aria-hidden="true"></i></a></li>
+    <li><a href="https://brassbe1982-econstrategydba.share.connect.posit.cloud/" target="_blank" rel="noopener"><i class="bi bi-graph-up" aria-hidden="true"></i><span class="key">Recherche</span><strong>Advanced Economics of Strategy</strong><i class="go bi bi-arrow-up-right" aria-hidden="true"></i></a></li>
+    <li class="wide"><a href="https://brassbe1982-cepauae.share.connect.posit.cloud/" target="_blank" rel="noopener"><i class="bi bi-globe-europe-africa" aria-hidden="true"></i><span class="key">Communauté</span><strong>Plateforme d'analyse des CEPA des Émirats</strong><i class="go bi bi-arrow-up-right" aria-hidden="true"></i></a></li>
+    <li class="wide"><a href="https://brassbe1982-clinique-aminat.share.connect.posit.cloud/" target="_blank" rel="noopener"><i class="bi bi-hospital" aria-hidden="true"></i><span class="key">Communauté</span><strong>Système de gestion intégré de la Clinique Aminat (CAIMS)</strong><i class="go bi bi-arrow-up-right" aria-hidden="true"></i></a></li>
+    <li><a href="https://brassbe1982.shinyapps.io/BRASS-DIGITAL-LAB-AUD-OBF-VERS9/" target="_blank" rel="noopener"><i class="bi bi-mortarboard" aria-hidden="true"></i><span class="key">Valorisation</span><strong>Plateforme OBF de l'AUD</strong><i class="go bi bi-arrow-up-right" aria-hidden="true"></i></a></li>
+    <li><a href="https://brassbe1982.shinyapps.io/BRASS-DIGITAL-LAB-MoHESR-CAA-OBF-V01/" target="_blank" rel="noopener"><i class="bi bi-bank" aria-hidden="true"></i><span class="key">Valorisation</span><strong>Plateforme OBF MoHESR–CAA</strong><i class="go bi bi-arrow-up-right" aria-hidden="true"></i></a></li>
   </ul>
+  <p class="more"><a href="sample-platforms.qmd">Ouvrir le portfolio de plateformes</a></p>
 </div></section>
 ```
 
 ::::: {.band}
-:::: {.wrap .split}
-::: {}
+:::: {.wrap}
 ## Parcours
-:::
-::: {}
+
+```{=html}
+<ol class="timeline" aria-label="Formation et fonction actuelle">
+  <li><span class="when">2007</span><h3>B.S. en économie</h3><p>Option études quantitatives, <em>Magna Cum Laude</em>, Université d'État de l'Oklahoma</p></li>
+  <li><span class="when">2009</span><h3>M.S. en économie</h3><p>Mineure en statistique, Université d'État de l'Oklahoma</p></li>
+  <li><span class="when">2011</span><h3>Doctorat (Ph.D.) en économie</h3><p>Université d'État de l'Oklahoma</p></li>
+  <li class="now"><span class="when">Aujourd'hui</span><h3>Professeur et fondateur de laboratoire</h3><p>Université d'Al Ain, campus d'Abou Dabi, et BRASS Digital Lab</p></li>
+</ol>
+```
+
+::: {.bio}
 Ibrahim Niankara est professeur d'économie appliquée et d'innovation numérique à la [Faculté de gestion (College of Business)](https://business.aau.ac.ae/){.external target="_blank"} de l'[Université d'Al Ain](https://aau.ac.ae/){.external target="_blank"} (campus d'Abou Dabi), aux Émirats arabes unis. Il est le fondateur et le directeur du [**BRASS Digital Lab**](https://brassbe1982-bdlweb.share.connect.posit.cloud/){.external target="_blank"}, un laboratoire de recherche pionnier en innovation numérique et en solutions technologiques, spécialisé dans la conception, le développement et le déploiement de systèmes numériques intelligents pour les institutions publiques, les entreprises privées et les organisations de développement.
 
 Il a publié dans des revues internationales à comité de lecture reconnues, dont le *Journal of Open Innovation: Technology, Market, and Complexity*, la *Global Business and Economics Review*, *Human Behavior and Emerging Technologies*, l'*International Journal of Finance & Economics*, l'*African Journal of Science, Technology, Innovation and Development*, *Scientific African* et *Global Ecology and Conservation*.
 
 Le professeur Niankara est titulaire d'un **doctorat (Ph.D.) en économie** de l'[Université d'État de l'Oklahoma](https://business.okstate.edu/departments_programs/economics){.external target="_blank"} (2011), où il a également obtenu un M.S. en économie avec une mineure en statistique (2009) et un B.S. en économie, option études quantitatives, *Magna Cum Laude* (2007). Il a auparavant exercé à l'University of Illinois College of Medicine at Peoria, à l'University of Houston-Downtown et à l'Université Aube Nouvelle (Burkina Faso).
 :::
+::::
+:::::
+
+::::: {.band .band-contact}
+:::: {.wrap}
+::: {}
+## Contact
+
+Département de finance et banque, Faculté de gestion (College of Business), Université d'Al Ain, campus d'Abou Dabi.
+
+::: {.contact-lines}
+[Université]{.key} <Ibrahim.niankara@aau.ac.ae>
+
+[BRASS Digital Lab]{.key} <brassbe1982@gmail.com>
+:::
+:::
+
+```{=html}
+<div class="actions">
+  <a class="btn btn-gold" href="contact.qmd">Toutes les coordonnées</a>
+  <a class="btn btn-ghost" href="https://brassbe1982-bdlweb.share.connect.posit.cloud/" target="_blank" rel="noopener">Visiter le laboratoire</a>
+</div>
+```
 ::::
 :::::

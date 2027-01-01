@@ -6,7 +6,7 @@ listing:
     contents: publications.yml
     type: custom
     page-size: 100
-    categories: numbered
+    categories: false
     template: pub-listing.ejs
     include:
       section: "Selected Work"
@@ -14,11 +14,12 @@ listing:
     contents: publications.yml
     type: custom
     page-size: 100
-    categories: numbered
+    categories: false
     template: pub-listing.ejs
     include:
       section: "Peer-reviewed Journal Paper"
 css: pub-listing.css
+include-after-body: html/pub-filter.html
 filters: [files/scripts/remove-stray-divfence.lua]
 ---
 
@@ -30,7 +31,26 @@ filters: [files/scripts/remove-stray-divfence.lua]
 
 Note: \* corresponding author
 
----
+```{=html}
+<div class="pub-tools" data-count="{n} of {t} entries" hidden>
+  <div class="pub-search"><i class="bi bi-search" aria-hidden="true"></i><input type="search" class="form-control" id="pub-q" placeholder="Search by title, co-author, journal or year" aria-label="Search by title, co-author, journal or year" autocomplete="off"></div>
+  <div class="pub-topics" role="group" aria-label="Journal papers by topic">
+    <span>Journal papers by topic</span>
+    <button type="button" data-topic="" aria-pressed="true">All</button>
+    <button type="button" data-topic="health-economics" aria-pressed="false">Health economics</button>
+    <button type="button" data-topic="africa" aria-pressed="false">Africa</button>
+    <button type="button" data-topic="digital-finance" aria-pressed="false">Digital finance</button>
+    <button type="button" data-topic="financial-inclusion" aria-pressed="false">Financial inclusion</button>
+    <button type="button" data-topic="environment" aria-pressed="false">Environment</button>
+    <button type="button" data-topic="youth" aria-pressed="false">Youth</button>
+    <button type="button" data-topic="open-innovation" aria-pressed="false">Open innovation</button>
+    <button type="button" data-topic="labor" aria-pressed="false">Labor</button>
+    <button type="button" data-topic="spatial-econometrics" aria-pressed="false">Spatial econometrics</button>
+  </div>
+  <p class="pub-count" role="status"></p>
+  <p class="pub-none" hidden>No entry matches. Try another word or topic.</p>
+</div>
+```
 
 ## Selected Recent Work
 

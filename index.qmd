@@ -68,7 +68,7 @@ listing:
     <svg viewBox="0 0 560 250" role="img" aria-label="Sketch of the Token Kuznets Curve: inequality rises and then falls as AI-token intensity grows">
       <path d="M70 28V205H520" fill="none" stroke="currentColor" stroke-width="1.5"/>
       <path d="M78 196C190 190 200 62 290 62S400 186 508 192V204H78Z" fill="currentColor" opacity=".09"/>
-      <path d="M78 196C190 190 200 62 290 62S400 186 508 192" fill="none" stroke="#E0A526" stroke-width="4" stroke-linecap="round"/>
+      <path class="draw" pathLength="1" d="M78 196C190 190 200 62 290 62S400 186 508 192" fill="none" stroke="#E0A526" stroke-width="4" stroke-linecap="round"/>
       <circle cx="290" cy="62" r="6" fill="#E0A526"/>
       <text x="290" y="40" text-anchor="middle" fill="currentColor" font-weight="650">Token Kuznets Curve</text>
       <text x="520" y="230" text-anchor="end" fill="currentColor">AI-token intensity</text>
@@ -132,34 +132,63 @@ listing:
 ::::
 
 ```{=html}
-<section class="band band-sunken"><div class="wrap split">
-  <div>
-    <h2>Platforms in use</h2>
-    <p class="intro">Live interactive platforms for teaching, research, community engagement and commercialization, each built in R Shiny.</p>
-    <p class="more"><a href="sample-platforms.qmd">Open the platform portfolio</a></p>
-  </div>
-  <ul class="rows">
-      <li><span class="key">Teaching</span><strong><a href="https://brassbe1982-statisticsforbusiness.share.connect.posit.cloud/" target="_blank" rel="noopener">Statistics for Business Decision Making</a></strong></li>
-      <li><span class="key">Research</span><strong><a href="https://brassbe1982-econstrategydba.share.connect.posit.cloud/" target="_blank" rel="noopener">Advanced Economics of Strategy</a></strong></li>
-      <li><span class="key">Community</span><strong><a href="https://brassbe1982-cepauae.share.connect.posit.cloud/" target="_blank" rel="noopener">UAE CEPA Analysis Platform</a></strong></li>
-      <li><span class="key">Community</span><strong><a href="https://brassbe1982-clinique-aminat.share.connect.posit.cloud/" target="_blank" rel="noopener">Clinique Aminat Integrated Management System (CAIMS)</a></strong></li>
-      <li><span class="key">Commercial</span><strong><a href="https://brassbe1982.shinyapps.io/BRASS-DIGITAL-LAB-AUD-OBF-VERS9/" target="_blank" rel="noopener">AUD OBF Platform</a></strong></li>
-      <li><span class="key">Commercial</span><strong><a href="https://brassbe1982.shinyapps.io/BRASS-DIGITAL-LAB-MoHESR-CAA-OBF-V01/" target="_blank" rel="noopener">MoHESR–CAA OBF Platform</a></strong></li>
+<section class="band band-sunken"><div class="wrap">
+  <h2>Platforms in use</h2>
+  <p class="intro">Live interactive platforms for teaching, research, community engagement and commercialization, each built in R Shiny.</p>
+  <ul class="tiles">
+    <li><a href="https://brassbe1982-statisticsforbusiness.share.connect.posit.cloud/" target="_blank" rel="noopener"><i class="bi bi-bar-chart-line" aria-hidden="true"></i><span class="key">Teaching</span><strong>Statistics for Business Decision Making</strong><i class="go bi bi-arrow-up-right" aria-hidden="true"></i></a></li>
+    <li><a href="https://brassbe1982-econstrategydba.share.connect.posit.cloud/" target="_blank" rel="noopener"><i class="bi bi-graph-up" aria-hidden="true"></i><span class="key">Research</span><strong>Advanced Economics of Strategy</strong><i class="go bi bi-arrow-up-right" aria-hidden="true"></i></a></li>
+    <li class="wide"><a href="https://brassbe1982-cepauae.share.connect.posit.cloud/" target="_blank" rel="noopener"><i class="bi bi-globe-europe-africa" aria-hidden="true"></i><span class="key">Community</span><strong>UAE CEPA Analysis Platform</strong><i class="go bi bi-arrow-up-right" aria-hidden="true"></i></a></li>
+    <li class="wide"><a href="https://brassbe1982-clinique-aminat.share.connect.posit.cloud/" target="_blank" rel="noopener"><i class="bi bi-hospital" aria-hidden="true"></i><span class="key">Community</span><strong>Clinique Aminat Integrated Management System (CAIMS)</strong><i class="go bi bi-arrow-up-right" aria-hidden="true"></i></a></li>
+    <li><a href="https://brassbe1982.shinyapps.io/BRASS-DIGITAL-LAB-AUD-OBF-VERS9/" target="_blank" rel="noopener"><i class="bi bi-mortarboard" aria-hidden="true"></i><span class="key">Commercial</span><strong>AUD OBF Platform</strong><i class="go bi bi-arrow-up-right" aria-hidden="true"></i></a></li>
+    <li><a href="https://brassbe1982.shinyapps.io/BRASS-DIGITAL-LAB-MoHESR-CAA-OBF-V01/" target="_blank" rel="noopener"><i class="bi bi-bank" aria-hidden="true"></i><span class="key">Commercial</span><strong>MoHESR–CAA OBF Platform</strong><i class="go bi bi-arrow-up-right" aria-hidden="true"></i></a></li>
   </ul>
+  <p class="more"><a href="sample-platforms.qmd">Open the platform portfolio</a></p>
 </div></section>
 ```
 
 ::::: {.band}
-:::: {.wrap .split}
-::: {}
+:::: {.wrap}
 ## Background
-:::
-::: {}
+
+```{=html}
+<ol class="timeline" aria-label="Education and current position">
+  <li><span class="when">2007</span><h3>B.S. in Economics</h3><p>Quantitative Studies option, <em>Magna Cum Laude</em>, Oklahoma State University</p></li>
+  <li><span class="when">2009</span><h3>M.S. in Economics</h3><p>Graduate Minor in Statistics, Oklahoma State University</p></li>
+  <li><span class="when">2011</span><h3>Ph.D. in Economics</h3><p>Oklahoma State University</p></li>
+  <li class="now"><span class="when">Today</span><h3>Professor and lab founder</h3><p>Al Ain University, Abu Dhabi Campus, and BRASS Digital Lab</p></li>
+</ol>
+```
+
+::: {.bio}
 Ibrahim Niankara is a Professor of Applied Economics and Digital Innovation at the [College of Business](https://business.aau.ac.ae/){.external target="_blank"}, [Al Ain University](https://aau.ac.ae/){.external target="_blank"} (Abu Dhabi Campus), UAE. He is the founder and director of the [**BRASS Digital Lab**](https://brassbe1982-bdlweb.share.connect.posit.cloud/){.external target="_blank"} — a pioneering digital innovation and technology solutions research lab that specializes in the design, development and deployment of intelligent digital systems for public institutions, private enterprises and development organizations.
 
 He has published in internationally recognized peer-reviewed journals including the *Journal of Open Innovation: Technology, Market, and Complexity*; the *Global Business and Economics Review*; *Human Behavior and Emerging Technologies*; the *International Journal of Finance & Economics*; the *African Journal of Science, Technology, Innovation and Development*; *Scientific African*; and *Global Ecology and Conservation*.
 
 Prof. Niankara received his **Ph.D. in Economics** from [Oklahoma State University](https://business.okstate.edu/departments_programs/economics){.external target="_blank"} (2011), where he also earned an M.S. in Economics with a Graduate Minor in Statistics (2009) and a B.S. in Economics — Quantitative Studies option, *Magna Cum Laude* (2007). He previously held positions at the University of Illinois College of Medicine at Peoria, the University of Houston Downtown, and Université Aube Nouvelle (Burkina Faso).
 :::
+::::
+:::::
+
+::::: {.band .band-contact}
+:::: {.wrap}
+::: {}
+## Contact
+
+Finance & Banking Department, College of Business, Al Ain University, Abu Dhabi Campus.
+
+::: {.contact-lines}
+[University]{.key} <Ibrahim.niankara@aau.ac.ae>
+
+[BRASS Digital Lab]{.key} <brassbe1982@gmail.com>
+:::
+:::
+
+```{=html}
+<div class="actions">
+  <a class="btn btn-gold" href="contact.qmd">All contact details</a>
+  <a class="btn btn-ghost" href="https://brassbe1982-bdlweb.share.connect.posit.cloud/" target="_blank" rel="noopener">Visit the lab</a>
+</div>
+```
 ::::
 :::::
