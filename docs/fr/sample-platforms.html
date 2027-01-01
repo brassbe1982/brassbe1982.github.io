@@ -505,44 +505,61 @@ https://badge.dimensions.ai/
 
 
 <style>
-/* Platforms page: collapsible cards, on the theme's tokens */
-.sp-wrap { max-width: 1180px; margin: 0 auto; padding-bottom: 3rem; }
-.sp-section-heading { display: flex; align-items: baseline; gap: .8rem; font-size: 1.75rem; margin: 3rem 0 .5rem; padding: 0; border: 0; }
+/* Platforms page: one colour per category (teaching and research, community, commercial) */
+.sp-wrap { --teach: #6c3483; --teach-l: #f5eef8; --teach-b: #d7bde2; --eng: #1e7e46; --eng-l: #eafaf1; --eng-b: #a9dfbf; --com: #b9411c; --com-l: #fdf2ed; --com-b: #f0b27a;
+  --live: #1e8449; --on: #fff; max-width: 1180px; margin: 0 auto; padding-bottom: 3rem; }
+body.quarto-dark .sp-wrap { --teach: #cfa6e2; --teach-l: #2b1f33; --teach-b: #5c4070; --eng: #7fd0a0; --eng-l: #16291e; --eng-b: #2f6446; --com: #f2a07f; --com-l: #33201a; --com-b: #7d4630; --live: #7fd0a0; --on: #14181d; }
+.sp-teach { --accent: var(--teach); --accent-l: var(--teach-l); --accent-b: var(--teach-b); }
+.sp-eng { --accent: var(--eng); --accent-l: var(--eng-l); --accent-b: var(--eng-b); }
+.sp-com { --accent: var(--com); --accent-l: var(--com-l); --accent-b: var(--com-b); }
+body:not(.quarto-dark) { background: #f0f4f9; }
 .sp-wrap > p:empty { display: none; }
-.sp-wrap > .sp-section-heading:first-of-type { margin-top: .5rem; }
-.sp-section-count { font: 500 .95rem var(--bs-body-font-family); color: var(--bs-secondary-color); letter-spacing: 0; }
-.sp-section-sub { color: var(--bs-secondary-color); max-width: 75ch; margin-bottom: 1.25rem; }
-.sp-sub-label { display: block; font-weight: 600; margin: 1.5rem 0 .6rem; }
-.sp-details { border: 1px solid var(--bs-border-color); border-radius: var(--bs-border-radius-xl); background: var(--bslib-surface-raised); margin-bottom: .9rem; overflow: hidden; }
-.sp-details[open] { box-shadow: var(--bslib-elevation-2); }
-.sp-summary { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 1.15rem 1.4rem; cursor: pointer; list-style: none; }
+.sp-pills { display: flex; flex-wrap: wrap; gap: .65rem; margin: 0 0 .5rem; }
+.sp-pill { padding: .5rem 1.15rem; border-radius: 999px; background: var(--accent); color: var(--on) !important; font-size: .95rem; font-weight: 700; text-decoration: none !important; }
+.sp-pill:hover { opacity: .88; }
+.sp-section-heading { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem .8rem; margin: 2.75rem 0 .8rem; padding: .2rem 0 .2rem .9rem; border: 0; border-left: 5px solid var(--accent); color: var(--accent); font: 800 1.45rem/1.3 var(--bs-body-font-family); scroll-margin-top: 6rem; }
+.sp-section-count { padding: .15rem .7rem; border-radius: 999px; background: var(--accent); color: var(--on); font-size: .82rem; font-weight: 700; letter-spacing: .02em; }
+.sp-section-sub { max-width: 80ch; margin: 0 0 1.25rem; padding-left: calc(.9rem + 5px); color: var(--bs-secondary-color); }
+.sp-sub-label { display: block; margin: 1.5rem 0 .65rem; padding-left: .65rem; border-left: 3px solid var(--accent); color: var(--accent); font-size: .85rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }
+.sp-details { margin-bottom: .8rem; border: 1.5px solid var(--accent-b); border-radius: 12px; background: var(--bslib-surface-raised); box-shadow: 0 2px 10px rgba(0,0,0,.06); overflow: hidden; transition: box-shadow .2s, border-color .2s; }
+.sp-details[open] { border-color: var(--accent); box-shadow: 0 6px 28px rgba(0,0,0,.12); }
+.sp-summary { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 1.05rem 1.4rem; cursor: pointer; list-style: none; transition: background .15s; }
 .sp-summary::-webkit-details-marker { display: none; }
-.sp-summary:hover { background: var(--bs-primary-bg-subtle); }
-.sp-summary-left { display: flex; align-items: center; gap: 1.1rem; min-width: 0; }
-.sp-icon-wrap { flex: none; width: 2.9rem; height: 2.9rem; display: grid; place-items: center; border-radius: var(--bslib-radius-lg); background: var(--navy); color: var(--gold-soft); font-size: 1.3rem; }
-.sp-kicker-sm { display: block; font-size: .9rem; color: var(--bs-secondary-color); }
-.sp-platform-name { display: block; font: 600 1.25rem/1.3 var(--serif); color: var(--bs-emphasis-color); }
-.sp-platform-meta { display: flex; flex-wrap: wrap; gap: .2rem .9rem; margin-top: .25rem; font-size: .9rem; color: var(--bs-secondary-color); }
-.sp-badge-cat { display: none; }
-.sp-badge-live { color: var(--bslib-success-text); font-weight: 600; }
-.sp-summary-right { display: flex; align-items: center; gap: .9rem; flex: none; }
-.sp-open-btn { display: inline-block; padding: .5rem 1.1rem; border-radius: 999px; background: var(--bs-link-color); color: var(--bs-body-bg) !important; font-weight: 600; font-size: .95rem; text-decoration: none !important; white-space: nowrap; }
-.sp-open-btn:hover { background: var(--bs-link-hover-color); }
-.sp-chevron { color: var(--bs-secondary-color); transition: transform .2s; }
+.sp-summary:hover, .sp-details[open] > .sp-summary { background: var(--accent-l); }
+.sp-details[open] > .sp-summary { border-bottom: 1.5px solid var(--accent-b); }
+.sp-summary-left { display: flex; align-items: center; gap: 1rem; min-width: 0; }
+.sp-icon-wrap { flex: none; display: grid; place-items: center; width: 2.9rem; height: 2.9rem; border-radius: 10px; background: var(--accent); font-size: 1.35rem; box-shadow: 0 2px 8px rgba(0,0,0,.15); }
+.sp-kicker-sm { display: block; color: var(--accent); font-size: .78rem; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; }
+.sp-platform-name { display: block; color: var(--bs-emphasis-color); font-size: 1.15rem; font-weight: 700; line-height: 1.35; }
+.sp-platform-meta { display: flex; flex-wrap: wrap; gap: .3rem .4rem; margin-top: .35rem; }
+.sp-badge { padding: .12rem .65rem; border-radius: 999px; background: var(--accent-l); color: var(--accent); font-size: .8rem; font-weight: 700; }
+.sp-badge-cat { background: var(--accent); color: var(--on); }
+.sp-badge-stack { background: var(--bs-secondary-bg); color: var(--bs-secondary-color); }
+.sp-badge-live { background: var(--live); color: var(--on); }
+.sp-summary-right { display: flex; align-items: center; gap: .8rem; flex: none; }
+.sp-open-btn { display: inline-block; padding: .5rem 1rem; border-radius: 8px; background: var(--accent); color: var(--on) !important; font-size: .92rem; font-weight: 700; text-decoration: none !important; white-space: nowrap; transition: opacity .18s; }
+.sp-open-btn:hover { opacity: .88; }
+.sp-chevron { color: var(--accent); transition: transform .2s; }
 .sp-details[open] .sp-chevron { transform: rotate(180deg); }
-.sp-desc { padding: 1.3rem 1.4rem; margin: 0; max-width: 85ch; border-top: 1px solid var(--bs-border-color); }
-.sp-toolbar-inner { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .6rem; padding: .7rem 1.4rem; background: var(--bslib-surface-sunken); border-block: 1px solid var(--bs-border-color); }
-.sp-toolbar-title { font-weight: 600; }
+.sp-desc { margin: 0; padding: 1.3rem 1.4rem; max-width: 90ch; }
+.sp-desc em { color: var(--accent); }
+.sp-toolbar-inner { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .6rem; padding: .7rem 1.4rem; background: var(--accent-l); border-block: 1px solid var(--accent-b); }
+.sp-toolbar-title { color: var(--accent); font-weight: 600; }
 .sp-frame { display: block; width: 100%; height: 780px; border: 0; background: #fff; }
 .sp-noscript { padding: 2rem; text-align: center; }
-@media (max-width: 640px) { .sp-summary { flex-wrap: wrap; padding: 1rem; } .sp-summary-left { align-items: flex-start; } .sp-summary-right { margin-left: 4rem; } .sp-frame { height: 600px; } .sp-platform-name { overflow-wrap: anywhere; } }
+@media (max-width: 640px) { .sp-summary { flex-wrap: wrap; padding: 1rem; } .sp-summary-left { align-items: flex-start; } .sp-summary-right { margin-left: 3.9rem; } .sp-frame { height: 600px; } .sp-section-heading { font-size: 1.15rem; } .sp-platform-name { overflow-wrap: anywhere; } }
 </style>
 <div class="sp-wrap">
+<div class="sp-pills">
+  <a class="sp-pill sp-teach" href="#teach"><span aria-hidden="true">🎓</span> Enseignement et recherche</a>
+  <a class="sp-pill sp-eng" href="#eng"><span aria-hidden="true">🌍</span> Engagement communautaire</a>
+  <a class="sp-pill sp-com" href="#com"><span aria-hidden="true">🚀</span> Valorisation commerciale</a>
+</div>
 <!-- ════════════════════════════════════════════════════════
      SECTION 1 — TEACHING & RESEARCH
 ════════════════════════════════════════════════════════ -->
-<h2 class="sp-section-heading anchored">
-  Enseignement et recherche
+<h2 class="sp-section-heading sp-teach anchored" id="teach">
+  <span aria-hidden="true">🎓</span> Enseignement et recherche
   <span class="sp-section-count">1 plateforme</span>
 </h2>
 <p class="sp-section-sub">
@@ -551,10 +568,10 @@ https://badge.dimensions.ai/
   qui associe modélisation économétrique avancée et exploration interactive des données.
 </p>
 
-<details class="sp-details" id="res-01">
+<details class="sp-details sp-teach" id="res-01">
   <summary class="sp-summary">
     <div class="sp-summary-left">
-      <div class="sp-icon-wrap"><i class="bi bi-graph-up" aria-hidden="true"></i></div>
+      <div class="sp-icon-wrap" aria-hidden="true">🔬</div>
       <div class="sp-summary-text">
         <span class="sp-kicker-sm">Plateforme d'enseignement et de recherche &nbsp;·&nbsp; DBA / doctorat</span>
         <strong class="sp-platform-name">Advanced Economics of Strategy</strong>
@@ -598,8 +615,8 @@ https://badge.dimensions.ai/
 <!-- ════════════════════════════════════════════════════════
      SECTION 2 — COMMUNITY ENGAGEMENT
 ════════════════════════════════════════════════════════ -->
-<h2 class="sp-section-heading anchored">
-  Engagement communautaire
+<h2 class="sp-section-heading sp-eng anchored" id="eng">
+  <span aria-hidden="true">🌍</span> Engagement communautaire
   <span class="sp-section-count">2 plateformes</span>
 </h2>
 <p class="sp-section-sub">
@@ -609,10 +626,10 @@ https://badge.dimensions.ai/
   qui disposent d'un système de gestion entièrement numérisé, fondé sur les meilleures pratiques internationales.
 </p>
 
-<details class="sp-details" id="eng-01">
+<details class="sp-details sp-eng" id="eng-01">
   <summary class="sp-summary">
     <div class="sp-summary-left">
-      <div class="sp-icon-wrap"><i class="bi bi-globe-europe-africa" aria-hidden="true"></i></div>
+      <div class="sp-icon-wrap" aria-hidden="true">🌍</div>
       <div class="sp-summary-text">
         <span class="sp-kicker-sm">Engagement communautaire &nbsp;·&nbsp; Analyse de politique commerciale</span>
         <strong class="sp-platform-name">Plateforme d'analyse des CEPA des Émirats</strong>
@@ -656,10 +673,10 @@ https://badge.dimensions.ai/
 </details>
 
 <!-- Card 2: CAIMS ─────────────────────────────────────────────────────── -->
-<details class="sp-details" id="eng-02">
+<details class="sp-details sp-eng" id="eng-02">
   <summary class="sp-summary">
     <div class="sp-summary-left">
-      <div class="sp-icon-wrap"><i class="bi bi-hospital" aria-hidden="true"></i></div>
+      <div class="sp-icon-wrap" aria-hidden="true">🏥</div>
       <div class="sp-summary-text">
         <span class="sp-kicker-sm">Engagement communautaire &nbsp;·&nbsp; Santé internationale &nbsp;·&nbsp; Burkina Faso</span>
         <strong class="sp-platform-name">Système de gestion intégré de la Clinique Aminat (CAIMS)</strong>
@@ -707,8 +724,8 @@ https://badge.dimensions.ai/
 <!-- ════════════════════════════════════════════════════════
      SECTION 3 — COMMERCIALISATION
 ════════════════════════════════════════════════════════ -->
-<h2 class="sp-section-heading anchored">
-  Valorisation commerciale
+<h2 class="sp-section-heading sp-com anchored" id="com">
+  <span aria-hidden="true">🚀</span> Valorisation commerciale
   <span class="sp-section-count">2 plateformes</span>
 </h2>
 <p class="sp-section-sub">
@@ -719,12 +736,12 @@ https://badge.dimensions.ai/
 </p>
 
 <!-- Sub-label: institutional platform -->
-<span class="sp-sub-label">Plateforme d'établissement</span>
+<span class="sp-sub-label sp-com">Plateforme d'établissement</span>
 
-<details class="sp-details" id="com-01">
+<details class="sp-details sp-com" id="com-01">
   <summary class="sp-summary">
     <div class="sp-summary-left">
-      <div class="sp-icon-wrap"><i class="bi bi-mortarboard" aria-hidden="true"></i></div>
+      <div class="sp-icon-wrap" aria-hidden="true">🎓</div>
       <div class="sp-summary-text">
         <span class="sp-kicker-sm">Plateforme d'établissement &nbsp;·&nbsp; Évaluation fondée sur les résultats · American University in Dubai</span>
         <strong class="sp-platform-name">Plateforme OBF de l'AUD</strong>
@@ -769,12 +786,12 @@ https://badge.dimensions.ai/
 </details>
 
 <!-- Sub-label: sector-wide platform -->
-<span class="sp-sub-label">Plateforme sectorielle</span>
+<span class="sp-sub-label sp-com">Plateforme sectorielle</span>
 
-<details class="sp-details" id="com-02">
+<details class="sp-details sp-com" id="com-02">
   <summary class="sp-summary">
     <div class="sp-summary-left">
-      <div class="sp-icon-wrap"><i class="bi bi-bank" aria-hidden="true"></i></div>
+      <div class="sp-icon-wrap" aria-hidden="true">🏛️</div>
       <div class="sp-summary-text">
         <span class="sp-kicker-sm">Plateforme sectorielle &nbsp;·&nbsp; MoHESR et CAA, Émirats arabes unis</span>
         <strong class="sp-platform-name">Plateforme OBF MoHESR–CAA</strong>
