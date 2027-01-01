@@ -47,91 +47,16 @@ toc: false
 ```
 
 <!-- ════════════════════════════════════════════════════════
-     SECTION 1 — TEACHING
+     SECTION 1 — TEACHING & RESEARCH
 ════════════════════════════════════════════════════════ -->
 
 ```{=html}
 <h2 class="sp-section-heading">
-  Enseignement
+  Enseignement et recherche
   <span class="sp-section-count">1 plateforme</span>
 </h2>
 <p class="sp-section-sub">
-  Plateforme d'apprentissage interactive conçue pour l'enseignement en licence,
-  qui relie la théorie statistique à la décision concrète en gestion par
-  l'exploration et la visualisation pratiques des données.
-</p>
-
-<details class="sp-details" id="teach-01">
-  <summary class="sp-summary">
-    <div class="sp-summary-left">
-      <div class="sp-icon-wrap"><i class="bi bi-bar-chart-line" aria-hidden="true"></i></div>
-      <div class="sp-summary-text">
-        <span class="sp-kicker-sm">Plateforme d'enseignement &nbsp;·&nbsp; Licence</span>
-        <strong class="sp-platform-name">Statistics for Business Decision Making</strong>
-        <span class="sp-platform-meta">
-          <span class="sp-badge sp-badge-cat">Enseignement</span>
-          <span class="sp-badge sp-badge-stack">R Shiny &nbsp;·&nbsp; Posit Cloud</span>
-          <span class="sp-badge sp-badge-live">En ligne</span>
-        </span>
-      </div>
-    </div>
-    <div class="sp-summary-right">
-      <a class="sp-open-btn"
-         href="https://brassbe1982-statisticsforbusiness.share.connect.posit.cloud/"
-         target="_blank" rel="noopener noreferrer"
-         onclick="event.stopPropagation()">Ouvrir</a>
-      <i class="sp-chevron bi bi-chevron-down" aria-hidden="true"></i>
-    </div>
-  </summary>
-  <div class="sp-body">
-    <p class="sp-desc">
-      Une plateforme d'enseignement interactive développée pour le cours de licence
-      <em>Statistics for Business Decision Making</em> (statistique pour la décision en gestion).
-      Elle couvre la statistique descriptive, les lois de probabilité, les tests d'hypothèses,
-      la régression et la visualisation de données, le tout appliqué à de véritables
-      données d'entreprise. Les étudiants explorent les notions de manière dynamique et lancent
-      leurs analyses dans le navigateur, sans installer de logiciel.
-    </p>
-    <div class="sp-toolbar-inner">
-      <span class="sp-toolbar-title">Statistics for Business Decision Making — plateforme d'enseignement</span>
-      <a class="sp-open-btn"
-         href="https://brassbe1982-statisticsforbusiness.share.connect.posit.cloud/"
-         target="_blank" rel="noopener noreferrer">Ouvrir dans un nouvel onglet</a>
-    </div>
-    <div class="sp-embed-wrap">
-      <iframe
-        class="sp-frame"
-        data-src="https://brassbe1982-statisticsforbusiness.share.connect.posit.cloud/"
-        src=""
-        title="Statistics for Business Decision Making — plateforme d'enseignement"
-        loading="lazy"
-        referrerpolicy="strict-origin-when-cross-origin"
-        allow="fullscreen; clipboard-read; clipboard-write"
-        sandbox="allow-scripts allow-same-origin allow-forms allow-downloads allow-popups allow-modals allow-top-navigation-by-user-activation">
-      </iframe>
-      <noscript>
-        <div class="sp-noscript">
-          JavaScript est nécessaire pour charger la plateforme intégrée.
-          <a href="https://brassbe1982-statisticsforbusiness.share.connect.posit.cloud/"
-             target="_blank" rel="noopener noreferrer">Ouvrir directement</a>.
-        </div>
-      </noscript>
-    </div>
-  </div>
-</details>
-```
-
-<!-- ════════════════════════════════════════════════════════
-     SECTION 2 — RESEARCH
-════════════════════════════════════════════════════════ -->
-
-```{=html}
-<h2 class="sp-section-heading">
-  Recherche
-  <span class="sp-section-count">1 plateforme</span>
-</h2>
-<p class="sp-section-sub">
-  Plateforme d'analyse de niveau recherche au service des travaux doctoraux sur
+  Plateforme d'analyse de niveau recherche au service de l'enseignement et des travaux doctoraux sur
   la stratégie concurrentielle, l'organisation industrielle et l'économie du comportement des entreprises,
   qui associe modélisation économétrique avancée et exploration interactive des données.
 </p>
@@ -141,10 +66,10 @@ toc: false
     <div class="sp-summary-left">
       <div class="sp-icon-wrap"><i class="bi bi-graph-up" aria-hidden="true"></i></div>
       <div class="sp-summary-text">
-        <span class="sp-kicker-sm">Plateforme de recherche &nbsp;·&nbsp; DBA / doctorat</span>
+        <span class="sp-kicker-sm">Plateforme d'enseignement et de recherche &nbsp;·&nbsp; DBA / doctorat</span>
         <strong class="sp-platform-name">Advanced Economics of Strategy</strong>
         <span class="sp-platform-meta">
-          <span class="sp-badge sp-badge-cat">Recherche</span>
+          <span class="sp-badge sp-badge-cat">Enseignement et recherche</span>
           <span class="sp-badge sp-badge-stack">R Shiny &nbsp;·&nbsp; Posit Cloud</span>
           <span class="sp-badge sp-badge-live">En ligne</span>
         </span>
@@ -168,7 +93,7 @@ toc: false
       évaluées par les pairs, pour une analyse stratégique empirique rigoureuse de niveau doctoral.
     </p>
     <div class="sp-toolbar-inner">
-      <span class="sp-toolbar-title">Advanced Economics of Strategy — plateforme de recherche</span>
+      <span class="sp-toolbar-title">Advanced Economics of Strategy — plateforme d'enseignement et de recherche</span>
       <a class="sp-open-btn"
          href="https://brassbe1982-econstrategydba.share.connect.posit.cloud/"
          target="_blank" rel="noopener noreferrer">Ouvrir dans un nouvel onglet</a>
@@ -178,7 +103,7 @@ toc: false
         class="sp-frame"
         data-src="https://brassbe1982-econstrategydba.share.connect.posit.cloud/"
         src=""
-        title="Advanced Economics of Strategy — plateforme de recherche (DBA)"
+        title="Advanced Economics of Strategy — plateforme d'enseignement et de recherche (DBA)"
         loading="lazy"
         referrerpolicy="strict-origin-when-cross-origin"
         allow="fullscreen; clipboard-read; clipboard-write"
@@ -197,7 +122,7 @@ toc: false
 ```
 
 <!-- ════════════════════════════════════════════════════════
-     SECTION 3 — COMMUNITY ENGAGEMENT
+     SECTION 2 — COMMUNITY ENGAGEMENT
 ════════════════════════════════════════════════════════ -->
 
 ```{=html}
@@ -338,7 +263,7 @@ toc: false
 ```
 
 <!-- ════════════════════════════════════════════════════════
-     SECTION 4 — COMMERCIALISATION
+     SECTION 3 — COMMERCIALISATION
 ════════════════════════════════════════════════════════ -->
 
 ```{=html}
