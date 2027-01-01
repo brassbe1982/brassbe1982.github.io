@@ -1,7 +1,6 @@
 ---
 title: "Now"
 subtitle: "What I'm working on"
-title-block-banner: false
 ---
 
 ## BRASS Digital Lab
@@ -10,7 +9,7 @@ I am the founder and director of the [**BRASS Digital Lab**](https://brassbe1982
 
 Its work ranges from analytics and decision-support platforms to integrated management systems, in education, health, trade policy and research. A selection is shown on the [Sample Platforms](sample-platforms.qmd) page.
 
-[📁 View Portfolio](https://brassbe1982-bdlweb.share.connect.posit.cloud/portfolio/index.html){.external target="_blank"} &nbsp; | &nbsp; [📋 About the Lab](https://brassbe1982-bdlweb.share.connect.posit.cloud/about.html){.external target="_blank"}
+[View Portfolio](https://brassbe1982-bdlweb.share.connect.posit.cloud/portfolio/index.html){.external target="_blank"} &nbsp; | &nbsp; [About the Lab](https://brassbe1982-bdlweb.share.connect.posit.cloud/about.html){.external target="_blank"}
 
 ---
 

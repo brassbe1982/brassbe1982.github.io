@@ -3,7 +3,7 @@ title: "Inclusion financière formelle et services financiers mobiles chez les f
 description: "Nouvel article dans Human Behavior and Emerging Technologies sur le lien endogène entre l'accès aux télécommunications mobiles et intelligentes et l'usage des services financiers mobiles par les femmes au Burkina Faso après la COVID-19."
 date: 2025-01-01
 categories: [article, inclusion-financière, afrique, fintech]
-image: ../../files/images/fintech-africa.svg
+image: ../../files/images/covers/fintech-africa.svg
 ---
 
 ## Résumé

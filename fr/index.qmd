@@ -1,177 +1,165 @@
 ---
-title: "Ibrahim Niankara, PhD"
-subtitle: |
-  Professeur d'économie appliquée et d'innovation numérique \
-  Département de finance et banque · Faculté de gestion (College of Business) \
-  Université d'Al Ain (campus d'Abou Dabi) \
-  Courriel : Ibrahim.niankara@aau.ac.ae
+pagetitle: "Ibrahim Niankara, PhD"
 description-meta: "Ibrahim Niankara est professeur d'économie appliquée et d'innovation numérique à la Faculté de gestion de l'Université d'Al Ain (Émirats arabes unis). Fondateur du BRASS Digital Lab, laboratoire de recherche en innovation numérique et en solutions technologiques. Recherche : économie de l'inférence, économie de l'innovation agentique, économétrie appliquée, finance numérique, inclusion financière."
 image: "files/profile/Ibrahim-niankara-Profile-Image.jpg"
-title-block-banner: "#1A3A5C"
+page-layout: custom
 page-navigation: false
 toc: false
-page-layout: full
-css: index-grids.css
-format:
-  html:
-    quarto-template-params:
-      banner-header-class: "home"
-about:
-  id: hero-heading
-  template: trestles
-  image-width: 80%
-  links:
-    - text: "BRASS Digital Lab"
-      href: https://brassbe1982-bdlweb.share.connect.posit.cloud/
-      target: _blank
-    - text: "Recherche du laboratoire"
-      href: https://brassbe1982-bdlweb.share.connect.posit.cloud/research/index.html
-      target: _blank
-    - text: "Cours : inférence en IA"
-      href: https://brassbe1982.github.io/ai-inference-course/fr/
-      target: _blank
-    - text: "Cours : économétrie des panels"
-      href: https://brassbe1982.github.io/panelai-course/fr/
-      target: _blank
-    - text: "Cours : régression par copules"
-      href: https://brassbe1982.github.io/tricopula-course/fr/
-      target: _blank
-    - text: "Cours : modèles de Roy et IA"
-      href: https://brassbe1982.github.io/royai-course/fr/
-      target: _blank
-    - text: "Profil AAU"
-      href: https://business.aau.ac.ae/en/business/academic-staff/staff/ibrahim-niankara
-      target: _blank
-    - icon: linkedin
-      text: LinkedIn
-      href: https://www.linkedin.com/in/ibrahim-niankara-299a3762/
-      target: _blank
-    - text: "{{< ai orcid >}} ORCID"
-      href: https://orcid.org/0000-0001-7049-0859
-      target: _blank
-    - text: "{{< ai scopus >}} Scopus"
-      href: https://www.scopus.com/authid/detail.uri?authorId=57200579496
-      target: _blank
-    - text: "{{< ai researchgate >}} ResearchGate"
-      href: https://www.researchgate.net/profile/Ibrahim-Niankara-3
-      target: _blank
-
+body-classes: home
+title-block-banner: false
 listing:
-  - id: recent-posts
-    contents:
-      - posts
-    exclude:
-      categories: [article, vedette]
-    type: grid
-    grid-columns: 1
-    max-items: 3
-    page-size: 3
-    fields: [image, date, title]
-    max-description-length: 75
-    sort:
-      - "date desc"
-      - "title asc"
   - id: latest-papers
     contents:
       - posts
     include:
       categories: [article]
     type: grid
-    grid-columns: 1
+    grid-columns: 3
     max-items: 3
-    page-size: 3
+    image-height: 190px
     fields: [image, date, title]
-    max-description-length: 75
-    sort:
-      - "date desc"
-      - "title asc"
-  - id: featured-posts
-    contents:
-      - posts
-    include:
-      categories: [vedette]
-    type: grid
-    grid-columns: 1
-    max-items: 3
-    page-size: 3
-    fields: [image, date, title]
-    max-description-length: 75
     sort:
       - "date desc"
       - "title asc"
 ---
 
-::: {#hero-heading}
+```{=html}
+<header class="hero">
+  <div class="wrap">
+    <div class="hero-text">
+      <p class="hero-place">Faculté de gestion (College of Business) · Université d'Al Ain, Abou Dabi</p>
+      <h1>Ibrahim Niankara, PhD</h1>
+      <p class="role">Professeur d'économie appliquée et d'innovation numérique</p>
+      <p class="lead-text">Fondateur et directeur du BRASS Digital Lab. Il étudie l'économie de l'inférence en IA et des agents d'IA autonomes, ainsi que l'économétrie appliquée, la finance numérique et l'inclusion financière.</p>
+      <div class="actions">
+        <a class="btn btn-gold" href="research.qmd">Découvrir la recherche</a>
+        <a class="btn btn-ghost" href="https://brassbe1982.github.io/files/CV_Prof_Niankara.pdf" target="_blank">Télécharger le CV</a>
+      </div>
+      <ul class="profiles" aria-label="Profils">
+        <li><a href="https://orcid.org/0000-0001-7049-0859" target="_blank" rel="noopener"><i class="ai ai-orcid" aria-hidden="true"></i>ORCID</a></li>
+        <li><a href="https://www.scopus.com/authid/detail.uri?authorId=57200579496" target="_blank" rel="noopener"><i class="ai ai-scopus" aria-hidden="true"></i>Scopus</a></li>
+        <li><a href="https://www.researchgate.net/profile/Ibrahim-Niankara-3" target="_blank" rel="noopener"><i class="ai ai-researchgate" aria-hidden="true"></i>ResearchGate</a></li>
+        <li><a href="https://www.linkedin.com/in/ibrahim-niankara-299a3762/" target="_blank" rel="noopener"><i class="bi bi-linkedin" aria-hidden="true"></i>LinkedIn</a></li>
+        <li><a href="https://github.com/brassbe1982" target="_blank" rel="noopener"><i class="bi bi-github" aria-hidden="true"></i>GitHub</a></li>
+        <li><a href="https://business.aau.ac.ae/en/business/academic-staff/staff/ibrahim-niankara" target="_blank" rel="noopener"><i class="bi bi-bank" aria-hidden="true"></i>Profil AAU</a></li>
+      </ul>
+    </div>
+    <div class="hero-figure">
+      <img class="contours" src="files/images/contours-hero.svg" alt="">
+      <img class="portrait" src="files/profile/portrait-cutout.webp" alt="Portrait du professeur Ibrahim Niankara" width="900" height="900">
+    </div>
+  </div>
+</header>
+
+<section class="figures wrap" aria-label="Chiffres clés">
+  <ul>
+    <li><a href="publications.qmd"><span class="label">Documents indexés dans Scopus <i class="bi bi-journal-text" aria-hidden="true"></i></span><strong>40+</strong></a></li>
+    <li><a href="https://brassbe1982-bdlweb.share.connect.posit.cloud/research/index.html" target="_blank" rel="noopener"><span class="label">Documents de travail du BRASS Digital Lab <i class="bi bi-file-earmark-text" aria-hidden="true"></i></span><strong>27</strong></a></li>
+    <li><a href="research.qmd"><span class="label">Programmes de recherche <i class="bi bi-diagram-3" aria-hidden="true"></i></span><strong>6</strong></a></li>
+    <li><a href="teaching.qmd"><span class="label">Cours de master, chacun fondé sur son propre package R <i class="bi bi-mortarboard" aria-hidden="true"></i></span><strong>4</strong></a></li>
+  </ul>
+</section>
+
+<section class="band"><div class="wrap">
+  <h2>Deux cadres théoriques</h2>
+  <p class="intro">Ses recherches s'articulent autour de deux cadres pionniers, développés dans les documents de travail du BRASS Digital Lab.</p>
+  <div class="frameworks">
+  <article class="framework">
+    <svg viewBox="0 0 560 250" role="img" aria-label="Schéma de la courbe de Kuznets des jetons : les inégalités augmentent puis diminuent avec l'intensité en jetons d'IA">
+      <path d="M70 28V205H520" fill="none" stroke="currentColor" stroke-width="1.5"/>
+      <path d="M78 196C190 190 200 62 290 62S400 186 508 192V204H78Z" fill="currentColor" opacity=".09"/>
+      <path d="M78 196C190 190 200 62 290 62S400 186 508 192" fill="none" stroke="#E0A526" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="290" cy="62" r="6" fill="#E0A526"/>
+      <text x="290" y="40" text-anchor="middle" fill="currentColor" font-weight="650">Courbe de Kuznets des jetons</text>
+      <text x="520" y="230" text-anchor="end" fill="currentColor">Intensité en jetons d'IA</text>
+      <text transform="translate(50 205) rotate(-90)" fill="currentColor">Inégalités économiques</text>
+    </svg>
+    <div class="body"><h3>Économie de l'inférence</h3><p>Traite le jeton d'inférence en IA, la marchandise élémentaire qui donne accès à la cognition des machines, comme un bien économique à part entière, doté d'une offre, d'une demande, d'un prix, d'effets sur le bien-être et de conséquences distributives. Ses concepts centraux sont :</p><ul><li>la fonction de production de jetons</li><li>la courbe de Kuznets des jetons</li><li>le paradoxe de Jevons des jetons d'IA</li></ul>
+    <p class="more"><a href="https://brassbe1982-bdlweb.share.connect.posit.cloud/research/#category=Inference%20Economics" target="_blank" rel="noopener">Lire les documents de travail</a></p></div>
+  </article>
+  <article class="framework">
+    <svg viewBox="0 0 560 250" role="img" aria-label="Schéma : les chercheurs humains et les agents d'IA autonomes alimentent l'innovation, qui porte la croissance">
+      <g fill="none" stroke="currentColor" stroke-width="1.5" opacity=".6"><path d="M206 70C250 70 246 118 288 122"/><path d="M206 180C250 180 246 132 288 128"/></g>
+      <path d="M396 125H434" stroke="#E0A526" stroke-width="4"/><path d="M430 116L444 125L430 134Z" fill="#E0A526"/>
+      <g fill="none" stroke="currentColor" stroke-width="1.5"><rect x="18" y="44" width="188" height="52" rx="8"/><rect x="18" y="154" width="188" height="52" rx="8" stroke="#E0A526" stroke-width="3"/><circle cx="342" cy="125" r="54"/></g>
+      <g fill="currentColor" text-anchor="middle" font-weight="600"><text x="112" y="75">Chercheurs humains</text><text x="112" y="185">Agents d'IA autonomes</text><text x="342" y="130">Innovation</text><text x="497" y="130">Croissance</text></g>
+    </svg>
+    <div class="body"><h3>Économie de l'innovation agentique</h3><p>Étend la théorie classique de la croissance endogène aux agents d'IA autonomes en tant qu'innovateurs indépendants, à l'aide de modèles théoriques formels et de simulations de Monte-Carlo.</p>
+    <p class="more"><a href="https://brassbe1982-bdlweb.share.connect.posit.cloud/research/#category=Agentic%20Innovation%20Economics" target="_blank" rel="noopener">Lire les documents de travail</a></p></div>
+  </article>
+  </div>
+</div></section>
+
+<section class="band band-sunken"><div class="wrap">
+  <h2>Six programmes de recherche</h2>
+  <p class="intro">En complément de ce programme de pointe, ses travaux empiriques couvrent l'économétrie appliquée, la finance numérique et l'inclusion financière, l'innovation ouverte, l'économie de l'orientation stratégique et l'économie du développement.</p>
+  <ul class="programmes">
+    <li><a href="https://brassbe1982-bdlweb.share.connect.posit.cloud/research/#category=Inference%20Economics" target="_blank" rel="noopener">Économie de l'inférence <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a></li>
+    <li><a href="https://brassbe1982-bdlweb.share.connect.posit.cloud/research/#category=Agentic%20Innovation%20Economics" target="_blank" rel="noopener">Économie de l'innovation agentique <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a></li>
+    <li><a href="https://brassbe1982-bdlweb.share.connect.posit.cloud/research/#category=OBEF%20related%20Research" target="_blank" rel="noopener">Recherches liées à l'OBEF <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a></li>
+    <li><a href="https://brassbe1982-bdlweb.share.connect.posit.cloud/research/#category=Digitalization%20Inclusion%20and%20Development" target="_blank" rel="noopener">Numérisation, inclusion et développement <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a></li>
+    <li><a href="https://brassbe1982-bdlweb.share.connect.posit.cloud/research/#category=Strategic%20Orientation%20Economics" target="_blank" rel="noopener">Économie de l'orientation stratégique <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a></li>
+    <li><a href="https://brassbe1982-bdlweb.share.connect.posit.cloud/research/#category=Other%20Digital%20Innovation%20Economics" target="_blank" rel="noopener">Autres travaux d'économie de l'innovation numérique <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a></li>
+  </ul>
+  <div class="scope">
+    <div><h3>Terrains</h3><p>Afrique subsaharienne (Burkina Faso, UEMOA), pays du Conseil de coopération du Golfe, Europe et Asie centrale, Philippines et États-Unis.</p></div>
+    <div><h3>Méthodes</h3><p>Théorie de l'utilité aléatoire, approches bayésiennes, régression spatiale par copules, analyse par enveloppement des données (DEA), maîtrise statistique des procédés et analytique prescriptive par apprentissage automatique.</p></div>
+  </div>
+</div></section>
+
+<section class="band band-night"><div class="wrap">
+  <h2>Des cours de master avec leur site public</h2>
+  <p class="intro">Il enseigne aux niveaux doctoral, master et licence, et dirige quatre nouveaux cours de master fondés sur ses propres packages R.</p>
+  <div class="courses">
+    <a class="course" href="https://brassbe1982.github.io/ai-inference-course/fr/" target="_blank" rel="noopener"><span class="pkg">AInferEcon</span><h3>Économie de l'inférence en IA avec R</h3><p>Jetons, marchés et croissance</p><span class="go">Visiter le cours <i class="bi bi-arrow-up-right" aria-hidden="true"></i></span></a>
+    <a class="course" href="https://brassbe1982.github.io/panelai-course/fr/" target="_blank" rel="noopener"><span class="pkg">PanelAI</span><h3>Économétrie des panels généralisée avec R</h3><p>Hétérogénéité, dépendance par copules, dynamique et endogénéité</p><span class="go">Visiter le cours <i class="bi bi-arrow-up-right" aria-hidden="true"></i></span></a>
+    <a class="course" href="https://brassbe1982.github.io/tricopula-course/fr/" target="_blank" rel="noopener"><span class="pkg">TriCopula</span><h3>Résultats conjoints et régression par copules avec R</h3><p>Modèles distributionnels trivariés pour coupes transversales, panels et cartes</p><span class="go">Visiter le cours <i class="bi bi-arrow-up-right" aria-hidden="true"></i></span></a>
+    <a class="course" href="https://brassbe1982.github.io/royai-course/fr/" target="_blank" rel="noopener"><span class="pkg">RoyAI</span><h3>Modèles de Roy généralisés de la complémentarité humain-IA avec R</h3><p>Sélection, effets de traitement et copules</p><span class="go">Visiter le cours <i class="bi bi-arrow-up-right" aria-hidden="true"></i></span></a>
+  </div>
+  <p class="more"><a href="teaching.qmd">Tous les cours enseignés</a></p>
+</div></section>
+```
+
+:::: {.band}
+::: {.wrap}
+## Derniers articles
+
+::: {#latest-papers}
+:::
+
+[Liste complète des publications](publications.qmd) · [Tous les billets](posts.qmd)
+:::
+::::
+
+```{=html}
+<section class="band band-sunken"><div class="wrap split">
+  <div>
+    <h2>Plateformes en service</h2>
+    <p class="intro">Des plateformes interactives en ligne pour l'enseignement, la recherche, l'engagement communautaire et la valorisation commerciale, toutes développées en R Shiny.</p>
+    <p class="more"><a href="sample-platforms.qmd">Ouvrir le portfolio de plateformes</a></p>
+  </div>
+  <ul class="rows">
+      <li><span class="key">Enseignement</span><strong><a href="https://brassbe1982-statisticsforbusiness.share.connect.posit.cloud/" target="_blank" rel="noopener">Statistics for Business Decision Making</a></strong></li>
+      <li><span class="key">Recherche</span><strong><a href="https://brassbe1982-econstrategydba.share.connect.posit.cloud/" target="_blank" rel="noopener">Advanced Economics of Strategy</a></strong></li>
+      <li><span class="key">Communauté</span><strong><a href="https://brassbe1982-cepauae.share.connect.posit.cloud/" target="_blank" rel="noopener">Plateforme d'analyse des CEPA des Émirats</a></strong></li>
+      <li><span class="key">Communauté</span><strong><a href="https://brassbe1982-clinique-aminat.share.connect.posit.cloud/" target="_blank" rel="noopener">Système de gestion intégré de la Clinique Aminat (CAIMS)</a></strong></li>
+      <li><span class="key">Valorisation</span><strong><a href="https://brassbe1982.shinyapps.io/BRASS-DIGITAL-LAB-AUD-OBF-VERS9/" target="_blank" rel="noopener">Plateforme OBF de l'AUD</a></strong></li>
+      <li><span class="key">Valorisation</span><strong><a href="https://brassbe1982.shinyapps.io/BRASS-DIGITAL-LAB-MoHESR-CAA-OBF-V01/" target="_blank" rel="noopener">Plateforme OBF MoHESR–CAA</a></strong></li>
+  </ul>
+</div></section>
+```
+
+::::: {.band}
+:::: {.wrap .split}
+::: {}
+## Parcours
+:::
+::: {}
 Ibrahim Niankara est professeur d'économie appliquée et d'innovation numérique à la [Faculté de gestion (College of Business)](https://business.aau.ac.ae/){.external target="_blank"} de l'[Université d'Al Ain](https://aau.ac.ae/){.external target="_blank"} (campus d'Abou Dabi), aux Émirats arabes unis. Il est le fondateur et le directeur du [**BRASS Digital Lab**](https://brassbe1982-bdlweb.share.connect.posit.cloud/){.external target="_blank"}, un laboratoire de recherche pionnier en innovation numérique et en solutions technologiques, spécialisé dans la conception, le développement et le déploiement de systèmes numériques intelligents pour les institutions publiques, les entreprises privées et les organisations de développement.
-
-Ses recherches s'articulent autour de deux cadres théoriques pionniers. L'**économie de l'inférence** traite le jeton d'inférence en IA, la marchandise élémentaire qui donne accès à la cognition des machines, comme un bien économique à part entière, doté d'une offre, d'une demande, d'un prix, d'effets sur le bien-être et de conséquences distributives. Ses concepts centraux (la fonction de production de jetons, la courbe de Kuznets des jetons et le paradoxe de Jevons des jetons d'IA) sont développés dans une [série de documents de travail](https://brassbe1982-bdlweb.share.connect.posit.cloud/research/#category=Inference%20Economics){.external target="_blank"} du BRASS Digital Lab. L'**économie de l'innovation agentique** étend la théorie classique de la croissance endogène aux agents d'IA autonomes en tant qu'innovateurs indépendants, à l'aide de [modèles théoriques formels et de simulations de Monte-Carlo](https://brassbe1982-bdlweb.share.connect.posit.cloud/research/#category=Agentic%20Innovation%20Economics){.external target="_blank"}.
-
-En complément de ce programme de recherche de pointe, ses travaux empiriques couvrent l'**économétrie appliquée**, la **finance numérique et l'inclusion financière**, l'**innovation ouverte**, l'**économie de l'orientation stratégique** et l'**économie du développement**, avec un ancrage géographique en Afrique subsaharienne (Burkina Faso, UEMOA), dans les pays du Conseil de coopération du Golfe, en Europe et en Asie centrale, aux Philippines et aux États-Unis. Ses méthodes mobilisent la théorie de l'utilité aléatoire, les approches bayésiennes, la régression spatiale par copules, l'analyse par enveloppement des données (DEA), la maîtrise statistique des procédés et l'analytique prescriptive par apprentissage automatique.
-
-Il enseigne aux niveaux doctoral, master et licence, et dirige quatre nouveaux cours de master fondés sur ses propres packages R, chacun doté d'un site public : [**Économie de l'inférence en IA avec R**](https://brassbe1982.github.io/ai-inference-course/fr/){.external target="_blank"} (AInferEcon), [**Économétrie des panels généralisée avec R**](https://brassbe1982.github.io/panelai-course/fr/){.external target="_blank"} (PanelAI), [**Résultats conjoints et régression par copules avec R**](https://brassbe1982.github.io/tricopula-course/fr/){.external target="_blank"} (TriCopula) et [**Modèles de Roy généralisés de la complémentarité humain-IA avec R**](https://brassbe1982.github.io/royai-course/fr/){.external target="_blank"} (RoyAI). Voir [Enseignement](teaching.qmd).
 
 Il a publié dans des revues internationales à comité de lecture reconnues, dont le *Journal of Open Innovation: Technology, Market, and Complexity*, la *Global Business and Economics Review*, *Human Behavior and Emerging Technologies*, l'*International Journal of Finance & Economics*, l'*African Journal of Science, Technology, Innovation and Development*, *Scientific African* et *Global Ecology and Conservation*.
 
 Le professeur Niankara est titulaire d'un **doctorat (Ph.D.) en économie** de l'[Université d'État de l'Oklahoma](https://business.okstate.edu/departments_programs/economics){.external target="_blank"} (2011), où il a également obtenu un M.S. en économie avec une mineure en statistique (2009) et un B.S. en économie, option études quantitatives, *Magna Cum Laude* (2007). Il a auparavant exercé à l'University of Illinois College of Medicine at Peoria, à l'University of Houston-Downtown et à l'Université Aube Nouvelle (Burkina Faso).
 :::
-
-------------------------------------------------------------------------
-
-:::::::::::: grid
-::::: {.g-col-12 .g-col-md-4 style="display: flex; flex-direction: column;"}
-<p align="center" style="font-size:24px; font-weight:bold;">
-
-Billets récents
-
-</p>
-
-::: {#recent-posts style="flex: 1;"}
-:::
-
-::: {.button style="margin-top: auto;"}
-<p align="center">
-
-[Tous les billets »](posts.qmd)
-
-</p>
-:::
+::::
 :::::
-
-::::: {.g-col-12 .g-col-md-4 style="border-left: 1px solid #ccc; padding-left: 24px; display: flex; flex-direction: column;"}
-<p align="center" style="font-size:24px; font-weight:bold;">
-
-Derniers articles
-
-</p>
-
-::: {#latest-papers style="flex: 1;"}
-:::
-
-::: {.button style="margin-top: auto;"}
-<p align="center">
-
-[Plus d'articles »](posts.qmd#category=article)
-
-</p>
-:::
-:::::
-
-::::: {.g-col-12 .g-col-md-4 style="border-left: 1px solid #ccc; padding-left: 24px; display: flex; flex-direction: column;"}
-<p align="center" style="font-size:24px; font-weight:bold;">
-
-À la une
-
-</p>
-
-::: {#featured-posts style="flex: 1;"}
-:::
-
-::: {.button style="margin-top: auto;"}
-<p align="center">
-
-[Billets à la une »](posts.qmd#category=vedette)
-
-</p>
-:::
-:::::
-::::::::::::

@@ -1,7 +1,6 @@
 ---
 title: "Publications"
 description-meta: "Liste complète des publications du professeur Ibrahim Niankara, professeur d'économie appliquée, Université d'Al Ain"
-title-block-banner: false
 listing:
   - id: selected-work
     contents: publications-fr.yml

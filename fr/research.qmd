@@ -2,16 +2,15 @@
 title: "Recherche"
 subtitle: "Économétrie appliquée · Économie de l'inférence · Économie de l'innovation agentique · Finance numérique · Économie internationale"
 description-meta: "Thèmes de recherche, documents de travail et projets en cours du professeur Ibrahim Niankara, Université d'Al Ain. Programmes de recherche du BRASS Digital Lab."
-title-block-banner: false
 ---
 
 Les recherches du professeur Niankara sont menées au sein du **[BRASS Digital Lab](https://brassbe1982-bdlweb.share.connect.posit.cloud/){.external target="_blank"}**, un laboratoire de recherche pionnier en innovation numérique et en solutions technologiques, spécialisé dans la conception, le développement et le déploiement de systèmes numériques intelligents pour les institutions publiques, les entreprises privées et les organisations de développement, ainsi qu'au **Département de finance et banque** de la Faculté de gestion de l'Université d'Al Ain. Ses travaux couvrent six programmes de recherche interdépendants, présentés ci-dessous. Les titres des articles sont donnés dans leur langue de rédaction.
 
-[🔬 Parcourir les 27 documents de travail sur le portail de recherche du BRASS Digital Lab »](https://brassbe1982-bdlweb.share.connect.posit.cloud/research/index.html){.btn .btn-primary .external target="_blank"}
+[Parcourir les 27 documents de travail sur le portail de recherche du BRASS Digital Lab »](https://brassbe1982-bdlweb.share.connect.posit.cloud/research/index.html){.btn .btn-primary .external target="_blank"}
 
 ---
 
-## ⚡ Économie de l'inférence
+## Économie de l'inférence
 
 [Voir tous les articles d'économie de l'inférence →](https://brassbe1982-bdlweb.share.connect.posit.cloud/research/#category=Inference%20Economics){.external target="_blank"}
 
@@ -52,7 +51,7 @@ Présentation du programme de recherche à paraître : économie des marchés de
 
 ---
 
-## 🤖 Économie de l'innovation agentique
+## Économie de l'innovation agentique
 
 [Voir tous les articles d'économie de l'innovation agentique →](https://brassbe1982-bdlweb.share.connect.posit.cloud/research/#category=Agentic%20Innovation%20Economics){.external target="_blank"}
 
@@ -82,7 +81,7 @@ Programme de recherche à paraître sur l'innovation économique fondée sur les
 
 ---
 
-## 🏛️ Recherches liées à l'OBEF
+## Recherches liées à l'OBEF
 
 [Voir tous les articles liés à l'OBEF →](https://brassbe1982-bdlweb.share.connect.posit.cloud/research/#category=OBEF%20related%20Research){.external target="_blank"}
 
@@ -107,7 +106,7 @@ Recourt à une méthode mixte, une analyse qualitative des politiques et une sim
 
 ---
 
-## 🌐 Numérisation, inclusion et développement
+## Numérisation, inclusion et développement
 
 [Voir tous les articles sur la numérisation, l'inclusion et le développement →](https://brassbe1982-bdlweb.share.connect.posit.cloud/research/#category=Digitalization%20Inclusion%20and%20Development){.external target="_blank"}
 
@@ -147,7 +146,7 @@ Construit et estime une fonction de demande de transactions microfondée pour le
 
 ---
 
-## 📈 Économie de l'orientation stratégique
+## Économie de l'orientation stratégique
 
 [Voir tous les articles d'économie de l'orientation stratégique →](https://brassbe1982-bdlweb.share.connect.posit.cloud/research/#category=Strategic%20Orientation%20Economics){.external target="_blank"}
 
@@ -177,7 +176,7 @@ Les structures de gouvernance formelles et l'ancrage politique sont deux dimensi
 
 ---
 
-## 💡 Autres travaux d'économie de l'innovation numérique
+## Autres travaux d'économie de l'innovation numérique
 
 [Voir tous les autres articles d'économie de l'innovation numérique →](https://brassbe1982-bdlweb.share.connect.posit.cloud/research/#category=Other%20Digital%20Innovation%20Economics){.external target="_blank"}
 

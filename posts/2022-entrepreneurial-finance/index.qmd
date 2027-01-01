@@ -3,7 +3,7 @@ title: "Global Supply and Demand of Entrepreneurial Finance: A Random Utility Th
 description: "This paper in the Journal of Open Innovation applies a Random Utility Theory framework to analyze the global supply and demand of entrepreneurial finance, linking neo-classical economic theory to revealed market preference data."
 date: 2022-01-01
 categories: [paper, entrepreneurial-finance, random-utility, open-innovation]
-image: ../../files/images/entrepreneurial-finance.svg
+image: ../../files/images/covers/entrepreneurial-finance.svg
 ---
 
 ## Summary

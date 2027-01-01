@@ -19,7 +19,9 @@ Built with [Quarto](https://quarto.org/), modeled after the template of [Dr. Gan
 | `fr/` | French version of every page (separate Quarto project) |
 | `tools/` | Build steps for the French site |
 | `posts/` | Blog-style posts (papers, news, events) |
-| `files/` | PDFs, images, scripts |
+| `files/` | PDFs, images, fonts, scripts |
+| `html/`, `styles.css` | Theme (from the frontier fork of bslib) and page design |
+| `tools/build_theme.R` | Rebuilds the theme, fonts and contour drawings; needed only to change the theme |
 | `docs/` | Rendered HTML output (GitHub Pages) |
 
 ## Languages (English and French)

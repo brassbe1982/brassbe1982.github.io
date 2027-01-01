@@ -4,7 +4,6 @@ subtitle: "Économie appliquée | Économétrie | Mathématiques et statistiques
 description-meta: "Cours enseignés par le professeur Ibrahim Niankara à la Faculté de gestion de l'Université d'Al Ain, et sites de ses cours de master : Économie de l'inférence en IA avec R, Économétrie des panels généralisée avec R, Résultats conjoints et régression par copules avec R et Modèles de Roy généralisés de la complémentarité humain-IA avec R."
 description: "Enseignement du professeur Ibrahim Niankara (Université d'Al Ain) : cours de doctorat, de master et de licence, et quatre sites de cours de master en français et en anglais : Économie de l'inférence en IA avec R (AInferEcon), Économétrie des panels généralisée avec R (PanelAI), Résultats conjoints et régression par copules avec R (TriCopula) et Modèles de Roy généralisés de la complémentarité humain-IA avec R (RoyAI)."
 keywords: ["Ibrahim Niankara", "enseignement", "Université d'Al Ain", "cours de master", "R", "Quarto", "régression par copules", "copule trivariée", "copule en vigne", "régression distributionnelle", "économétrie des panels", "panel dynamique", "économie de l'inférence en IA", "tarification des jetons", "AInferEcon", "PanelAI", "TriCopula", "modèle de Roy généralisé", "autosélection", "effets de traitement marginaux", "complémentarité humain-IA", "RoyAI"]
-title-block-banner: false
 ---
 
 Le professeur Niankara enseigne aux niveaux doctoral, master et licence à la Faculté de gestion de l'Université d'Al Ain (campus d'Abou Dabi). Sa démarche pédagogique associe des fondements théoriques rigoureux à des méthodes computationnelles appliquées, en s'appuyant sur des données réelles des Émirats arabes unis, du Golfe, de l'Afrique subsaharienne et de l'économie mondiale. L'apprentissage actif (études de cas, analyse critique d'articles de recherche, travaux en équipe et apprentissage par problèmes) est au cœur de chacun de ses cours.
@@ -17,7 +16,7 @@ Quatre nouveaux cours de master, chacun fondé sur un package R du professeur Ni
 
 ::: {.grid}
 ::: {.g-col-12 .g-col-md-6}
-::: {.course-card style="border: 1px solid #d5dee5; border-left: 5px solid #1A3A5C; border-radius: .6rem; padding: 1rem 1.2rem; height: 100%;"}
+::: {.course-card}
 ### [Économie de l'inférence en IA avec R](https://brassbe1982.github.io/ai-inference-course/fr/){target="_blank"}
 *Jetons, marchés et croissance* · fondé sur le package R **AInferEcon**
 
@@ -27,7 +26,7 @@ Comment l'inférence en IA est tarifée, mesurée, achetée et mise en concurren
 :::
 :::
 ::: {.g-col-12 .g-col-md-6}
-::: {.course-card style="border: 1px solid #d5dee5; border-left: 5px solid #1A3A5C; border-radius: .6rem; padding: 1rem 1.2rem; height: 100%;"}
+::: {.course-card}
 ### [Économétrie des panels généralisée avec R](https://brassbe1982.github.io/panelai-course/fr/){target="_blank"}
 *Hétérogénéité, dépendance par copules, dynamique et endogénéité* · fondé sur le package R **PanelAI**
 
@@ -37,7 +36,7 @@ Les données de panel au-delà des effets fixes : effets aléatoires corrélés,
 :::
 :::
 ::: {.g-col-12 .g-col-md-6}
-::: {.course-card style="border: 1px solid #d5dee5; border-left: 5px solid #1A3A5C; border-radius: .6rem; padding: 1rem 1.2rem; height: 100%;"}
+::: {.course-card}
 ### [Résultats conjoints et régression par copules avec R](https://brassbe1982.github.io/tricopula-course/fr/){target="_blank"}
 *Modèles distributionnels trivariés pour coupes transversales, panels et cartes* · fondé sur le package R **TriCopula**
 
@@ -47,7 +46,7 @@ Trois résultats, un modèle : des marges de régression distributionnelle reli�
 :::
 :::
 ::: {.g-col-12 .g-col-md-6}
-::: {.course-card style="border: 1px solid #d5dee5; border-left: 5px solid #1A3A5C; border-radius: .6rem; padding: 1rem 1.2rem; height: 100%;"}
+::: {.course-card}
 ### [Modèles de Roy généralisés de la complémentarité humain-IA avec R](https://brassbe1982.github.io/royai-course/fr/){target="_blank"}
 *Sélection, effets de traitement et copules* · fondé sur le package R **RoyAI**
 

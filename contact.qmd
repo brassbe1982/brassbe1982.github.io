@@ -1,7 +1,6 @@
 ---
 title: "Contact"
 description-meta: "Contact Prof. Ibrahim Niankara, Professor of Applied Economics, College of Business, Al Ain University. Founder of BRASS Digital Lab."
-title-block-banner: false
 ---
 
 <center>

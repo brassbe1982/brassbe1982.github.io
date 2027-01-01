@@ -3,7 +3,7 @@ title: "Le développement du vaccin contre la COVID-19 dans un système d'innova
 description: "Cet article du Journal of Open Innovation met au jour, par la modélisation des choix discrets, les préférences de la société civile, la quatrième hélice, dans le système d'innovation qui a développé le vaccin contre la COVID-19 aux Émirats."
 date: 2020-10-01
 categories: [article, économie-de-la-santé, Émirats, covid-19, innovation-ouverte]
-image: ../../files/images/vaccine-innovation.svg
+image: ../../files/images/covers/vaccine-innovation.svg
 ---
 
 ## Résumé

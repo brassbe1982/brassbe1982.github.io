@@ -1,252 +1,48 @@
 ---
-title: "Sample Platforms"
+title: "Sample Deployed Platforms"
+description: "A curated showcase of live interactive platforms spanning teaching, research, community engagement, and commercialisation — each built in R Shiny and deployed on Posit Cloud or shinyapps.io. Click any card to expand and launch the embedded platform, or open it directly in a new tab."
 description-meta: "Sample deployed platforms by Prof. Ibrahim Niankara for teaching, research, community engagement, and commercialization."
 page-layout: full
 toc: false
-page-footer: false
 ---
 
 ```{=html}
 <style>
-/* ═══════════════════════════════════════════════════════════════════════════
-   Sample Platforms Page — Prof. Ibrahim Niankara
-   Visual language: shared with BRASS DIGITAL LAB OBF Portfolio
-   ═══════════════════════════════════════════════════════════════════════════ */
-
-/* ── page shell ─────────────────────────────────────────────────────────── */
-body { background: #f0f4f9; font-family: "Inter", "Segoe UI", sans-serif; }
-
-/* ── category colour tokens ─────────────────────────────────────────────── */
-:root {
-  --c-teach:   #6c3483;   /* teaching    — amethyst  */
-  --c-teach-l: #f5eef8;
-  --c-teach-b: #d7bde2;
-
-  --c-res:     #1a5276;   /* research    — navy      */
-  --c-res-l:   #eaf1fb;
-  --c-res-b:   #aed6f1;
-
-  --c-eng:     #1e7e46;   /* engagement  — forest    */
-  --c-eng-l:   #eafaf1;
-  --c-eng-b:   #a9dfbf;
-
-  --c-com:     #b9411c;   /* commercialisation — rust */
-  --c-com-l:   #fdf2ed;
-  --c-com-b:   #f0b27a;
-
-  --c-primary: #1a5276;
-  --c-link:    #2e86c1;
-}
-
-/* ── hero ───────────────────────────────────────────────────────────────── */
-.sp-hero {
-  background: linear-gradient(135deg, #0d2b52 0%, #1a5276 55%, #2e86c1 100%);
-  color: #fff;
-  padding: 52px 40px 44px;
-  text-align: center;
-  border-radius: 0 0 18px 18px;
-  margin-bottom: 44px;
-}
-.sp-hero .sp-logo-tag {
-  font-size: 0.75rem; font-weight: 700; letter-spacing: 2.5px;
-  text-transform: uppercase; color: #7ec8e3; margin-bottom: 10px;
-}
-.sp-hero h1 {
-  font-size: clamp(1.6rem, 3.2vw, 2.4rem);
-  font-weight: 800; margin: 0 0 10px; line-height: 1.25;
-}
-.sp-hero .sp-hero-sub {
-  font-size: 1rem; color: #cde5f5; max-width: 740px;
-  margin: 0 auto 28px; line-height: 1.6;
-}
-.sp-pills {
-  display: flex; justify-content: center; gap: 10px; flex-wrap: wrap;
-}
-.sp-pill {
-  padding: 7px 18px; border-radius: 30px; font-size: 0.8rem;
-  font-weight: 700; letter-spacing: 0.4px; border: 2px solid rgba(255,255,255,0.3);
-  color: #fff;
-}
-.sp-pill-teach { background: rgba(108,52,131,0.55); }
-.sp-pill-res   { background: rgba(26,82,118,0.55);  }
-.sp-pill-eng   { background: rgba(30,126,70,0.55);  }
-.sp-pill-com   { background: rgba(185,65,28,0.55);  }
-
-/* ── page wrapper ───────────────────────────────────────────────────────── */
-.sp-wrap { max-width: 1140px; margin: 0 auto; padding: 0 24px 60px; }
-
-/* ── section heading ────────────────────────────────────────────────────── */
-.sp-section-heading {
-  display: flex; align-items: center; gap: 12px;
-  font-size: 1.1rem; font-weight: 800;
-  border-left: 5px solid var(--accent);
-  padding: 4px 0 4px 14px;
-  margin: 40px 0 18px;
-  color: var(--accent);
-}
-.sp-section-heading .sp-section-count {
-  background: var(--accent); color: #fff;
-  font-size: 0.72rem; font-weight: 700;
-  padding: 2px 9px; border-radius: 20px; letter-spacing: 0.5px;
-}
-.sp-section-sub {
-  font-size: 0.87rem; color: #5d6d7e; margin: -10px 0 20px;
-  padding-left: 19px; border-left: 5px solid transparent;
-  line-height: 1.55;
-}
-
-/* ── platform card (collapsible details) ────────────────────────────────── */
-.sp-details {
-  background: #fff;
-  border-radius: 12px;
-  border: 1.5px solid var(--accent-b);
-  margin-bottom: 12px;
-  box-shadow: 0 2px 10px rgba(0,0,0,0.06);
-  overflow: hidden;
-  transition: box-shadow 0.2s, border-color 0.2s;
-}
-.sp-details[open] {
-  border-color: var(--accent);
-  box-shadow: 0 6px 28px rgba(0,0,0,0.12);
-}
-
-/* ── summary bar ────────────────────────────────────────────────────────── */
-.sp-summary {
-  display: flex; justify-content: space-between; align-items: center;
-  gap: 14px; padding: 16px 22px; cursor: pointer;
-  list-style: none; user-select: none;
-  background: #fff; transition: background 0.15s;
-}
+/* Platforms page: collapsible cards, on the theme's tokens */
+.sp-wrap { max-width: 1180px; margin: 0 auto; padding-bottom: 3rem; }
+.sp-section-heading { display: flex; align-items: baseline; gap: .8rem; font-size: 1.75rem; margin: 3rem 0 .5rem; padding: 0; border: 0; }
+.sp-wrap > p:empty { display: none; }
+.sp-wrap > .sp-section-heading:first-of-type { margin-top: .5rem; }
+.sp-section-count { font: 500 .95rem var(--bs-body-font-family); color: var(--bs-secondary-color); letter-spacing: 0; }
+.sp-section-sub { color: var(--bs-secondary-color); max-width: 75ch; margin-bottom: 1.25rem; }
+.sp-sub-label { display: block; font-weight: 600; margin: 1.5rem 0 .6rem; }
+.sp-details { border: 1px solid var(--bs-border-color); border-radius: var(--bs-border-radius-xl); background: var(--bslib-surface-raised); margin-bottom: .9rem; overflow: hidden; }
+.sp-details[open] { box-shadow: var(--bslib-elevation-2); }
+.sp-summary { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 1.15rem 1.4rem; cursor: pointer; list-style: none; }
 .sp-summary::-webkit-details-marker { display: none; }
-.sp-summary:hover { background: var(--accent-l); }
-.sp-details[open] > .sp-summary {
-  background: var(--accent-l);
-  border-bottom: 1.5px solid var(--accent-b);
-}
-.sp-summary-left { display: flex; align-items: center; gap: 14px; min-width: 0; }
-.sp-icon-wrap {
-  width: 42px; height: 42px; border-radius: 10px;
-  background: var(--accent); display: flex; align-items: center;
-  justify-content: center; font-size: 1.2rem; flex-shrink: 0;
-  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
-}
-.sp-summary-text { min-width: 0; }
-.sp-kicker-sm {
-  font-size: 0.68rem; font-weight: 700; letter-spacing: 1.3px;
-  text-transform: uppercase; color: var(--accent); display: block;
-}
-.sp-platform-name {
-  display: block; font-size: 1rem; font-weight: 700;
-  color: #0d2b52;
-  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
-  max-width: 680px;
-}
-.sp-platform-meta { display: block; margin-top: 3px; }
-.sp-summary-right {
-  display: flex; align-items: center; gap: 10px; flex-shrink: 0;
-}
-.sp-chevron {
-  font-size: 1rem; color: var(--accent);
-  transition: transform 0.22s; display: inline-block;
-}
+.sp-summary:hover { background: var(--bs-primary-bg-subtle); }
+.sp-summary-left { display: flex; align-items: center; gap: 1.1rem; min-width: 0; }
+.sp-icon-wrap { flex: none; width: 2.9rem; height: 2.9rem; display: grid; place-items: center; border-radius: var(--bslib-radius-lg); background: var(--navy); color: var(--gold-soft); font-size: 1.3rem; }
+.sp-kicker-sm { display: block; font-size: .9rem; color: var(--bs-secondary-color); }
+.sp-platform-name { display: block; font: 600 1.25rem/1.3 var(--serif); color: var(--bs-emphasis-color); }
+.sp-platform-meta { display: flex; flex-wrap: wrap; gap: .2rem .9rem; margin-top: .25rem; font-size: .9rem; color: var(--bs-secondary-color); }
+.sp-badge-cat { display: none; }
+.sp-badge-live { color: var(--bslib-success-text); font-weight: 600; }
+.sp-summary-right { display: flex; align-items: center; gap: .9rem; flex: none; }
+.sp-open-btn { display: inline-block; padding: .5rem 1.1rem; border-radius: 999px; background: var(--bs-link-color); color: var(--bs-body-bg) !important; font-weight: 600; font-size: .95rem; text-decoration: none !important; white-space: nowrap; }
+.sp-open-btn:hover { background: var(--bs-link-hover-color); }
+.sp-chevron { color: var(--bs-secondary-color); transition: transform .2s; }
 .sp-details[open] .sp-chevron { transform: rotate(180deg); }
-
-/* ── card body ──────────────────────────────────────────────────────────── */
-.sp-body { padding: 0; }
-.sp-desc {
-  font-size: 0.88rem; color: #2c3e50; line-height: 1.68;
-  padding: 18px 26px 14px; margin: 0;
-  border-bottom: 1px solid var(--accent-l);
-}
-.sp-desc em { color: var(--accent); font-style: italic; }
-.sp-toolbar-inner {
-  display: flex; justify-content: space-between; align-items: center;
-  padding: 10px 22px; background: var(--accent-l);
-  border-bottom: 1px solid var(--accent-b);
-  flex-wrap: wrap; gap: 8px;
-}
-.sp-toolbar-title {
-  font-size: 0.82rem; font-weight: 600; color: var(--accent);
-}
-
-/* ── badges ─────────────────────────────────────────────────────────────── */
-.sp-badge {
-  display: inline-block; font-size: 0.7rem; font-weight: 700;
-  padding: 2px 9px; border-radius: 20px; margin-right: 4px; margin-top: 2px;
-  vertical-align: middle;
-}
-.sp-badge-cat   { background: var(--accent); color: #fff; }
-.sp-badge-stack { background: #f4f6f7; color: #5d6d7e; }
-.sp-badge-live  { background: #1e8449; color: #fff; }
-
-/* ── open button ────────────────────────────────────────────────────────── */
-.sp-open-btn {
-  display: inline-flex; align-items: center; gap: 5px;
-  background: var(--accent); color: #fff;
-  font-size: 0.8rem; font-weight: 700;
-  padding: 8px 16px; border-radius: 8px;
-  text-decoration: none; white-space: nowrap;
-  transition: opacity 0.18s, transform 0.12s;
-  flex-shrink: 0;
-}
-.sp-open-btn:hover { opacity: 0.88; transform: translateY(-1px); color: #fff; }
-
-/* ── iframe ─────────────────────────────────────────────────────────────── */
-.sp-embed-wrap { width: 100%; background: #f0f4f9; }
-.sp-frame {
-  display: block; width: 100%; border: none;
-  height: 780px; background: #f8fbff;
-}
-
-/* ── noscript ───────────────────────────────────────────────────────────── */
-.sp-noscript {
-  padding: 40px; text-align: center;
-  font-size: 0.88rem; color: #5d6d7e;
-}
-
-/* ── Commercialization sub-label ────────────────────────────────────────── */
-.sp-sub-label {
-  font-size: 0.8rem; font-weight: 700; letter-spacing: 1px;
-  text-transform: uppercase; color: var(--accent);
-  border-left: 3px solid var(--accent);
-  padding-left: 10px; margin: 24px 0 10px;
-  display: block;
-}
-
-/* ── responsive ─────────────────────────────────────────────────────────── */
-@media (max-width: 768px) {
-  .sp-hero { padding: 36px 20px 30px; }
-  .sp-summary { padding: 12px 14px; }
-  .sp-platform-name { max-width: 200px; }
-  .sp-frame { height: 600px; }
-  .sp-desc { padding: 14px 16px 12px; }
-  .sp-pills { gap: 7px; }
-}
+.sp-desc { padding: 1.3rem 1.4rem; margin: 0; max-width: 85ch; border-top: 1px solid var(--bs-border-color); }
+.sp-toolbar-inner { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .6rem; padding: .7rem 1.4rem; background: var(--bslib-surface-sunken); border-block: 1px solid var(--bs-border-color); }
+.sp-toolbar-title { font-weight: 600; }
+.sp-frame { display: block; width: 100%; height: 780px; border: 0; background: #fff; }
+.sp-noscript { padding: 2rem; text-align: center; }
+@media (max-width: 640px) { .sp-summary { flex-wrap: wrap; padding: 1rem; } .sp-summary-left { align-items: flex-start; } .sp-summary-right { margin-left: 4rem; } .sp-frame { height: 600px; } .sp-platform-name { overflow-wrap: anywhere; } }
 </style>
 ```
 
 ```{=html}
-<!-- ════════════════════════════════════════════════════════
-     HERO
-════════════════════════════════════════════════════════ -->
-<div class="sp-hero">
-  <p class="sp-logo-tag">Prof. Ibrahim Niankara &nbsp;·&nbsp; Platform Portfolio</p>
-  <h1>Sample Deployed Platforms</h1>
-  <p class="sp-hero-sub">
-    A curated showcase of live interactive platforms spanning
-    <strong>teaching</strong>, <strong>research</strong>,
-    <strong>community engagement</strong>, and <strong>commercialisation</strong> —
-    each built in R Shiny and deployed on Posit Cloud or shinyapps.io.
-    Click any card to expand and launch the embedded platform, or open it directly in a new tab.
-  </p>
-  <div class="sp-pills">
-    <span class="sp-pill sp-pill-teach">🎓 Teaching</span>
-    <span class="sp-pill sp-pill-res">🔬 Research</span>
-    <span class="sp-pill sp-pill-eng">🌍 Community Engagement</span>
-    <span class="sp-pill sp-pill-com">🚀 Commercialisation</span>
-  </div>
-</div>
-
 <div class="sp-wrap">
 ```
 
@@ -255,9 +51,9 @@ body { background: #f0f4f9; font-family: "Inter", "Segoe UI", sans-serif; }
 ════════════════════════════════════════════════════════ -->
 
 ```{=html}
-<h2 class="sp-section-heading" style="--accent:var(--c-teach);">
-  🎓 Teaching
-  <span class="sp-section-count" style="background:var(--c-teach);">1 Platform</span>
+<h2 class="sp-section-heading">
+  Teaching
+  <span class="sp-section-count">1 Platform</span>
 </h2>
 <p class="sp-section-sub">
   Interactive learning platform developed to support undergraduate instruction,
@@ -265,18 +61,17 @@ body { background: #f0f4f9; font-family: "Inter", "Segoe UI", sans-serif; }
   hands-on data exploration and visualisation.
 </p>
 
-<details class="sp-details" id="teach-01"
-         style="--accent:var(--c-teach); --accent-l:var(--c-teach-l); --accent-b:var(--c-teach-b);">
+<details class="sp-details" id="teach-01">
   <summary class="sp-summary">
     <div class="sp-summary-left">
-      <div class="sp-icon-wrap">📊</div>
+      <div class="sp-icon-wrap"><i class="bi bi-bar-chart-line" aria-hidden="true"></i></div>
       <div class="sp-summary-text">
         <span class="sp-kicker-sm">Teaching Platform &nbsp;·&nbsp; Undergraduate</span>
         <strong class="sp-platform-name">Statistics for Business Decision Making</strong>
         <span class="sp-platform-meta">
           <span class="sp-badge sp-badge-cat">Teaching</span>
           <span class="sp-badge sp-badge-stack">R Shiny &nbsp;·&nbsp; Posit Cloud</span>
-          <span class="sp-badge sp-badge-live">● Live</span>
+          <span class="sp-badge sp-badge-live">Live</span>
         </span>
       </div>
     </div>
@@ -284,8 +79,8 @@ body { background: #f0f4f9; font-family: "Inter", "Segoe UI", sans-serif; }
       <a class="sp-open-btn"
          href="https://brassbe1982-statisticsforbusiness.share.connect.posit.cloud/"
          target="_blank" rel="noopener noreferrer"
-         onclick="event.stopPropagation()">↗ Open</a>
-      <span class="sp-chevron" aria-hidden="true">▾</span>
+         onclick="event.stopPropagation()">Open</a>
+      <i class="sp-chevron bi bi-chevron-down" aria-hidden="true"></i>
     </div>
   </summary>
   <div class="sp-body">
@@ -298,10 +93,10 @@ body { background: #f0f4f9; font-family: "Inter", "Segoe UI", sans-serif; }
       in-browser without any local software installation.
     </p>
     <div class="sp-toolbar-inner">
-      <span class="sp-toolbar-title">🖥 Statistics for Business Decision Making — Teaching Platform</span>
+      <span class="sp-toolbar-title">Statistics for Business Decision Making — Teaching Platform</span>
       <a class="sp-open-btn"
          href="https://brassbe1982-statisticsforbusiness.share.connect.posit.cloud/"
-         target="_blank" rel="noopener noreferrer">↗ Open in New Tab</a>
+         target="_blank" rel="noopener noreferrer">Open in New Tab</a>
     </div>
     <div class="sp-embed-wrap">
       <iframe
@@ -331,9 +126,9 @@ body { background: #f0f4f9; font-family: "Inter", "Segoe UI", sans-serif; }
 ════════════════════════════════════════════════════════ -->
 
 ```{=html}
-<h2 class="sp-section-heading" style="--accent:var(--c-res);">
-  🔬 Research
-  <span class="sp-section-count" style="background:var(--c-res);">1 Platform</span>
+<h2 class="sp-section-heading">
+  Research
+  <span class="sp-section-count">1 Platform</span>
 </h2>
 <p class="sp-section-sub">
   Research-grade analytical platform supporting doctoral-level inquiry into
@@ -341,18 +136,17 @@ body { background: #f0f4f9; font-family: "Inter", "Segoe UI", sans-serif; }
   combining advanced econometric modelling with interactive data exploration.
 </p>
 
-<details class="sp-details" id="res-01"
-         style="--accent:var(--c-res); --accent-l:var(--c-res-l); --accent-b:var(--c-res-b);">
+<details class="sp-details" id="res-01">
   <summary class="sp-summary">
     <div class="sp-summary-left">
-      <div class="sp-icon-wrap">🔬</div>
+      <div class="sp-icon-wrap"><i class="bi bi-graph-up" aria-hidden="true"></i></div>
       <div class="sp-summary-text">
         <span class="sp-kicker-sm">Research Platform &nbsp;·&nbsp; DBA / Doctoral</span>
         <strong class="sp-platform-name">Advanced Economics of Strategy</strong>
         <span class="sp-platform-meta">
           <span class="sp-badge sp-badge-cat">Research</span>
           <span class="sp-badge sp-badge-stack">R Shiny &nbsp;·&nbsp; Posit Cloud</span>
-          <span class="sp-badge sp-badge-live">● Live</span>
+          <span class="sp-badge sp-badge-live">Live</span>
         </span>
       </div>
     </div>
@@ -360,8 +154,8 @@ body { background: #f0f4f9; font-family: "Inter", "Segoe UI", sans-serif; }
       <a class="sp-open-btn"
          href="https://brassbe1982-econstrategydba.share.connect.posit.cloud/"
          target="_blank" rel="noopener noreferrer"
-         onclick="event.stopPropagation()">↗ Open</a>
-      <span class="sp-chevron" aria-hidden="true">▾</span>
+         onclick="event.stopPropagation()">Open</a>
+      <i class="sp-chevron bi bi-chevron-down" aria-hidden="true"></i>
     </div>
   </summary>
   <div class="sp-body">
@@ -374,10 +168,10 @@ body { background: #f0f4f9; font-family: "Inter", "Segoe UI", sans-serif; }
       research, enabling rigorous empirical strategy analysis at the doctoral level.
     </p>
     <div class="sp-toolbar-inner">
-      <span class="sp-toolbar-title">🖥 Advanced Economics of Strategy — Research Platform</span>
+      <span class="sp-toolbar-title">Advanced Economics of Strategy — Research Platform</span>
       <a class="sp-open-btn"
          href="https://brassbe1982-econstrategydba.share.connect.posit.cloud/"
-         target="_blank" rel="noopener noreferrer">↗ Open in New Tab</a>
+         target="_blank" rel="noopener noreferrer">Open in New Tab</a>
     </div>
     <div class="sp-embed-wrap">
       <iframe
@@ -407,9 +201,9 @@ body { background: #f0f4f9; font-family: "Inter", "Segoe UI", sans-serif; }
 ════════════════════════════════════════════════════════ -->
 
 ```{=html}
-<h2 class="sp-section-heading" style="--accent:var(--c-eng);">
-  🌍 Community Engagement
-  <span class="sp-section-count" style="background:var(--c-eng);">2 Platforms</span>
+<h2 class="sp-section-heading">
+  Community Engagement
+  <span class="sp-section-count">2 Platforms</span>
 </h2>
 <p class="sp-section-sub">
   Public-facing and social-impact platforms delivering accessible, data-driven
@@ -418,18 +212,17 @@ body { background: #f0f4f9; font-family: "Inter", "Segoe UI", sans-serif; }
   a fully digitalised management system built on international best practices.
 </p>
 
-<details class="sp-details" id="eng-01"
-         style="--accent:var(--c-eng); --accent-l:var(--c-eng-l); --accent-b:var(--c-eng-b);">
+<details class="sp-details" id="eng-01">
   <summary class="sp-summary">
     <div class="sp-summary-left">
-      <div class="sp-icon-wrap">🌍</div>
+      <div class="sp-icon-wrap"><i class="bi bi-globe-europe-africa" aria-hidden="true"></i></div>
       <div class="sp-summary-text">
         <span class="sp-kicker-sm">Community Engagement &nbsp;·&nbsp; Trade Policy Analysis</span>
         <strong class="sp-platform-name">UAE CEPA Analysis Platform</strong>
         <span class="sp-platform-meta">
           <span class="sp-badge sp-badge-cat">Community Engagement</span>
           <span class="sp-badge sp-badge-stack">R Shiny &nbsp;·&nbsp; Posit Cloud</span>
-          <span class="sp-badge sp-badge-live">● Live</span>
+          <span class="sp-badge sp-badge-live">Live</span>
         </span>
       </div>
     </div>
@@ -437,8 +230,8 @@ body { background: #f0f4f9; font-family: "Inter", "Segoe UI", sans-serif; }
       <a class="sp-open-btn"
          href="https://brassbe1982-cepauae.share.connect.posit.cloud/"
          target="_blank" rel="noopener noreferrer"
-         onclick="event.stopPropagation()">↗ Open</a>
-      <span class="sp-chevron" aria-hidden="true">▾</span>
+         onclick="event.stopPropagation()">Open</a>
+      <i class="sp-chevron bi bi-chevron-down" aria-hidden="true"></i>
     </div>
   </summary>
   <div class="sp-body">
@@ -452,10 +245,10 @@ body { background: #f0f4f9; font-family: "Inter", "Segoe UI", sans-serif; }
       clear, actionable intelligence through dynamic charts, maps, and comparative tools.
     </p>
     <div class="sp-toolbar-inner">
-      <span class="sp-toolbar-title">🖥 UAE CEPA Analysis — Community Engagement Platform</span>
+      <span class="sp-toolbar-title">UAE CEPA Analysis — Community Engagement Platform</span>
       <a class="sp-open-btn"
          href="https://brassbe1982-cepauae.share.connect.posit.cloud/"
-         target="_blank" rel="noopener noreferrer">↗ Open in New Tab</a>
+         target="_blank" rel="noopener noreferrer">Open in New Tab</a>
     </div>
     <div class="sp-embed-wrap">
       <iframe
@@ -480,18 +273,17 @@ body { background: #f0f4f9; font-family: "Inter", "Segoe UI", sans-serif; }
 </details>
 
 <!-- Card 2: CAIMS ─────────────────────────────────────────────────────── -->
-<details class="sp-details" id="eng-02"
-         style="--accent:var(--c-eng); --accent-l:var(--c-eng-l); --accent-b:var(--c-eng-b);">
+<details class="sp-details" id="eng-02">
   <summary class="sp-summary">
     <div class="sp-summary-left">
-      <div class="sp-icon-wrap">🏥</div>
+      <div class="sp-icon-wrap"><i class="bi bi-hospital" aria-hidden="true"></i></div>
       <div class="sp-summary-text">
         <span class="sp-kicker-sm">Community Engagement &nbsp;·&nbsp; International Health &nbsp;·&nbsp; Burkina Faso</span>
         <strong class="sp-platform-name">Clinique Aminat Integrated Management System (CAIMS)</strong>
         <span class="sp-platform-meta">
           <span class="sp-badge sp-badge-cat">Community Engagement</span>
           <span class="sp-badge sp-badge-stack">R Shiny &nbsp;·&nbsp; Posit Cloud</span>
-          <span class="sp-badge sp-badge-live">● Live</span>
+          <span class="sp-badge sp-badge-live">Live</span>
         </span>
       </div>
     </div>
@@ -499,8 +291,8 @@ body { background: #f0f4f9; font-family: "Inter", "Segoe UI", sans-serif; }
       <a class="sp-open-btn"
          href="https://brassbe1982-clinique-aminat.share.connect.posit.cloud/"
          target="_blank" rel="noopener noreferrer"
-         onclick="event.stopPropagation()">↗ Open</a>
-      <span class="sp-chevron" aria-hidden="true">▾</span>
+         onclick="event.stopPropagation()">Open</a>
+      <i class="sp-chevron bi bi-chevron-down" aria-hidden="true"></i>
     </div>
   </summary>
   <div class="sp-body">
@@ -517,10 +309,10 @@ body { background: #f0f4f9; font-family: "Inter", "Segoe UI", sans-serif; }
       operational efficiency, and the quality of care delivered to the local community.
     </p>
     <div class="sp-toolbar-inner">
-      <span class="sp-toolbar-title">🖥 CAIMS &mdash; Clinique Aminat Integrated Management System</span>
+      <span class="sp-toolbar-title">CAIMS &mdash; Clinique Aminat Integrated Management System</span>
       <a class="sp-open-btn"
          href="https://brassbe1982-clinique-aminat.share.connect.posit.cloud/"
-         target="_blank" rel="noopener noreferrer">↗ Open in New Tab</a>
+         target="_blank" rel="noopener noreferrer">Open in New Tab</a>
     </div>
     <div class="sp-embed-wrap">
       <iframe
@@ -550,9 +342,9 @@ body { background: #f0f4f9; font-family: "Inter", "Segoe UI", sans-serif; }
 ════════════════════════════════════════════════════════ -->
 
 ```{=html}
-<h2 class="sp-section-heading" style="--accent:var(--c-com);">
-  🚀 Commercialisation
-  <span class="sp-section-count" style="background:var(--c-com);">2 Platforms</span>
+<h2 class="sp-section-heading">
+  Commercialisation
+  <span class="sp-section-count">2 Platforms</span>
 </h2>
 <p class="sp-section-sub">
   Production-grade intelligent digital systems built by BRASS DIGITAL LAB for
@@ -562,22 +354,20 @@ body { background: #f0f4f9; font-family: "Inter", "Segoe UI", sans-serif; }
 </p>
 
 <!-- Sub-label: institutional platform -->
-<span class="sp-sub-label"
-      style="--accent:var(--c-com);">Institutional Platform</span>
+<span class="sp-sub-label">Institutional Platform</span>
 
-<details class="sp-details" id="com-01"
-         style="--accent:var(--c-com); --accent-l:var(--c-com-l); --accent-b:var(--c-com-b);">
+<details class="sp-details" id="com-01">
   <summary class="sp-summary">
     <div class="sp-summary-left">
-      <div class="sp-icon-wrap">🎓</div>
+      <div class="sp-icon-wrap"><i class="bi bi-mortarboard" aria-hidden="true"></i></div>
       <div class="sp-summary-text">
         <span class="sp-kicker-sm">Institutional Platform &nbsp;·&nbsp; Outcome-Based Evaluation · American University in Dubai</span>
         <strong class="sp-platform-name">AUD OBF Platform</strong>
         <span class="sp-platform-meta">
           <span class="sp-badge sp-badge-cat">Commercialisation</span>
           <span class="sp-badge sp-badge-stack">R Shiny &nbsp;·&nbsp; shinyapps.io</span>
-          <span class="sp-badge" style="background:#b9411c; color:#fff;">Institutional</span>
-          <span class="sp-badge sp-badge-live">● Live</span>
+          <span class="sp-badge">Institutional</span>
+          <span class="sp-badge sp-badge-live">Live</span>
         </span>
       </div>
     </div>
@@ -585,8 +375,8 @@ body { background: #f0f4f9; font-family: "Inter", "Segoe UI", sans-serif; }
       <a class="sp-open-btn"
          href="https://brassbe1982.shinyapps.io/BRASS-DIGITAL-LAB-AUD-OBF-VERS9/"
          target="_blank" rel="noopener noreferrer"
-         onclick="event.stopPropagation()">↗ Open</a>
-      <span class="sp-chevron" aria-hidden="true">▾</span>
+         onclick="event.stopPropagation()">Open</a>
+      <i class="sp-chevron bi bi-chevron-down" aria-hidden="true"></i>
     </div>
   </summary>
   <div class="sp-body">
@@ -600,10 +390,10 @@ body { background: #f0f4f9; font-family: "Inter", "Segoe UI", sans-serif; }
       in compliance with CAA accreditation requirements.
     </p>
     <div class="sp-toolbar-inner">
-      <span class="sp-toolbar-title">🖥 AUD OBF Platform — OBF v9 (OBEF v11)</span>
+      <span class="sp-toolbar-title">AUD OBF Platform — OBF v9 (OBEF v11)</span>
       <a class="sp-open-btn"
          href="https://brassbe1982.shinyapps.io/BRASS-DIGITAL-LAB-AUD-OBF-VERS9/"
-         target="_blank" rel="noopener noreferrer">↗ Open in New Tab</a>
+         target="_blank" rel="noopener noreferrer">Open in New Tab</a>
     </div>
     <div class="sp-embed-wrap">
       <iframe
@@ -628,22 +418,20 @@ body { background: #f0f4f9; font-family: "Inter", "Segoe UI", sans-serif; }
 </details>
 
 <!-- Sub-label: sector-wide platform -->
-<span class="sp-sub-label"
-      style="--accent:var(--c-com);">Sector-Wide Platform</span>
+<span class="sp-sub-label">Sector-Wide Platform</span>
 
-<details class="sp-details" id="com-02"
-         style="--accent:var(--c-com); --accent-l:var(--c-com-l); --accent-b:var(--c-com-b);">
+<details class="sp-details" id="com-02">
   <summary class="sp-summary">
     <div class="sp-summary-left">
-      <div class="sp-icon-wrap">🏛</div>
+      <div class="sp-icon-wrap"><i class="bi bi-bank" aria-hidden="true"></i></div>
       <div class="sp-summary-text">
         <span class="sp-kicker-sm">Sector-Wide Platform &nbsp;·&nbsp; MoHESR &amp; CAA UAE</span>
         <strong class="sp-platform-name">MoHESR–CAA OBF Platform</strong>
         <span class="sp-platform-meta">
           <span class="sp-badge sp-badge-cat">Commercialisation</span>
           <span class="sp-badge sp-badge-stack">R Shiny &nbsp;·&nbsp; shinyapps.io</span>
-          <span class="sp-badge" style="background:#1a5276; color:#fff;">Sector-wide</span>
-          <span class="sp-badge sp-badge-live">● Live</span>
+          <span class="sp-badge">Sector-wide</span>
+          <span class="sp-badge sp-badge-live">Live</span>
         </span>
       </div>
     </div>
@@ -651,8 +439,8 @@ body { background: #f0f4f9; font-family: "Inter", "Segoe UI", sans-serif; }
       <a class="sp-open-btn"
          href="https://brassbe1982.shinyapps.io/BRASS-DIGITAL-LAB-MoHESR-CAA-OBF-V01/"
          target="_blank" rel="noopener noreferrer"
-         onclick="event.stopPropagation()">↗ Open</a>
-      <span class="sp-chevron" aria-hidden="true">▾</span>
+         onclick="event.stopPropagation()">Open</a>
+      <i class="sp-chevron bi bi-chevron-down" aria-hidden="true"></i>
     </div>
   </summary>
   <div class="sp-body">
@@ -667,10 +455,10 @@ body { background: #f0f4f9; font-family: "Inter", "Segoe UI", sans-serif; }
       with a unified, live digital governance infrastructure.
     </p>
     <div class="sp-toolbar-inner">
-      <span class="sp-toolbar-title">🖥 MoHESR–CAA OBF Platform — OBF v1 (OBEF v11)</span>
+      <span class="sp-toolbar-title">MoHESR–CAA OBF Platform — OBF v1 (OBEF v11)</span>
       <a class="sp-open-btn"
          href="https://brassbe1982.shinyapps.io/BRASS-DIGITAL-LAB-MoHESR-CAA-OBF-V01/"
-         target="_blank" rel="noopener noreferrer">↗ Open in New Tab</a>
+         target="_blank" rel="noopener noreferrer">Open in New Tab</a>
     </div>
     <div class="sp-embed-wrap">
       <iframe

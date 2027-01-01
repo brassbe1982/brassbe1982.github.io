@@ -3,7 +3,7 @@ title: "Stratégie numérique, certification qualité et performance commerciale
 description: "Publié dans le Journal of Open Innovation, cet article mobilise la science des données et l'apprentissage automatique pour évaluer comment la stratégie numérique modère la relation entre certification qualité et ventes des entreprises."
 date: 2024-07-01
 categories: [article, apprentissage-automatique, stratégie-numérique, innovation-ouverte, vedette]
-image: ../../files/images/ml-business.svg
+image: ../../files/images/covers/ml-business.svg
 ---
 
 ## Résumé

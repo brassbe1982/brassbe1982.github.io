@@ -1,7 +1,6 @@
 ---
 title: "Posts"
 description-meta: "News, papers, events, and updates from Prof. Ibrahim Niankara"
-title-block-banner: false
 listing:
   contents: posts
   sort: "date desc"

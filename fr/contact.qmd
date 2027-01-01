@@ -1,7 +1,6 @@
 ---
 title: "Contact"
 description-meta: "Contacter le professeur Ibrahim Niankara, professeur d'économie appliquée, Faculté de gestion, Université d'Al Ain. Fondateur du BRASS Digital Lab."
-title-block-banner: false
 ---
 
 <center>
